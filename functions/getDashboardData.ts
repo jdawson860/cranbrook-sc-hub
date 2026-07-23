@@ -164,7 +164,7 @@ Deno.serve(async (req) => {
     const base44 = createClientFromRequest(req);
     const body = await req.json().catch(() => ({}));
     const { athlete: athleteRaw } = body;
-    const athlete = athleteRaw ? athleteRaw.toUpperCase() : null;
+    const athlete = athleteRaw ? athleteRaw.trim() : null;
 
     // ── Fetch all SessionLog records from Base44 entity ──
     const allRecords: any[] = [];
@@ -180,7 +180,7 @@ Deno.serve(async (req) => {
     // Normalise: map entity fields → log shape used throughout
     const allLogs = allRecords.map((r: any) => ({
       timestamp: r.timestamp || r.session_date || r.created_date || '',
-      athlete: (r.athlete || r.athlete_id || '').toString().trim().toUpperCase(),
+      athlete: (r.athlete || r.athlete_id || '').toString().trim(),
       session_type: r.session_type || '',
       exercise: r.exercise || '',
       set_number: r.set_number || 1,
@@ -194,16 +194,21 @@ Deno.serve(async (req) => {
     try {
       const profiles = await base44.asServiceRole.entities.AthleteProfile.list();
       masterAthletes = profiles
-        .map((p: any) => (p.full_name || p.athlete_id || '').toString().trim().toUpperCase())
+        .map((p: any) => (p.full_name || p.athlete_id || '').toString().trim())
         .filter(Boolean);
     } catch {}
 
     // ── Group logs by athlete ──
     const byAthlete: Record<string, any[]> = {};
     for (const ath of masterAthletes) byAthlete[ath] = [];
+    // Build case-insensitive lookup map: upper(athlete) -> canonical key from AthleteProfile
+    const athleteKeyMap: Record<string, string> = {};
+    for (const ath of masterAthletes) athleteKeyMap[ath.toUpperCase()] = ath;
+
     for (const r of allLogs) {
-      if (!byAthlete[r.athlete]) byAthlete[r.athlete] = [];
-      byAthlete[r.athlete].push(r);
+      const canonicalKey = athleteKeyMap[r.athlete.toUpperCase()] || r.athlete;
+      if (!byAthlete[canonicalKey]) byAthlete[canonicalKey] = [];
+      byAthlete[canonicalKey].push(r);
     }
     const athletes = Object.keys(byAthlete).sort();
 
@@ -300,8 +305,9 @@ Deno.serve(async (req) => {
 
     // ── Individual athlete detail (PBs + session history) ──
     let individualDetail = null;
-    if (athlete && byAthlete[athlete]) {
-      const logs = byAthlete[athlete];
+    const athleteKey = athlete ? (athleteKeyMap[athlete.toUpperCase()] || athlete) : null;
+    if (athleteKey && byAthlete[athleteKey]) {
+      const logs = byAthlete[athleteKey];
       const acwrData = computeACWR(logs);
       const latestACWR = acwrData.length ? acwrData[acwrData.length - 1] : null;
       const sessionHistory = buildSessionHistory(logs);
@@ -309,7 +315,7 @@ Deno.serve(async (req) => {
       const pbMap = buildPBMap(logs);
 
       individualDetail = {
-        athlete,
+        athlete: athleteKey,
         logs: [...logs].sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime()),
         acwrSeries: acwrData,
         latestACWR,
