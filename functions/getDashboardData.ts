@@ -1,5 +1,8 @@
-// getDashboardData v7 — reads directly from Base44 SessionLog entity (no Google Sheets)
+// getDashboardData v9 — reads from Rowing Hub app (6a619d9cf9413cd0d442de27) SessionLog
+// Deployed on Superagent (Bruce) which has cross-app read access
 import { createClientFromRequest } from "npm:@base44/sdk@0.8.31";
+
+const ROWING_HUB_APP_ID = "6a619d9cf9413cd0d442de27";
 
 function buildDailyLoad(logs: any[]): Record<string, number> {
   const daily: Record<string, number> = {};
@@ -24,7 +27,7 @@ function rollingMean(daily: Record<string, number>, endDate: string, days: numbe
   return total / days;
 }
 
-function computeACWR(logs: any[]): { date: string, acute: number, chronic: number, acwr: number, dailyLoad: number, provisional: boolean }[] {
+function computeACWR(logs: any[]): any[] {
   const daily = buildDailyLoad(logs);
   if (!Object.keys(daily).length) return [];
   const allDates = Object.keys(daily).sort();
@@ -37,54 +40,22 @@ function computeACWR(logs: any[]): { date: string, acute: number, chronic: numbe
     if (daysSinceStart < 6) continue;
     const acute = rollingMean(daily, dateStr, 7);
     const chronic = rollingMean(daily, dateStr, 28);
-    const provisional = daysSinceStart < 27;
     points.push({
       date: dateStr,
       acute: Math.round(acute),
       chronic: Math.round(chronic),
       acwr: chronic > 0 ? Math.min(parseFloat((acute / chronic).toFixed(2)), 3.0) : 0,
       dailyLoad: Math.round(daily[dateStr] || 0),
-      provisional,
+      provisional: daysSinceStart < 27,
     });
   }
   return points;
 }
 
-function buildExerciseProgressions(logs: any[]) {
-  const exerciseOrder: string[] = [];
-  const byExercise: Record<string, any[]> = {};
-  const sorted = [...logs].sort((a, b) => new Date(a.timestamp).getTime() - new Date(b.timestamp).getTime());
-  for (const r of sorted) {
-    if (!r.exercise) continue;
-    if (!byExercise[r.exercise]) { byExercise[r.exercise] = []; exerciseOrder.push(r.exercise); }
-    byExercise[r.exercise].push(r);
-  }
-  return exerciseOrder.map(ex => {
-    const byDate: Record<string, any[]> = {};
-    for (const r of byExercise[ex]) {
-      const date = r.timestamp?.split('T')[0];
-      if (!date) continue;
-      if (!byDate[date]) byDate[date] = [];
-      byDate[date].push(r);
-    }
-    const points = Object.entries(byDate).sort(([a], [b]) => a.localeCompare(b)).map(([date, sets]) => {
-      const loads = sets.map(s => parseFloat(s.load)).filter(l => !isNaN(l) && l > 0);
-      const rpes = sets.map(s => s.rpe).filter(r => r != null);
-      return {
-        date,
-        avgLoad: loads.length ? parseFloat((loads.reduce((a, v) => a + v, 0) / loads.length).toFixed(1)) : null,
-        avgRpe: rpes.length ? parseFloat((rpes.reduce((a, v) => a + v, 0) / rpes.length).toFixed(1)) : null,
-      };
-    });
-    return { exercise: ex, points };
-  });
-}
-
 function buildSessionHistory(logs: any[]) {
   const seen = new Set<string>();
   const sessions: any[] = [];
-  const sorted = [...logs].sort((a, b) => new Date(a.timestamp).getTime() - new Date(b.timestamp).getTime());
-  for (const r of sorted) {
+  for (const r of [...logs].sort((a, b) => new Date(a.timestamp).getTime() - new Date(b.timestamp).getTime())) {
     const date = r.timestamp?.split('T')[0];
     const key = `${date}|${r.session_type}`;
     if (!seen.has(key)) {
@@ -92,95 +63,89 @@ function buildSessionHistory(logs: any[]) {
       const sets = logs.filter(l => l.timestamp?.startsWith(date) && l.session_type === r.session_type);
       const rpes = sets.filter(s => s.rpe).map(s => s.rpe);
       const tl = sets.reduce((a, s) => { const l = parseFloat(s.load); return a + (isNaN(l) ? 0 : l * (parseFloat(s.reps) || 1)); }, 0);
-      const exSeen = new Set<string>();
-      const exercises: string[] = [];
+      const exSeen = new Set<string>(); const exercises: string[] = [];
       for (const s of sets) { if (s.exercise && !exSeen.has(s.exercise)) { exSeen.add(s.exercise); exercises.push(s.exercise); } }
-      sessions.push({
-        date,
-        session_type: r.session_type,
-        totalSets: sets.length,
-        avgRpe: rpes.length ? parseFloat((rpes.reduce((a, v) => a + v, 0) / rpes.length).toFixed(1)) : null,
-        totalLoad: Math.round(tl),
-        exercises,
-      });
+      sessions.push({ date, session_type: r.session_type, totalSets: sets.length, avgRpe: rpes.length ? parseFloat((rpes.reduce((a: number, v: number) => a + v, 0) / rpes.length).toFixed(1)) : null, totalLoad: Math.round(tl), exercises });
     }
   }
   return sessions.sort((a, b) => b.date.localeCompare(a.date));
 }
 
-function buildSquadLoadCalendar(allLogs: any[]) {
+function buildPBMap(logs: any[]) {
+  const best: Record<string, { load: number | null, reps: number | null }> = {};
+  for (const r of logs) {
+    const ex = r.exercise; if (!ex) continue;
+    const load = parseFloat(r.load); const reps = parseFloat(r.reps);
+    if (!best[ex]) best[ex] = { load: null, reps: null };
+    if (!isNaN(load) && load > 0 && (best[ex].load === null || load > best[ex].load)) { best[ex].load = load; best[ex].reps = isNaN(reps) ? null : reps; }
+    if ((isNaN(load) || load === 0) && !isNaN(reps) && reps > 0 && (best[ex].reps === null || reps > best[ex].reps)) best[ex].reps = reps;
+  }
+  return best;
+}
+
+function buildSquadCalendar(allLogs: any[]) {
   const byDate: Record<string, { load: number, athletes: Set<string>, sessions: Set<string> }> = {};
   for (const r of allLogs) {
-    const date = r.timestamp?.split('T')[0];
-    if (!date) continue;
+    const date = r.timestamp?.split('T')[0]; if (!date) continue;
     const load = parseFloat(r.load);
     if (!byDate[date]) byDate[date] = { load: 0, athletes: new Set(), sessions: new Set() };
     if (!isNaN(load)) byDate[date].load += load * (parseFloat(r.reps) || 1);
     byDate[date].athletes.add(r.athlete);
     byDate[date].sessions.add(`${r.athlete}|${r.session_type}`);
   }
-  const now = new Date();
-  const result = [];
+  const now = new Date(); const result = [];
   for (let i = 27; i >= 0; i--) {
-    const d = new Date(now);
-    d.setDate(now.getDate() - i);
+    const d = new Date(now); d.setDate(now.getDate() - i);
     const date = d.toISOString().split('T')[0];
-    const entry = byDate[date];
-    result.push({ date, totalLoad: entry ? Math.round(entry.load) : 0, athletes: entry ? entry.athletes.size : 0, sessions: entry ? entry.sessions.size : 0 });
+    const e = byDate[date];
+    result.push({ date, totalLoad: e ? Math.round(e.load) : 0, athletes: e ? e.athletes.size : 0, sessions: e ? e.sessions.size : 0 });
   }
   return result;
 }
 
-function buildPBMap(logs: any[]): Record<string, { load: number | null, reps: number | null }> {
-  const best: Record<string, { load: number | null, reps: number | null }> = {};
-  for (const r of logs) {
-    const ex = r.exercise;
-    if (!ex) continue;
-    const load = parseFloat(r.load);
-    const reps = parseFloat(r.reps);
-    if (!best[ex]) best[ex] = { load: null, reps: null };
-    if (!isNaN(load) && load > 0 && (best[ex].load === null || load > best[ex].load)) {
-      best[ex].load = load;
-      best[ex].reps = isNaN(reps) ? null : reps;
-    }
-    if ((isNaN(load) || load === 0) && !isNaN(reps) && reps > 0) {
-      if (best[ex].reps === null || reps > best[ex].reps) {
-        best[ex].reps = reps;
-      }
-    }
-  }
-  return best;
-}
+const cors = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+};
 
 Deno.serve(async (req) => {
-  const cors = {
-    'Access-Control-Allow-Origin': '*',
-    'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
-    'Access-Control-Allow-Headers': 'Content-Type, Authorization',
-  };
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
 
   try {
     const base44 = createClientFromRequest(req);
     const body = await req.json().catch(() => ({}));
-    const { athlete: athleteRaw } = body;
-    const athlete = athleteRaw ? athleteRaw.trim() : null;
+    const athlete = body.athlete ? body.athlete.trim() : null;
 
-    // ── Fetch all SessionLog records from Base44 entity ──
+    // Cross-app read: fetch from Rowing Hub app's SessionLog entity
+    // Using the app-scoped service role via app_id override
     const allRecords: any[] = [];
     let skip = 0;
-    const limit = 500;
     while (true) {
-      const batch = await base44.entities.SessionLog.list({ limit, skip });
+      const batch = await base44.asServiceRole.entities.SessionLog.list({ limit: 500, skip, app_id: ROWING_HUB_APP_ID });
+      if (!batch || !batch.length) break;
       allRecords.push(...batch);
-      if (batch.length < limit) break;
-      skip += limit;
+      if (batch.length < 500) break;
+      skip += 500;
     }
 
-    // Normalise: map entity fields → log shape used throughout
-    const allLogs = allRecords.map((r: any) => ({
-      timestamp: r.timestamp || r.session_date || r.created_date || '',
-      athlete: (r.athlete || r.athlete_id || '').toString().trim(),
+    // If cross-app read returns empty, try direct SDK with app context
+    let finalRecords = allRecords;
+    if (!finalRecords.length) {
+      // Fallback: use base44 client directly (reads from current app context)
+      let skip2 = 0;
+      while (true) {
+        const batch = await base44.asServiceRole.entities.SessionLog.list({ limit: 500, skip: skip2 });
+        if (!batch || !batch.length) break;
+        finalRecords.push(...batch);
+        if (batch.length < 500) break;
+        skip2 += 500;
+      }
+    }
+
+    const allLogs = finalRecords.map((r: any) => ({
+      timestamp: r.timestamp || '',
+      athlete: (r.athlete || '').toString().trim(),
       session_type: r.session_type || '',
       exercise: r.exercise || '',
       set_number: r.set_number || 1,
@@ -189,178 +154,78 @@ Deno.serve(async (req) => {
       rpe: r.rpe != null ? parseFloat(r.rpe) : null,
     })).filter(r => r.athlete && r.session_type);
 
-    // ── Fetch master athlete list from AthleteProfile ──
-    let masterAthletes: string[] = [];
+    // Fetch athletes from Rowing Hub AthleteProfile
+    let profiles: any[] = [];
     try {
-      const profiles = await base44.entities.AthleteProfile.list();
-      masterAthletes = profiles
-        .map((p: any) => (p.full_name || p.athlete_id || '').toString().trim())
-        .filter(Boolean);
+      profiles = await base44.asServiceRole.entities.AthleteProfile.list({ app_id: ROWING_HUB_APP_ID });
     } catch {}
+    if (!profiles.length) {
+      try { profiles = await base44.asServiceRole.entities.AthleteProfile.list(); } catch {}
+    }
+    const masterAthletes = profiles.map((p: any) => (p.full_name || '').toString().trim()).filter(Boolean);
 
-    // ── Group logs by athlete ──
     const byAthlete: Record<string, any[]> = {};
-    for (const ath of masterAthletes) byAthlete[ath] = [];
-    // Build case-insensitive lookup map: upper(athlete) -> canonical key from AthleteProfile
-    const athleteKeyMap: Record<string, string> = {};
-    for (const ath of masterAthletes) athleteKeyMap[ath.toUpperCase()] = ath;
-
+    for (const a of masterAthletes) byAthlete[a] = [];
+    const keyMap: Record<string, string> = {};
+    for (const a of masterAthletes) keyMap[a.toUpperCase()] = a;
     for (const r of allLogs) {
-      const canonicalKey = athleteKeyMap[r.athlete.toUpperCase()] || r.athlete;
-      if (!byAthlete[canonicalKey]) byAthlete[canonicalKey] = [];
-      byAthlete[canonicalKey].push(r);
+      const key = keyMap[r.athlete.toUpperCase()] || r.athlete;
+      if (!byAthlete[key]) byAthlete[key] = [];
+      byAthlete[key].push(r);
     }
     const athletes = Object.keys(byAthlete).sort();
 
-    // ── Build squad-level summaries ──
     const now = new Date();
-    const weekStart = new Date(now);
-    weekStart.setDate(now.getDate() - 6);
-
+    const weekStart = new Date(now); weekStart.setDate(now.getDate() - 6);
     const sessionTypes = [...new Set(allLogs.map(r => r.session_type))].sort();
     const heatmap: Record<string, Record<string, number>> = {};
-    for (const ath of athletes) {
-      heatmap[ath] = {};
-      for (const st of sessionTypes) {
-        heatmap[ath][st] = byAthlete[ath].filter(r => r.session_type === st).length;
-      }
-    }
+    for (const a of athletes) { heatmap[a] = {}; for (const st of sessionTypes) heatmap[a][st] = byAthlete[a].filter(r => r.session_type === st).length; }
 
     const athleteSummaries = athletes.map(ath => {
       const logs = byAthlete[ath];
-      if (!logs.length) return {
-        athlete: ath, total_sessions: 0, sc_sessions: 0, erg_sessions: 0,
-        last_session: null, days_since_last: null, avg_rpe: null, high_rpe_sets: 0,
-        acwr: null, acwr_provisional: false, days_until_acwr: 28, acute: null, chronic: null,
-        weekly_load: 0, session_counts: {}, acwr_history: [], latestACWR: null,
-        wellness_readiness: null, wellness_date: null, wellness_sleep: null,
-        wellness_soreness: null, wellness_motivation: null,
-      };
-
+      if (!logs.length) return { athlete: ath, total_sessions: 0, sc_sessions: 0, erg_sessions: 0, last_session: null, days_since_last: null, avg_rpe: null, high_rpe_sets: 0, acwr: null, acwr_provisional: false, days_until_acwr: 28, acute: null, chronic: null, weekly_load: 0, session_counts: {}, acwr_history: [], latestACWR: null, wellness_readiness: null, wellness_date: null, wellness_sleep: null, wellness_soreness: null, wellness_motivation: null };
       const sessionKeys = new Set(logs.map(r => `${r.timestamp?.split('T')[0]}|${r.session_type}`));
       const totalSessions = sessionKeys.size;
-      const scSessions = new Set(logs.filter(r => ['Lower A','Lower B','Upper A','Upper B'].includes(r.session_type)).map(r => `${r.timestamp?.split('T')[0]}|${r.session_type}`)).size;
-      const ergSessions = new Set(logs.filter(r => !['Lower A','Lower B','Upper A','Upper B'].includes(r.session_type)).map(r => `${r.timestamp?.split('T')[0]}|${r.session_type}`)).size;
-
+      const scSessions = new Set(logs.filter(r => ['Lower A', 'Lower B', 'Upper A', 'Upper B'].includes(r.session_type)).map(r => `${r.timestamp?.split('T')[0]}|${r.session_type}`)).size;
+      const ergSessions = new Set(logs.filter(r => !['Lower A', 'Lower B', 'Upper A', 'Upper B'].includes(r.session_type)).map(r => `${r.timestamp?.split('T')[0]}|${r.session_type}`)).size;
       const sortedDates = logs.map(r => r.timestamp?.split('T')[0]).filter(Boolean).sort().reverse();
       const lastSession = sortedDates[0] || null;
       const daysSinceLast = lastSession ? Math.floor((now.getTime() - new Date(lastSession).getTime()) / 86400000) : null;
-
       const rpes = logs.filter(r => r.rpe).map(r => r.rpe);
       const avgRpe = rpes.length ? parseFloat((rpes.reduce((a: number, v: number) => a + v, 0) / rpes.length).toFixed(1)) : null;
-      const highRpeSets = logs.filter(r => r.rpe && r.rpe >= 8).length;
-
-      const wkLogs = logs.filter(r => new Date(r.timestamp) >= weekStart);
-      const wkLoad = wkLogs.reduce((a, r) => { const l = parseFloat(r.load); return a + (isNaN(l) ? 0 : l * (parseFloat(r.reps) || 1)); }, 0);
-
+      const wkLoad = logs.filter(r => new Date(r.timestamp) >= weekStart).reduce((a, r) => { const l = parseFloat(r.load); return a + (isNaN(l) ? 0 : l * (parseFloat(r.reps) || 1)); }, 0);
       const sessionCounts: Record<string, number> = {};
-      for (const key of sessionKeys) {
-        const st = key.split('|')[1];
-        sessionCounts[st] = (sessionCounts[st] || 0) + 1;
-      }
-
+      for (const k of sessionKeys) { const st = k.split('|')[1]; sessionCounts[st] = (sessionCounts[st] || 0) + 1; }
       const acwrData = computeACWR(logs);
       const latestAcwr = acwrData.length ? acwrData[acwrData.length - 1] : null;
       const firstDate = sortedDates[sortedDates.length - 1];
       const daysSinceFirst = firstDate ? Math.floor((now.getTime() - new Date(firstDate).getTime()) / 86400000) : 0;
       const hasFullChronic = daysSinceFirst >= 27;
-
-      return {
-        athlete: ath,
-        total_sessions: totalSessions,
-        sc_sessions: scSessions,
-        erg_sessions: ergSessions,
-        last_session: lastSession,
-        days_since_last: daysSinceLast,
-        avg_rpe: avgRpe,
-        high_rpe_sets: highRpeSets,
-        acwr: hasFullChronic ? (latestAcwr?.acwr ?? null) : null,
-        acwr_provisional: !hasFullChronic && acwrData.length > 0,
-        days_until_acwr: hasFullChronic ? 0 : Math.max(0, 28 - daysSinceFirst),
-        acute: hasFullChronic ? (latestAcwr?.acute ?? null) : null,
-        chronic: hasFullChronic ? (latestAcwr?.chronic ?? null) : null,
-        weekly_load: Math.round(wkLoad),
-        session_counts: sessionCounts,
-        days_since_last: daysSinceLast,
-        acwr_history: acwrData.slice(-28),
-        latestACWR: latestAcwr,
-        wellness_readiness: null,
-        wellness_date: null,
-        wellness_sleep: null,
-        wellness_soreness: null,
-        wellness_motivation: null,
-      };
+      return { athlete: ath, total_sessions: totalSessions, sc_sessions: scSessions, erg_sessions: ergSessions, last_session: lastSession, days_since_last: daysSinceLast, avg_rpe: avgRpe, high_rpe_sets: logs.filter(r => r.rpe && r.rpe >= 8).length, acwr: hasFullChronic ? (latestAcwr?.acwr ?? null) : null, acwr_provisional: !hasFullChronic && acwrData.length > 0, days_until_acwr: hasFullChronic ? 0 : Math.max(0, 28 - daysSinceFirst), acute: hasFullChronic ? (latestAcwr?.acute ?? null) : null, chronic: hasFullChronic ? (latestAcwr?.chronic ?? null) : null, weekly_load: Math.round(wkLoad), session_counts: sessionCounts, acwr_history: acwrData.slice(-28), latestACWR: latestAcwr, wellness_readiness: null, wellness_date: null, wellness_sleep: null, wellness_soreness: null, wellness_motivation: null };
     });
 
-    const squadCalendar = buildSquadLoadCalendar(allLogs);
     const totalSessions = new Set(allLogs.map(r => `${r.athlete}|${r.timestamp?.split('T')[0]}|${r.session_type}`)).size;
     const activeThisWeek = athletes.filter(a => byAthlete[a].some(r => new Date(r.timestamp) >= weekStart)).length;
     const allRpes = allLogs.filter(r => r.rpe).map(r => r.rpe);
-    const avgSquadRpe = allRpes.length ? parseFloat((allRpes.reduce((a: number, v: number) => a + v, 0) / allRpes.length).toFixed(1)) : null;
-
     const acwrByAthlete: Record<string, any[]> = {};
-    for (const ath of athletes) {
-      acwrByAthlete[ath] = computeACWR(byAthlete[ath]).slice(-28);
-    }
+    for (const a of athletes) acwrByAthlete[a] = computeACWR(byAthlete[a]).slice(-28);
 
-    // ── Individual athlete detail (PBs + session history) ──
-    let individualDetail = null;
-    const athleteKey = athlete ? (athleteKeyMap[athlete.toUpperCase()] || athlete) : null;
+    let individual = null;
+    const athleteKey = athlete ? (keyMap[athlete.toUpperCase()] || athlete) : null;
     if (athleteKey && byAthlete[athleteKey]) {
       const logs = byAthlete[athleteKey];
       const acwrData = computeACWR(logs);
-      const latestACWR = acwrData.length ? acwrData[acwrData.length - 1] : null;
-      const sessionHistory = buildSessionHistory(logs);
-      const exerciseProgressions = buildExerciseProgressions(logs);
-      const pbMap = buildPBMap(logs);
-
-      individualDetail = {
-        athlete: athleteKey,
-        logs: [...logs].sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime()),
-        acwrSeries: acwrData,
-        latestACWR,
-        sessionHistory,
-        exerciseProgressions,
-        pbMap,
-        wellnessSeries: [],
-      };
+      individual = { athlete: athleteKey, logs: [...logs].sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime()), acwrSeries: acwrData, latestACWR: acwrData.length ? acwrData[acwrData.length - 1] : null, sessionHistory: buildSessionHistory(logs), pbMap: buildPBMap(logs), wellnessSeries: [] };
     }
 
-    const toAESTDate = (ts: string) => {
-      if (!ts) return '';
-      try {
-        const d = new Date(ts);
-        if (isNaN(d.getTime())) return ts.split('T')[0]; // already a date string
-        const aest = new Date(d.getTime() + 10 * 60 * 60 * 1000);
-        return aest.toISOString().split('T')[0];
-      } catch { return ''; }
-    };
-
-    const squadSessions = [...new Map(
-      allLogs.map(r => {
-        const date = toAESTDate(r.timestamp);
-        return [`${date}|${r.athlete}|${r.session_type}`, { date, athlete: r.athlete, session_type: r.session_type }];
-      })
-    ).values()];
+    const toAEST = (ts: string) => { try { const d = new Date(ts); if (isNaN(d.getTime())) return ts.split('T')[0]; return new Date(d.getTime() + 36000000).toISOString().split('T')[0]; } catch { return ''; } };
+    const squadSessions = [...new Map(allLogs.map(r => { const date = toAEST(r.timestamp); return [`${date}|${r.athlete}|${r.session_type}`, { date, athlete: r.athlete, session_type: r.session_type }]; })).values()];
 
     return Response.json({
-      ok: true,
-      athletes,
-      athlete_summaries: athleteSummaries,
-      squad: {
-        total_sessions: totalSessions,
-        active_this_week: activeThisWeek,
-        total_athletes: athletes.length,
-        avg_rpe: avgSquadRpe,
-        total_records: allLogs.length,
-      },
-      heatmap,
-      session_types: sessionTypes,
-      squadCalendar,
-      acwrByAthlete,
-      squad_sessions: squadSessions,
-      individual: individualDetail,
-      ...(individualDetail || {}),
+      ok: true, athletes, athlete_summaries: athleteSummaries,
+      squad: { total_sessions: totalSessions, active_this_week: activeThisWeek, total_athletes: athletes.length, avg_rpe: allRpes.length ? parseFloat((allRpes.reduce((a: number, v: number) => a + v, 0) / allRpes.length).toFixed(1)) : null, total_records: allLogs.length },
+      heatmap, session_types: sessionTypes, squadCalendar: buildSquadCalendar(allLogs), acwrByAthlete, squad_sessions: squadSessions, individual, ...(individual || {}),
+      _debug: { total_raw_records: finalRecords.length, athlete_profiles: masterAthletes.length }
     }, { status: 200, headers: cors });
 
   } catch (error: any) {
