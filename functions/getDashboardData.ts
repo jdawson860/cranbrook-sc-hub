@@ -1,5 +1,5 @@
 // getDashboardData v7 — reads directly from Base44 SessionLog entity (no Google Sheets)
-import { createClient } from "npm:@base44/sdk@0.8.31";
+import { createClientFromRequest } from "npm:@base44/sdk@0.8.31";
 
 function buildDailyLoad(logs: any[]): Record<string, number> {
   const daily: Record<string, number> = {};
@@ -161,7 +161,7 @@ Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
 
   try {
-    const base44 = createClient({ appId: "6a2139cf1719e3fb84188511", authToken: Deno.env.get("BASE44_SERVICE_TOKEN") || "" });
+    const base44 = createClientFromRequest(req);
     const body = await req.json().catch(() => ({}));
     const { athlete: athleteRaw } = body;
     const athlete = athleteRaw ? athleteRaw.trim() : null;
@@ -171,7 +171,7 @@ Deno.serve(async (req) => {
     let skip = 0;
     const limit = 500;
     while (true) {
-      const batch = await base44.asServiceRole.entities.SessionLog.list({ limit, skip });
+      const batch = await base44.entities.SessionLog.list({ limit, skip });
       allRecords.push(...batch);
       if (batch.length < limit) break;
       skip += limit;
@@ -192,7 +192,7 @@ Deno.serve(async (req) => {
     // ── Fetch master athlete list from AthleteProfile ──
     let masterAthletes: string[] = [];
     try {
-      const profiles = await base44.asServiceRole.entities.AthleteProfile.list();
+      const profiles = await base44.entities.AthleteProfile.list();
       masterAthletes = profiles
         .map((p: any) => (p.full_name || p.athlete_id || '').toString().trim())
         .filter(Boolean);
