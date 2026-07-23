@@ -1,0 +1,27 @@
+Loaded 2793 records from CSV
+Progress: 100/2793 | Created: 0 | Errors: 100 | ETA: 1683s
+Progress: 200/2793 | Created: 0 | Errors: 200 | ETA: 1636s
+Progress: 300/2793 | Created: 0 | Errors: 300 | ETA: 1565s
+Progress: 400/2793 | Created: 0 | Errors: 400 | ETA: 1503s
+Progress: 500/2793 | Created: 0 | Errors: 500 | ETA: 1448s
+Progress: 600/2793 | Created: 0 | Errors: 600 | ETA: 1391s
+Progress: 700/2793 | Created: 0 | Errors: 700 | ETA: 1321s
+Progress: 800/2793 | Created: 0 | Errors: 800 | ETA: 1257s
+Progress: 900/2793 | Created: 0 | Errors: 900 | ETA: 1191s
+Progress: 1000/2793 | Created: 0 | Errors: 1000 | ETA: 1128s
+Progress: 1100/2793 | Created: 0 | Errors: 1100 | ETA: 1064s
+Progress: 1200/2793 | Created: 0 | Errors: 1200 | ETA: 998s
+Progress: 1300/2793 | Created: 0 | Errors: 1300 | ETA: 935s
+Progress: 1400/2793 | Created: 0 | Errors: 1400 | ETA: 872s
+Progress: 1500/2793 | Created: 0 | Errors: 1500 | ETA: 810s
+Progress: 1600/2793 | Created: 0 | Errors: 1600 | ETA: 747s
+Progress: 1700/2793 | Created: 0 | Errors: 1700 | ETA: 683s
+Progress: 1800/2793 | Created: 0 | Errors: 1800 | ETA: 621s
+Progress: 1900/2793 | Created: 0 | Errors: 1900 | ETA: 559s
+Progress: 2000/2793 | Created: 0 | Errors: 2000 | ETA: 497s
+Progress: 2100/2793 | Created: 0 | Errors: 2100 | ETA: 434s
+Progress: 2200/2793 | Created: 0 | Errors: 2200 | ETA: 372s
+Progress: 2300/2793 | Created: 0 | Errors: 2300 | ETA: 309s
+Progress: 2400/2793 | Created: 0 | Errors: 2400 | ETA: 246s
+Progress: 2500/2793 | Created: 0 | Errors: 2500 | ETA: 184s
+Progress: 2600/2793 | Created: 0 | Errors: 2600 | ETA: 121s

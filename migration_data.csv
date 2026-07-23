@@ -1,0 +1,2794 @@
+timestamp,athlete,session_type,exercise,set_number,reps,load,rpe
+2026-06-14T09:00:00,JDT,Lower A,BB High Pull,1,5,60,7.0
+2026-06-04T09:00:00,AF,Upper B,Bench Pull,1,8,35,8.0
+2026-06-04T09:00:00,AF,Upper B,Bench Pull,2,8,35,9.0
+2026-06-04T09:00:00,AF,Upper B,Bench Pull,3,8,35,9.0
+2026-06-04T09:00:00,AF,Upper B,Bench Pull,4,8,35,9.0
+2026-06-04T09:00:00,AF,Upper B,BB Shoulder Press,1,8,20,7.0
+2026-06-04T09:00:00,AF,Upper B,BB Shoulder Press,2,8,20,7.0
+2026-06-04T09:00:00,AF,Upper B,BB Shoulder Press,3,8,20,7.0
+2026-06-04T09:00:00,AF,Upper B,DB Lateral Raise,1,10,4,5.0
+2026-06-04T09:00:00,AF,Upper B,DB Lateral Raise,2,8,5,6.0
+2026-06-04T09:00:00,AF,Upper B,DB Lateral Raise,3,8,5,6.0
+2026-06-04T09:00:00,AF,Upper B,Biceps Of Your Choice,1,8,17,6.0
+2026-06-04T09:00:00,AF,Upper B,BB Shoulder Press,1,8,20,8.0
+2026-06-04T09:00:00,AF,Upper B,Biceps Of Your Choice,1,8,17,7.0
+2026-06-04T09:00:00,AF,Upper B,Biceps Of Your Choice,2,8,17,7.0
+2026-06-06T09:00:00,AF,Lower B,BB RDL,1,8,55,8.0
+2026-06-06T09:00:00,AF,Lower B,BB RDL,2,8,50,7.0
+2026-06-06T09:00:00,AF,Lower B,BB RDL,3,8,50,7.0
+2026-06-06T09:00:00,AF,Lower B,BB RDL,4,8,55,8.0
+2026-06-06T09:00:00,AF,Lower B,Belt Squat,1,8,108,8.0
+2026-06-06T09:00:00,AF,Lower B,Belt Squat,2,8,108,8.0
+2026-06-06T09:00:00,AF,Lower B,Belt Squat,3,8,108,9.0
+2026-06-06T09:00:00,AF,Lower B,Belt Squat,4,8,108,9.0
+2026-06-06T09:00:00,AF,Lower B,Single Leg Hip Thrust,1,8,55,8.0
+2026-06-06T09:00:00,AF,Lower B,Single Leg Hip Thrust,2,8,60,9.0
+2026-06-06T09:00:00,AF,Lower B,Single Leg Hip Thrust,3,8,65,9.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,1,,,
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,2,6,Green Band,8.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,3,6,Green Band,8.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,4,6,Green Band,9.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,1,,,
+2026-06-09T09:00:00,AF,Upper A,Bench Press,2,6,30,7.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,3,6,30,8.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,4,6,30,8.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),1,,,
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),2,8,12,7.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),3,8,14,8.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),4,8,14,8.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,1,,,
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,2,10,10,7.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,3,10,10,8.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,4,10,12,9.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),1,,,
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),2,10,4,9.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),3,10,4,8.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,1,,,
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,2,10,8,6.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,3,10,8,7.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,1,6,Green Band,7.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,2,6,Green Band,8.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,3,6,Green Band,8.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,4,6,Green Band,9.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,1,6,30,7.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,2,6,30,7.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,3,6,30,8.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,4,6,30,8.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),1,8,12,6.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),2,8,12,7.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),3,8,14,8.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),4,8,14,8.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,1,10,10,7.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,2,10,10,7.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,3,10,10,8.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,4,10,12,9.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),1,10,4,8.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),2,10,4,8.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),3,10,4,9.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,1,10,5,5.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,2,10,8,6.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,3,10,8,7.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,1,6,Green Band,7.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,2,6,Green Band,8.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,3,6,Green Band,8.0
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,4,6,Green Band,9.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,1,6,30,7.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,2,6,30,7.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,3,6,30,8.0
+2026-06-09T09:00:00,AF,Upper A,Bench Press,4,6,30,8.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),1,8,12,6.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),2,8,12,7.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),3,8,14,8.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row (Kneeling),4,8,14,8.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,1,10,10,7.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,2,10,10,7.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,3,10,10,8.0
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,4,10,12,9.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),1,10,4,8.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),2,10,4,8.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Fly (Chest Supported),3,10,4,9.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,1,10,8,6.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,2,10,8,7.0
+2026-06-09T09:00:00,AF,Upper A,Weighted Sit Ups,3,10,5,5.0
+2026-06-09T09:00:00,AS,Upper A,Chin Ups,1,8,BW,8.0
+2026-06-09T09:00:00,AS,Upper A,Chin Ups,2,8,BW,8.0
+2026-06-09T09:00:00,AS,Upper A,Chin Ups,3,6,BW,8.0
+2026-06-09T09:00:00,AS,Upper A,Chin Ups,4,6,BW,8.0
+2026-06-10T09:00:00,CC,Upper B,Chin Ups,1,6,Added Weight,7.0
+2026-06-10T09:00:00,CC,Upper B,Chin Ups,2,6,Added Weight,8.0
+2026-06-10T09:00:00,CC,Upper B,Chin Ups,3,6,Added Weight,8.0
+2026-06-10T09:00:00,CC,Upper B,Chin Ups,4,7,Added Weight,9.0
+2026-06-10T09:00:00,CC,Upper B,Bench Press,1,6,40,4.0
+2026-06-10T09:00:00,CC,Upper B,Bench Press,2,6,50,5.0
+2026-06-10T09:00:00,CC,Upper B,Bench Press,3,6,60,7.0
+2026-06-10T09:00:00,CC,Upper B,Bench Press,4,6,65,9.0
+2026-06-10T09:00:00,CC,Upper B,Single Arm DB Row (Kneeling),1,8,24,6.0
+2026-06-10T09:00:00,CC,Upper B,Single Arm DB Row (Kneeling),2,8,26,6.0
+2026-06-10T09:00:00,CC,Upper B,Single Arm DB Row (Kneeling),3,8,28,7.0
+2026-06-10T09:00:00,CC,Upper B,Single Arm DB Row (Kneeling),4,8,28,8.0
+2026-06-10T09:00:00,CC,Upper B,Reverse DB Fly (Chest Supported),1,10,6,7.0
+2026-06-10T09:00:00,CC,Upper B,Reverse DB Fly (Chest Supported),2,10,6,7.0
+2026-06-10T09:00:00,CC,Upper B,Reverse DB Fly (Chest Supported),3,8,6,7.0
+2026-06-10T09:00:00,CC,Upper B,Incline DB Bench Press,1,6,16,7.0
+2026-06-10T09:00:00,CC,Upper B,Incline DB Bench Press,2,6,16,8.0
+2026-06-10T09:00:00,CC,Upper B,Incline DB Bench Press,3,6,16,8.0
+2026-06-10T09:00:00,CC,Upper B,Incline DB Bench Press,4,6,16,9.0
+2026-06-12T09:00:00,CC,Lower B,BB RDL,1,8,60,5.0
+2026-06-12T09:00:00,CC,Lower B,BB RDL,2,8,80,7.0
+2026-06-12T09:00:00,CC,Lower B,BB RDL,3,8,80,7.0
+2026-06-12T09:00:00,CC,Lower B,BB RDL,4,8,100,9.0
+2026-06-12T09:00:00,CC,Lower B,Single Leg Hip Thrust,1,10,36,7.0
+2026-06-12T09:00:00,CC,Lower B,Single Leg Hip Thrust,2,10,36,7.0
+2026-06-12T09:00:00,CC,Lower B,Single Leg Hip Thrust,3,10,36,7.0
+2026-06-12T09:00:00,CC,Upper B,Bench Pull,1,8,60,6.0
+2026-06-12T09:00:00,CC,Upper B,Bench Pull,2,8,60,7.0
+2026-06-12T09:00:00,CC,Upper B,Bench Pull,3,8,70,8.0
+2026-06-12T09:00:00,CC,Upper B,Bench Pull,4,8,70,8.0
+2026-06-12T09:00:00,CC,Upper B,BB Shoulder Press,1,8,40,6.0
+2026-06-12T09:00:00,CC,Upper B,BB Shoulder Press,2,8,40,6.0
+2026-06-12T09:00:00,CC,Upper B,BB Shoulder Press,3,8,50,7.0
+2026-06-12T09:00:00,CC,Upper B,BB Shoulder Press,4,8,50,8.0
+2026-06-12T09:00:00,CC,Upper B,DB Lateral Raise,1,10,8,7.0
+2026-06-12T09:00:00,CC,Upper B,DB Lateral Raise,2,10,8,8.0
+2026-06-12T09:00:00,CC,Upper B,DB Lateral Raise,3,10,8,8.0
+2026-06-12T09:00:00,CC,Upper B,Biceps Of Your Choice,1,8,25,7.0
+2026-06-12T09:00:00,CC,Upper B,Biceps Of Your Choice,2,8,25,8.0
+2026-06-12T09:00:00,CC,Upper B,Biceps Of Your Choice,3,10,25,10.0
+2026-06-04T09:00:00,JC,Lower B,BB RDL,1,8,140,8.0
+2026-06-04T09:00:00,JC,Lower B,BB RDL,2,6,140,9.0
+2026-06-04T09:00:00,JC,Lower B,BB RDL,3,6,140,9.0
+2026-06-04T09:00:00,JC,Lower B,BB RDL,4,6,140,9.0
+2026-06-04T09:00:00,JC,Lower B,Belt Squat,1,8,140,7.0
+2026-06-04T09:00:00,JC,Lower B,Belt Squat,2,8,140,8.0
+2026-06-04T09:00:00,JC,Lower B,Belt Squat,3,6,140,7.0
+2026-06-04T09:00:00,JC,Lower B,Belt Squat,4,6,140,8.0
+2026-06-04T09:00:00,JC,Lower B,Leg Extension (Double + Single),1,15,97.5,8.0
+2026-06-04T09:00:00,JC,Lower B,Leg Extension (Double + Single),2,12,97.5,8.0
+2026-06-04T09:00:00,JC,Lower B,Leg Extension (Double + Single),3,12,97.5,8.0
+2026-06-04T09:00:00,JC,Lower B,Leg Extension (Double + Single),4,10,97.5,8.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,1,8,110,7.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,2,6,140,9.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,3,8,120,5.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,4,4,130,10.0
+2026-06-10T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,1,20,0,8.0
+2026-06-10T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,2,10,0,7.0
+2026-06-10T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,3,10,0,8.0
+2026-06-10T09:00:00,MA,Lower B,Belt Squat,1,7,190,7.0
+2026-06-10T09:00:00,MA,Lower B,Belt Squat,2,7,190,8.0
+2026-06-10T09:00:00,MA,Lower B,Belt Squat,3,8,190,7.0
+2026-06-10T09:00:00,MA,Lower B,Hanging Straight Leg Raise,1,15,0,7.0
+2026-06-10T09:00:00,MA,Lower B,Hanging Straight Leg Raise,2,15,0,6.0
+2026-06-10T09:00:00,MA,Lower B,Hanging Straight Leg Raise,3,15,0,6.0
+2026-06-10T09:00:00,MA,Lower B,Single Leg Hip Thrust,1,7,40,8.0
+2026-06-10T09:00:00,MA,Lower B,Single Leg Hip Thrust,2,7,40,8.0
+2026-06-10T09:00:00,MA,Lower B,Single Leg Hip Thrust,3,7,40,10.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,1,8,110,7.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,2,6,140,9.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,3,8,120,5.0
+2026-06-10T09:00:00,MA,Lower B,BB RDL,4,4,130,10.0
+2026-06-10T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,1,20,0,8.0
+2026-06-10T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,2,10,0,7.0
+2026-06-10T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,3,10,0,8.0
+2026-06-10T09:00:00,MA,Lower B,Belt Squat,1,7,190,7.0
+2026-06-10T09:00:00,MA,Lower B,Belt Squat,2,7,190,8.0
+2026-06-10T09:00:00,MA,Lower B,Hanging Straight Leg Raise,1,15,0,7.0
+2026-06-10T09:00:00,MA,Lower B,Hanging Straight Leg Raise,2,15,0,6.0
+2026-06-10T09:00:00,MA,Lower B,Hanging Straight Leg Raise,3,15,0,6.0
+2026-06-10T09:00:00,MA,Lower B,Belt Squat,1,8,190,7.0
+2026-06-10T09:00:00,MA,Lower B,Single Leg Hip Thrust,1,7,40,8.0
+2026-06-10T09:00:00,MA,Lower B,Single Leg Hip Thrust,2,7,40,8.0
+2026-06-10T09:00:00,MA,Lower B,Single Leg Hip Thrust,3,7,40,10.0
+2026-06-04T09:00:00,RR,Upper B,Bench Pull,1,8,35,9.0
+2026-06-04T09:00:00,RR,Upper B,Bench Pull,2,8,35,8.0
+2026-06-04T09:00:00,RR,Upper B,Bench Pull,3,8,35,9.0
+2026-06-04T09:00:00,RR,Upper B,Bench Pull,4,8,35,10.0
+2026-06-04T09:00:00,RR,Upper B,BB Shoulder Press,1,8,20,9.0
+2026-06-04T09:00:00,RR,Upper B,BB Shoulder Press,2,6,20,10.0
+2026-06-04T09:00:00,RR,Upper B,BB Shoulder Press,3,8,17,6.0
+2026-06-04T09:00:00,RR,Upper B,DB Lateral Raise,1,8,4,7.0
+2026-06-04T09:00:00,RR,Upper B,DB Lateral Raise,2,8,5,10.0
+2026-06-04T09:00:00,RR,Upper B,BB Shoulder Press,1,8,20,9.0
+2026-06-04T09:00:00,RR,Upper B,DB Lateral Raise,1,8,4,8.0
+2026-06-04T09:00:00,RR,Upper B,Biceps Of Your Choice,1,8,17,8.0
+2026-06-04T09:00:00,RR,Upper B,Biceps Of Your Choice,2,8,17,8.0
+2026-06-04T09:00:00,RR,Upper B,Biceps Of Your Choice,3,8,17,8.0
+2026-06-10T09:00:00,SK,Upper A,Chin Ups,1,5,Blue Band,8.0
+2026-06-10T09:00:00,SK,Upper A,Chin Ups,2,5,Blue Band,7.0
+2026-06-10T09:00:00,SK,Upper A,Chin Ups,3,5,Blue Band,8.0
+2026-06-10T09:00:00,SK,Upper A,Chin Ups,4,5,Blue Band,9.0
+2026-06-10T09:00:00,SK,Upper A,Bench Press,1,6,30,6.0
+2026-06-10T09:00:00,SK,Upper A,Bench Press,2,6,30,7.0
+2026-06-10T09:00:00,SK,Upper A,Bench Press,3,6,30,7.0
+2026-06-10T09:00:00,SK,Upper A,Bench Press,4,6,30,7.0
+2026-06-10T09:00:00,SK,Upper A,Single Arm DB Row (Kneeling),1,8,22,7.0
+2026-06-10T09:00:00,SK,Upper A,Single Arm DB Row (Kneeling),2,8,22,8.0
+2026-06-10T09:00:00,SK,Upper A,Single Arm DB Row (Kneeling),3,8,22,9.0
+2026-06-10T09:00:00,SK,Upper A,Single Arm DB Row (Kneeling),4,8,22,9.0
+2026-06-10T09:00:00,SK,Upper A,Incline DB Bench Press,1,10,28,6.0
+2026-06-10T09:00:00,SK,Upper A,Incline DB Bench Press,2,10,28,7.0
+2026-06-10T09:00:00,SK,Upper A,Incline DB Bench Press,3,10,28,7.0
+2026-06-10T09:00:00,SK,Upper A,Incline DB Bench Press,4,10,27,9.0
+2026-06-10T09:00:00,SK,Lower B,BB RDL,1,8,50,6.0
+2026-06-10T09:00:00,SK,Lower B,BB RDL,2,8,60,8.0
+2026-06-10T09:00:00,SK,Lower B,BB RDL,3,6,70,7.0
+2026-06-10T09:00:00,SK,Lower B,SB Roll Out + Plank Hold,1,30,0,7.0
+2026-06-10T09:00:00,SK,Lower B,BB RDL,1,6,80,7.0
+2026-06-10T09:00:00,SK,Lower B,Belt Squat,1,8,100,8.0
+2026-06-10T09:00:00,SK,Lower B,Belt Squat,2,8,100,8.0
+2026-06-10T09:00:00,SK,Lower B,Belt Squat,3,8,100,9.0
+2026-06-10T09:00:00,SK,Lower B,Belt Squat,4,8,100,9.0
+2026-06-10T09:00:00,SK,Lower B,Leg Extension (Double + Single),1,8,32.5,8.0
+2026-06-10T09:00:00,SK,Lower B,Leg Extension (Double + Single),2,8,52.5,6.0
+2026-06-10T09:00:00,SK,Lower B,Leg Extension (Double + Single),3,8,52.5,7.0
+2026-06-10T09:00:00,SK,Lower B,Leg Extension (Double + Single),4,8,42.5,9.0
+2026-06-10T09:00:00,SK,Lower B,Single Leg Hip Thrust,1,16,22,8.0
+2026-06-10T09:00:00,SK,Lower B,Single Leg Hip Thrust,2,16,22,9.0
+2026-06-10T09:00:00,SK,Lower B,Single Leg Hip Thrust,3,16,22,10.0
+2026-06-10T09:00:00,TL,Upper B,Bench Pull,1,7,60,7.0
+2026-06-10T09:00:00,TL,Upper B,Bench Pull,2,8,50,4.0
+2026-06-10T09:00:00,TL,Upper B,Bench Pull,3,8,60,9.0
+2026-06-10T09:00:00,TL,Upper B,Bench Pull,4,7,60,9.0
+2026-06-10T09:00:00,TL,Upper B,BB Shoulder Press,1,7,30,6.0
+2026-06-10T09:00:00,TL,Upper B,BB Shoulder Press,2,8,30,8.0
+2026-06-10T09:00:00,TL,Upper B,BB Shoulder Press,3,7,35,9.0
+2026-06-10T09:00:00,TL,Upper B,BB Shoulder Press,4,6,35,9.0
+2026-06-10T09:00:00,TL,Upper B,DB Lateral Raise,1,8,4,6.0
+2026-06-10T09:00:00,TL,Upper B,DB Lateral Raise,2,8,6,9.0
+2026-06-10T09:00:00,TL,Upper B,DB Lateral Raise,3,8,6,10.0
+2026-06-10T09:00:00,TL,Upper B,Biceps Of Your Choice,1,8,14,8.0
+2026-06-10T09:00:00,TL,Upper B,Biceps Of Your Choice,2,8,14,9.0
+2026-06-10T09:00:00,TL,Upper B,Biceps Of Your Choice,3,7,14,10.0
+2026-06-11T09:00:00,TL,Lower A,BB High Pull,1,8,40,8.0
+2026-06-11T09:00:00,TL,Lower A,BB High Pull,2,8,40,8.0
+2026-06-11T09:00:00,TL,Lower A,BB High Pull,3,8,40,9.0
+2026-06-11T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),1,8,70,8.0
+2026-06-11T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),2,8,80,9.0
+2026-06-11T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),3,8,80,10.0
+2026-06-11T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),4,6,80,10.0
+2026-06-11T09:00:00,TL,Lower A,Front Foot Elevated Split Squat,1,7,22,10.0
+2026-06-11T09:00:00,TL,Lower A,Front Foot Elevated Split Squat,2,8,20,8.0
+2026-06-11T09:00:00,TL,Lower A,Front Foot Elevated Split Squat,3,8,20,9.0
+2026-06-14T09:00:00,JDT,Upper B,Bench Pull,1,10,50,9.0
+2026-06-14T09:00:00,JDT,Upper B,Bench Pull,2,10,50,9.0
+2026-06-14T09:00:00,JDT,Upper B,Bench Pull,3,10,50,9.0
+2026-06-14T09:00:00,JDT,Upper B,Half Kneeling Wall Thoracic Rotation,1,30,20,4.0
+2026-06-14T09:00:00,JDT,Upper B,Half Kneeling Wall Thoracic Rotation,2,30,20,4.0
+2026-06-14T09:00:00,JDT,Upper B,Half Kneeling Wall Thoracic Rotation,3,30,777,4.0
+2026-06-14T09:00:00,JDT,Lower B,BB RDL,1,50,100,0.0
+2026-06-14T09:00:00,JDT,Upper B,Bench Pull,1,20,100,
+2026-06-14T09:00:00,JDT,Lower A,BB High Pull,1,10,120,10.0
+2026-06-14T09:00:00,JDT,Upper B,Bench Pull,1,1,,
+2026-06-14T09:00:00,JDT,Lower A,BB High Pull,1,1,,
+2026-06-15T09:00:00,HM,Lower A,BB Back Squat (Heels Elevated),1,6,40,
+2026-06-15T09:00:00,HM,Lower A,BB Back Squat (Heels Elevated),2,6,60,
+2026-06-15T09:00:00,HM,Lower A,BB Back Squat (Heels Elevated),3,6,60,
+2026-06-15T09:00:00,HM,Lower A,Ankle Mobility Dorsiflexion,1,8,Body weight,
+2026-06-15T09:00:00,HM,Lower A,Ankle Mobility Dorsiflexion,2,8,Body weight,
+2026-06-15T09:00:00,HM,Lower A,Ankle Mobility Dorsiflexion,3,8,Body weight,
+2026-06-15T09:00:00,HM,Lower A,Front Foot Elevated Split Squat,1,8,20 DB,
+2026-06-15T09:00:00,HM,Lower A,Front Foot Elevated Split Squat,2,8,20 DB,
+2026-06-15T09:00:00,HM,Lower A,Front Foot Elevated Split Squat,3,8,20 DB,
+2026-06-15T09:00:00,SK,Lower A,BB High Pull,1,6,50,7.0
+2026-06-15T09:00:00,SK,Lower A,BB High Pull,2,6,50,7.0
+2026-06-15T09:00:00,SK,Lower A,BB High Pull,3,6,50,7.0
+2026-06-15T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),1,6,70,7.0
+2026-06-15T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),2,6,80,7.0
+2026-06-15T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),3,6,90,7.0
+2026-06-15T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),4,6,90,7.0
+2026-06-15T09:00:00,SK,Lower A,Front Foot Elevated Split Squat,1,16,22,7.0
+2026-06-15T09:00:00,SK,Lower A,Front Foot Elevated Split Squat,2,15,22,7.0
+2026-06-15T09:00:00,SK,Lower A,Front Foot Elevated Split Squat,3,16,22,7.0
+2026-06-15T09:00:00,SK,Lower A,GHD Anti-Lateral Flexion Hold,1,30,BW,7.0
+2026-06-15T09:00:00,SK,Lower A,GHD Anti-Lateral Flexion Hold,2,30,BW,7.0
+2026-06-15T09:00:00,SK,Lower A,GHD Anti-Lateral Flexion Hold,3,30,BW,7.0
+2026-06-12T09:00:00,SK,Upper B,Bench Pull,1,8,40,6.0
+2026-06-12T09:00:00,SK,Upper B,Bench Pull,2,8,40,6.0
+2026-06-12T09:00:00,SK,Upper B,Bench Pull,3,8,40,6.0
+2026-06-12T09:00:00,SK,Upper B,Bench Pull,4,8,40,6.0
+2026-06-12T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,1,12,,6.0
+2026-06-12T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,2,12,,6.0
+2026-06-12T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,3,12,,6.0
+2026-06-12T09:00:00,SK,Upper B,BB Shoulder Press,1,8,25,6.0
+2026-06-12T09:00:00,SK,Upper B,BB Shoulder Press,2,8,25,6.0
+2026-06-12T09:00:00,SK,Upper B,BB Shoulder Press,3,8,25,6.0
+2026-06-12T09:00:00,SK,Upper B,BB Shoulder Press,4,8,25,6.0
+2026-06-12T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,1,8,Red,6.0
+2026-06-12T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,2,8,Red,6.0
+2026-06-12T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,3,8,Red,6.0
+2026-06-12T09:00:00,SK,Upper B,DB Lateral Raise,1,10,12,6.0
+2026-06-12T09:00:00,SK,Upper B,DB Lateral Raise,2,10,12,6.0
+2026-06-12T09:00:00,SK,Upper B,DB Lateral Raise,3,10,12,6.0
+2026-06-12T09:00:00,SK,Upper B,Biceps of Your Choice,1,8,24,6.0
+2026-06-12T09:00:00,SK,Upper B,Biceps of Your Choice,2,8,24,6.0
+2026-06-12T09:00:00,SK,Upper B,Biceps of Your Choice,3,8,24,6.0
+2026-06-12T09:00:00,SK,Upper B,Pallof Press ISO Hold,1,20,Red,6.0
+2026-06-12T09:00:00,SK,Upper B,Pallof Press ISO Hold,2,20,Red,6.0
+2026-06-12T09:00:00,SK,Upper B,Pallof Press ISO Hold,3,20,Red,6.0
+2026-06-15T09:00:00,JDT,Lower A,Belt Squat,1,20,20,
+2026-06-15T09:00:00,JDT,Lower A,Belt Squat,2,999,999,
+2026-06-07T09:00:00,RR,Lower B,BB RDL,1,8,50,6.0
+2026-06-07T09:00:00,RR,Lower B,BB RDL,2,8,50,6.0
+2026-06-07T09:00:00,RR,Lower B,BB RDL,3,8,50,7.0
+2026-06-07T09:00:00,RR,Lower B,BB RDL,4,8,50,7.0
+2026-06-07T09:00:00,RR,Lower B,Leg Press,1,8,108,8.0
+2026-06-07T09:00:00,RR,Lower B,Leg Press,2,8,108,8.0
+2026-06-07T09:00:00,RR,Lower B,Leg Press,3,8,108,9.0
+2026-06-07T09:00:00,RR,Lower B,Leg Press,4,8,108,10.0
+2026-06-07T09:00:00,RR,Lower B,Hanging Straight Leg Raise,1,9,,7.0
+2026-06-07T09:00:00,RR,Lower B,Hanging Straight Leg Raise,2,9,,7.0
+2026-06-07T09:00:00,RR,Lower B,Hanging Straight Leg Raise,3,9,,7.0
+2026-06-07T09:00:00,RR,Lower B,Leg Extension,1,8,25,9.0
+2026-06-07T09:00:00,RR,Lower B,Leg Extension,2,8,25,9.0
+2026-06-07T09:00:00,RR,Lower B,Leg Extension,3,8,10,9.0
+2026-06-07T09:00:00,RR,Lower B,Leg Extension,4,8,10,10.0
+2026-06-07T09:00:00,RR,Lower B,Landmine Rotation,1,8,20,8.0
+2026-06-07T09:00:00,RR,Lower B,Landmine Rotation,2,8,25,9.0
+2026-06-07T09:00:00,RR,Lower B,Landmine Rotation,3,8,20,8.0
+2026-06-07T09:00:00,RR,Lower B,Single Leg Hip Thrust,1,8,55,8.0
+2026-06-07T09:00:00,RR,Lower B,Single Leg Hip Thrust,2,8,60,9.0
+2026-06-07T09:00:00,RR,Lower B,Single Leg Hip Thrust,3,8,65,9.0
+2026-06-07T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,1,10,12,8.0
+2026-06-07T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,2,10,12,8.0
+2026-06-07T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,3,10,12,8.0
+2026-06-09T09:00:00,RR,Upper A,Chin Ups,1,6,Green,7.0
+2026-06-09T09:00:00,RR,Upper A,Chin Ups,2,6,Green,7.0
+2026-06-09T09:00:00,RR,Upper A,Chin Ups,3,6,Green,7.0
+2026-06-09T09:00:00,RR,Upper A,Chin Ups,4,6,Green,8.0
+2026-06-09T09:00:00,RR,Upper A,Bench Press,1,6,30,5.0
+2026-06-09T09:00:00,RR,Upper A,Bench Press,2,6,30,6.0
+2026-06-09T09:00:00,RR,Upper A,Bench Press,3,6,30,6.0
+2026-06-09T09:00:00,RR,Upper A,Bench Press,4,6,30,8.0
+2026-06-09T09:00:00,RR,Upper A,Single Arm DB Row,1,8,12,5.0
+2026-06-09T09:00:00,RR,Upper A,Single Arm DB Row,2,8,12,6.0
+2026-06-09T09:00:00,RR,Upper A,Single Arm DB Row,3,8,14,6.0
+2026-06-09T09:00:00,RR,Upper A,Single Arm DB Row,4,8,14,7.0
+2026-06-09T09:00:00,RR,Upper A,Incline DB Bench Press,1,10,10,9.0
+2026-06-09T09:00:00,RR,Upper A,Incline DB Bench Press,2,10,10,10.0
+2026-06-09T09:00:00,RR,Upper A,Incline DB Bench Press,3,10,8,9.0
+2026-06-09T09:00:00,RR,Upper A,Incline DB Bench Press,4,10,8,9.0
+2026-06-09T09:00:00,RR,Upper A,Reverse DB Flys (Chest Supported),1,10,4,7.0
+2026-06-09T09:00:00,RR,Upper A,Reverse DB Flys (Chest Supported),2,10,4,7.0
+2026-06-09T09:00:00,RR,Upper A,Reverse DB Flys (Chest Supported),3,10,4,8.0
+2026-06-09T09:00:00,RR,Upper A,Plate Weighted Sit Ups,1,10,5,6.0
+2026-06-09T09:00:00,RR,Upper A,Plate Weighted Sit Ups,2,10,8,6.0
+2026-06-09T09:00:00,RR,Upper A,Plate Weighted Sit Ups,3,10,8,6.0
+2026-06-09T09:00:00,RR,Upper A,Swiss Ball Deadbug,1,8,4,3.0
+2026-06-09T09:00:00,RR,Upper A,Swiss Ball Deadbug,2,8,4,3.0
+2026-06-09T09:00:00,RR,Upper A,Swiss Ball Deadbug,3,8,4,3.0
+2026-06-14T09:00:00,AF,Lower B,BB RDL,1,8,55,
+2026-06-14T09:00:00,AF,Lower B,BB RDL,2,8,55,
+2026-06-14T09:00:00,AF,Lower B,BB RDL,3,8,60,
+2026-06-14T09:00:00,AF,Lower B,BB RDL,4,8,60,
+2026-06-14T09:00:00,AF,Lower B,Leg Press,1,8,108,
+2026-06-14T09:00:00,AF,Lower B,Leg Press,2,8,103,
+2026-06-14T09:00:00,AF,Lower B,Leg Press,3,8,103,
+2026-06-14T09:00:00,AF,Lower B,Leg Press,4,8,103,
+2026-06-14T09:00:00,AF,Lower B,Hanging Straight Leg Raise,1,10,,
+2026-06-14T09:00:00,AF,Lower B,Hanging Straight Leg Raise,2,10,,
+2026-06-14T09:00:00,AF,Lower B,Hanging Straight Leg Raise,3,10,,
+2026-06-14T09:00:00,AF,Lower B,Leg Extension,1,8,30,
+2026-06-14T09:00:00,AF,Lower B,Leg Extension,2,8,30,
+2026-06-14T09:00:00,AF,Lower B,Leg Extension,3,8,15,
+2026-06-14T09:00:00,AF,Lower B,Leg Extension,4,8,15,
+2026-06-14T09:00:00,AF,Lower B,Landmine Rotation,1,8,25,
+2026-06-14T09:00:00,AF,Lower B,Landmine Rotation,2,8,20,
+2026-06-14T09:00:00,AF,Lower B,Landmine Rotation,3,8,20,
+2026-06-14T09:00:00,AF,Lower B,Single Leg Hip Thrust,1,8,65,
+2026-06-14T09:00:00,AF,Lower B,Single Leg Hip Thrust,2,8,65,
+2026-06-14T09:00:00,AF,Lower B,Single Leg Hip Thrust,3,8,35,
+2026-06-10T09:00:00,RR,Lower A,BB High Pull,1,6,30,
+2026-06-10T09:00:00,RR,Lower A,BB High Pull,2,6,30,
+2026-06-10T09:00:00,RR,Lower A,BB High Pull,3,6,30,
+2026-06-10T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,1,5,,
+2026-06-10T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,2,5,,
+2026-06-10T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,3,5,,
+2026-06-10T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),1,8,50,
+2026-06-10T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),2,8,50,
+2026-06-10T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),3,8,55,
+2026-06-10T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,1,8,,
+2026-06-10T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,2,8,,
+2026-06-10T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,3,8,,
+2026-06-10T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,1,8,12,
+2026-06-10T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,2,8,12,
+2026-06-10T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,3,8,12,
+2026-06-10T09:00:00,RR,Lower A,GHD Anti-Lateral Flexion Hold,1,20,6,
+2026-06-10T09:00:00,RR,Lower A,GHD Anti-Lateral Flexion Hold,2,20,6,
+2026-06-10T09:00:00,RR,Lower A,GHD Anti-Lateral Flexion Hold,3,20,6,
+2026-06-10T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,1,8,,
+2026-06-10T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,2,8,,
+2026-06-10T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,3,8,,
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,1,6,green band,
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,2,6,green band,
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,3,6,green band,
+2026-06-09T09:00:00,AF,Upper A,Chin Ups,4,6,green band,
+2026-06-09T09:00:00,AF,Upper A,Bench Press,1,6,30,
+2026-06-09T09:00:00,AF,Upper A,Bench Press,2,6,30,
+2026-06-09T09:00:00,AF,Upper A,Bench Press,3,6,30,
+2026-06-09T09:00:00,AF,Upper A,Bench Press,4,6,30,
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row,1,8,14,0.0
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row,2,8,12,
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row,3,8,14,
+2026-06-09T09:00:00,AF,Upper A,Single Arm DB Row,4,8,14,
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,1,10,10,
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,2,10,10,
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,3,10,10,
+2026-06-09T09:00:00,AF,Upper A,Incline DB Bench Press,4,10,12,
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Flys (Chest Supported),1,10,4,0.0
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Flys (Chest Supported),2,10,4,
+2026-06-09T09:00:00,AF,Upper A,Reverse DB Flys (Chest Supported),3,10,4,
+2026-06-09T09:00:00,AF,Upper A,Plate Weighted Sit Ups,1,10,8,0.0
+2026-06-09T09:00:00,AF,Upper A,Plate Weighted Sit Ups,2,10,8,
+2026-06-09T09:00:00,AF,Upper A,Plate Weighted Sit Ups,3,10,8,
+2026-06-09T09:00:00,AF,Upper A,Swiss Ball Deadbug,1,8,5,0.0
+2026-06-09T09:00:00,AF,Upper A,Swiss Ball Deadbug,2,8,5,
+2026-06-09T09:00:00,AF,Upper A,Swiss Ball Deadbug,3,8,5,
+2026-06-10T09:00:00,AF,Lower A,BB High Pull,1,6,30,
+2026-06-10T09:00:00,AF,Lower A,BB High Pull,2,6,30,
+2026-06-10T09:00:00,AF,Lower A,BB High Pull,3,6,30,
+2026-06-10T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,1,5,,
+2026-06-10T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,2,5,,
+2026-06-10T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,3,5,,
+2026-06-10T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),1,8,50,
+2026-06-10T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),2,8,50,
+2026-06-10T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),3,8,50,
+2026-06-10T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),4,8,55,
+2026-06-10T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,1,8,,
+2026-06-10T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,2,8,,
+2026-06-10T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,3,8,,
+2026-06-10T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,1,8,12,
+2026-06-10T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,2,8,12,
+2026-06-10T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,3,8,12,
+2026-06-10T09:00:00,AF,Lower A,GHD Anti-Lateral Flexion Hold,1,25,5,
+2026-06-10T09:00:00,AF,Lower A,GHD Anti-Lateral Flexion Hold,2,25,6,
+2026-06-10T09:00:00,AF,Lower A,GHD Anti-Lateral Flexion Hold,3,25,6,
+2026-06-10T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,1,8,,
+2026-06-10T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,2,8,,
+2026-06-10T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,3,8,,
+2026-06-11T09:00:00,AF,Upper B,Bench Pull,1,8,35,
+2026-06-11T09:00:00,AF,Upper B,Bench Pull,2,8,35,
+2026-06-11T09:00:00,AF,Upper B,Bench Pull,3,8,35,
+2026-06-11T09:00:00,AF,Upper B,Bench Pull,4,8,35,
+2026-06-11T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,1,6,,
+2026-06-11T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,,
+2026-06-11T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,3,6,,
+2026-06-11T09:00:00,AF,Upper B,BB Shoulder Press,1,8,20,
+2026-06-11T09:00:00,AF,Upper B,BB Shoulder Press,2,8,22.5,
+2026-06-11T09:00:00,AF,Upper B,BB Shoulder Press,3,8,22.5,
+2026-06-11T09:00:00,AF,Upper B,BB Shoulder Press,4,8,22.5,
+2026-06-11T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,1,8,orange band,
+2026-06-11T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,2,8,orange band,
+2026-06-11T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,3,8,orange band,
+2026-06-11T09:00:00,AF,Upper B,DB Lateral Raise,1,8,5,
+2026-06-11T09:00:00,AF,Upper B,DB Lateral Raise,2,10,5,
+2026-06-11T09:00:00,AF,Upper B,DB Lateral Raise,3,8,6,
+2026-06-11T09:00:00,AF,Upper B,Biceps of Your Choice,1,8,17.5,
+2026-06-11T09:00:00,AF,Upper B,Biceps of Your Choice,2,8,20,
+2026-06-11T09:00:00,AF,Upper B,Biceps of Your Choice,3,8,20,
+2026-06-11T09:00:00,AF,Upper B,Pallof Press ISO Hold,1,20,red band,
+2026-06-11T09:00:00,AF,Upper B,Pallof Press ISO Hold,2,20,red band,
+2026-06-11T09:00:00,AF,Upper B,Pallof Press ISO Hold,3,20,red band,
+2026-06-13T09:00:00,AS,Upper B,Bench Pull,1,60,8,4.0
+2026-06-13T09:00:00,AS,Upper B,Bench Pull,2,60,8,4.0
+2026-06-13T09:00:00,AS,Upper B,Bench Pull,3,50,8,4.0
+2026-06-13T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,1,16,0,4.0
+2026-06-13T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,2,10,0,4.0
+2026-06-13T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,3,8,0,4.0
+2026-06-13T09:00:00,AS,Upper B,BB Shoulder Press,1,10,25,4.0
+2026-06-13T09:00:00,AS,Upper B,BB Shoulder Press,2,10,25,4.0
+2026-06-13T09:00:00,AS,Upper B,BB Shoulder Press,3,10,25,4.0
+2026-06-13T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,1,10,0,4.0
+2026-06-13T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,2,10,0,4.0
+2026-06-13T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,3,10,0,4.0
+2026-06-13T09:00:00,AS,Upper B,DB Lateral Raise,1,10,20,4.0
+2026-06-13T09:00:00,AS,Upper B,DB Lateral Raise,2,10,20,4.0
+2026-06-13T09:00:00,AS,Upper B,DB Lateral Raise,3,13,20,4.0
+2026-06-13T09:00:00,AS,Upper B,Biceps of Your Choice,1,10,24,4.0
+2026-06-13T09:00:00,AS,Upper B,Biceps of Your Choice,2,14,24,4.0
+2026-06-13T09:00:00,AS,Upper B,Biceps of Your Choice,3,10,24,4.0
+2026-06-15T09:00:00,RR,Upper B,Bench Pull,1,,,
+2026-06-15T09:00:00,RR,Upper B,Bench Pull,2,8,38,9.0
+2026-06-15T09:00:00,RR,Upper B,Bench Pull,3,8,38,8.0
+2026-06-15T09:00:00,RR,Upper B,Bench Pull,4,8,38,8.0
+2026-06-15T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,1,,,
+2026-06-15T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,,1.0
+2026-06-15T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,3,6,,1.0
+2026-06-15T09:00:00,RR,Upper B,BB Shoulder Press,1,,,
+2026-06-15T09:00:00,RR,Upper B,BB Shoulder Press,2,8,20,9.0
+2026-06-15T09:00:00,RR,Upper B,BB Shoulder Press,3,8,20,9.0
+2026-06-15T09:00:00,RR,Upper B,BB Shoulder Press,4,8,20,10.0
+2026-06-15T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,1,,,
+2026-06-15T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,2,8,Orange,6.0
+2026-06-15T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,3,8,Orange,6.0
+2026-06-15T09:00:00,RR,Upper B,DB Lateral Raise,1,,,
+2026-06-15T09:00:00,RR,Upper B,DB Lateral Raise,2,8,5,8.0
+2026-06-15T09:00:00,RR,Upper B,DB Lateral Raise,3,8,5,9.0
+2026-06-15T09:00:00,RR,Upper B,Biceps of Your Choice,1,,,
+2026-06-15T09:00:00,RR,Upper B,Biceps of Your Choice,2,8,17.5,8.0
+2026-06-15T09:00:00,RR,Upper B,Biceps of Your Choice,3,8,17.5,9.0
+2026-06-14T09:00:00,RR,Lower B,BB RDL,1,8,50,7.0
+2026-06-14T09:00:00,RR,Lower B,BB RDL,2,8,50,7.0
+2026-06-14T09:00:00,RR,Lower B,BB RDL,3,8,55,7.0
+2026-06-14T09:00:00,RR,Lower B,BB RDL,4,8,55,7.0
+2026-06-14T09:00:00,RR,Lower B,Leg Press,1,8,108,9.0
+2026-06-14T09:00:00,RR,Lower B,Leg Press,2,8,108,10.0
+2026-06-14T09:00:00,RR,Lower B,Leg Press,3,8,105,9.0
+2026-06-14T09:00:00,RR,Lower B,Leg Press,4,8,105,9.0
+2026-06-14T09:00:00,RR,Lower B,Hanging Straight Leg Raise,1,9,,8.0
+2026-06-14T09:00:00,RR,Lower B,Hanging Straight Leg Raise,2,9,,8.0
+2026-06-14T09:00:00,RR,Lower B,Hanging Straight Leg Raise,3,9,,8.0
+2026-06-14T09:00:00,RR,Lower B,Leg Extension,1,8,25,9.0
+2026-06-14T09:00:00,RR,Lower B,Leg Extension,2,8,30,10.0
+2026-06-14T09:00:00,RR,Lower B,Leg Extension,3,8,10,8.0
+2026-06-14T09:00:00,RR,Lower B,Leg Extension,4,8,10,8.0
+2026-06-14T09:00:00,RR,Lower B,Landmine Rotation,1,8,22.5,8.0
+2026-06-14T09:00:00,RR,Lower B,Landmine Rotation,2,8,22.5,8.0
+2026-06-14T09:00:00,RR,Lower B,Landmine Rotation,3,8,22.5,9.0
+2026-06-14T09:00:00,RR,Lower B,Single Leg Hip Thrust,1,8,35,7.0
+2026-06-14T09:00:00,RR,Lower B,Hip Thrust,1,8,65,9.0
+2026-06-14T09:00:00,RR,Lower B,Hip Thrust,2,8,65,10.0
+2026-06-15T09:00:00,MA,Lower B,BB RDL,1,120,6,6.0
+2026-06-15T09:00:00,MA,Lower B,BB RDL,2,130,6,8.0
+2026-06-15T09:00:00,MA,Lower B,BB RDL,3,130,6,9.0
+2026-06-15T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,1,20,,9.0
+2026-06-15T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,2,15,,8.0
+2026-06-15T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,3,15,,8.0
+2026-06-15T09:00:00,MA,Lower B,Leg Press,1,200,6,6.0
+2026-06-15T09:00:00,MA,Lower B,Leg Press,2,210,8,9.0
+2026-06-15T09:00:00,MA,Lower B,Leg Press,3,210,8,8.0
+2026-06-15T09:00:00,MA,Lower B,Hanging Straight Leg Raise,1,9,0,8.0
+2026-06-15T09:00:00,MA,Lower B,Hanging Straight Leg Raise,2,9,0,8.0
+2026-06-15T09:00:00,MA,Lower B,Hanging Straight Leg Raise,3,9,0,8.0
+2026-06-15T09:00:00,MA,Lower B,Single Leg Hip Thrust,1,5,150,8.0
+2026-06-15T09:00:00,MA,Lower B,Single Leg Hip Thrust,2,6,130,6.0
+2026-06-15T09:00:00,MA,Lower B,Single Leg Hip Thrust,3,6,130,7.0
+2026-06-13T09:00:00,MA,Upper A,Chin Ups,1,10,0,8.0
+2026-06-13T09:00:00,MA,Upper A,Chin Ups,2,10,0,
+2026-06-13T09:00:00,MA,Upper A,Chin Ups,3,10,0,
+2026-06-13T09:00:00,MA,Upper A,Bench Press,1,8,80,6.0
+2026-06-13T09:00:00,MA,Upper A,Bench Press,2,6,82.5,9.0
+2026-06-13T09:00:00,MA,Upper A,Bench Press,3,6,82.5,9.0
+2026-06-13T09:00:00,MA,Upper A,Single Arm DB Row,1,8,36,
+2026-06-13T09:00:00,MA,Upper A,Single Arm DB Row,2,8,36,
+2026-06-13T09:00:00,MA,Upper A,Single Arm DB Row,3,6,36,
+2026-06-13T09:00:00,MA,Upper A,Incline DB Bench Press,1,6,40,10.0
+2026-06-13T09:00:00,MA,Upper A,Incline DB Bench Press,2,6,38,
+2026-06-13T09:00:00,MA,Upper A,Incline DB Bench Press,3,6,38,
+2026-06-13T09:00:00,MA,Upper A,Plate Weighted Sit Ups,1,8,15,
+2026-06-13T09:00:00,MA,Upper A,Plate Weighted Sit Ups,2,8,15,
+2026-06-13T09:00:00,MA,Upper A,Plate Weighted Sit Ups,3,8,15,
+2026-06-11T09:00:00,RR,Upper B,Bench Pull,1,8,38,8.0
+2026-06-11T09:00:00,RR,Upper B,Bench Pull,2,8,38,9.0
+2026-06-11T09:00:00,RR,Upper B,Bench Pull,3,8,38,9.0
+2026-06-11T09:00:00,RR,Upper B,Bench Pull,4,8,38,9.0
+2026-06-11T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,1,6,0,1.0
+2026-06-11T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,0,1.0
+2026-06-11T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,3,6,0,1.0
+2026-06-11T09:00:00,RR,Upper B,BB Shoulder Press,1,8,20,8.0
+2026-06-11T09:00:00,RR,Upper B,BB Shoulder Press,2,8,20,9.0
+2026-06-11T09:00:00,RR,Upper B,BB Shoulder Press,3,8,20,9.0
+2026-06-11T09:00:00,RR,Upper B,BB Shoulder Press,4,8,20,10.0
+2026-06-11T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,1,8,ORANGE,6.0
+2026-06-11T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,2,8,ORANGE,7.0
+2026-06-11T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,3,8,ORANGE,7.0
+2026-06-11T09:00:00,RR,Upper B,DB Lateral Raise,1,8,5,9.0
+2026-06-11T09:00:00,RR,Upper B,DB Lateral Raise,2,8,5,9.0
+2026-06-11T09:00:00,RR,Upper B,DB Lateral Raise,3,8,5,10.0
+2026-06-11T09:00:00,RR,Upper B,Biceps of Your Choice,1,8,17.5,8.0
+2026-06-11T09:00:00,RR,Upper B,Biceps of Your Choice,2,8,17.5,8.0
+2026-06-11T09:00:00,RR,Upper B,Biceps of Your Choice,3,8,17.5,8.0
+2026-06-11T09:00:00,RR,Upper B,Pallof Press ISO Hold,1,20,RED,6.0
+2026-06-11T09:00:00,RR,Upper B,Pallof Press ISO Hold,2,20,RED,6.0
+2026-06-11T09:00:00,RR,Upper B,Pallof Press ISO Hold,3,20,RED,6.0
+2026-06-16T09:00:00,AF,Upper A,Chin Ups,1,8,green band,8.0
+2026-06-16T09:00:00,AF,Upper A,Chin Ups,2,8,green band,9.0
+2026-06-16T09:00:00,AF,Upper A,Chin Ups,3,8,green band,10.0
+2026-06-16T09:00:00,AF,Upper A,Bench Press,1,6,32,7.0
+2026-06-16T09:00:00,AF,Upper A,Bench Press,2,6,32,8.0
+2026-06-16T09:00:00,AF,Upper A,Bench Press,3,6,35,9.0
+2026-06-16T09:00:00,AF,Upper A,Bench Press,4,6,35,10.0
+2026-06-16T09:00:00,AF,Upper A,Single Arm DB Row,1,8,14,7.0
+2026-06-16T09:00:00,AF,Upper A,Single Arm DB Row,2,8,14,7.0
+2026-06-16T09:00:00,AF,Upper A,Single Arm DB Row,3,8,14,8.0
+2026-06-16T09:00:00,AF,Upper A,Single Arm DB Row,4,8,16,9.0
+2026-06-16T09:00:00,AF,Upper A,Incline DB Bench Press,1,10,12,8.0
+2026-06-16T09:00:00,AF,Upper A,Incline DB Bench Press,2,10,12,8.0
+2026-06-16T09:00:00,AF,Upper A,Incline DB Bench Press,3,8,14,9.0
+2026-06-16T09:00:00,AF,Upper A,Incline DB Bench Press,4,8,14,10.0
+2026-06-16T09:00:00,AF,Upper A,Reverse DB Flys (Chest Supported),1,10,4,7.0
+2026-06-16T09:00:00,AF,Upper A,Reverse DB Flys (Chest Supported),2,10,4,8.0
+2026-06-16T09:00:00,AF,Upper A,Reverse DB Flys (Chest Supported),3,10,4,9.0
+2026-06-16T09:00:00,AF,Upper A,Plate Weighted Sit Ups,1,8,15,8.0
+2026-06-16T09:00:00,AF,Upper A,Plate Weighted Sit Ups,2,8,15,8.0
+2026-06-16T09:00:00,AF,Upper A,Plate Weighted Sit Ups,3,10,15,9.0
+2026-06-16T09:00:00,AF,Upper A,Swiss Ball Deadbug,1,10,,7.0
+2026-06-16T09:00:00,AF,Upper A,Swiss Ball Deadbug,2,10,,7.0
+2026-06-16T09:00:00,AF,Upper A,Swiss Ball Deadbug,3,10,,7.0
+2026-06-16T09:00:00,RR,Upper A,Chin Ups,1,5,Green,5.0
+2026-06-16T09:00:00,RR,Upper A,Chin Ups,2,5,Green,5.0
+2026-06-16T09:00:00,RR,Upper A,Chin Ups,3,5,Blue,9.0
+2026-06-16T09:00:00,RR,Upper A,Chin Ups,4,5,Blue,10.0
+2026-06-16T09:00:00,RR,Upper A,Bench Press,1,6,32,7.0
+2026-06-16T09:00:00,RR,Upper A,Bench Press,2,6,32,7.0
+2026-06-16T09:00:00,RR,Upper A,Bench Press,3,6,35,8.0
+2026-06-16T09:00:00,RR,Upper A,Bench Press,4,6,35,9.0
+2026-06-16T09:00:00,RR,Upper A,Single Arm DB Row,1,8,14,8.0
+2026-06-16T09:00:00,RR,Upper A,Single Arm DB Row,2,8,14,8.0
+2026-06-16T09:00:00,RR,Upper A,Single Arm DB Row,3,8,14,9.0
+2026-06-16T09:00:00,RR,Upper A,Incline DB Bench Press,1,8,10,9.0
+2026-06-16T09:00:00,RR,Upper A,Incline DB Bench Press,2,8,10,8.0
+2026-06-16T09:00:00,RR,Upper A,Incline DB Bench Press,3,8,10,8.0
+2026-06-16T09:00:00,RR,Upper A,Incline DB Bench Press,4,10,10,9.0
+2026-06-16T09:00:00,RR,Upper A,Reverse DB Flys (Chest Supported),1,10,4,10.0
+2026-06-16T09:00:00,RR,Upper A,Reverse DB Flys (Chest Supported),2,10,3,10.0
+2026-06-16T09:00:00,RR,Upper A,Reverse DB Flys (Chest Supported),3,10,3,10.0
+2026-06-16T09:00:00,RR,Upper A,Plate Weighted Sit Ups,1,8,15,8.0
+2026-06-16T09:00:00,RR,Upper A,Plate Weighted Sit Ups,2,8,15,9.0
+2026-06-16T09:00:00,RR,Upper A,Plate Weighted Sit Ups,3,8,15,8.0
+2026-06-16T09:00:00,RR,Upper A,Swiss Ball Deadbug,1,8,0,6.0
+2026-06-16T09:00:00,RR,Upper A,Swiss Ball Deadbug,2,8,0,6.0
+2026-06-16T09:00:00,RR,Upper A,Swiss Ball Deadbug,3,8,0,6.0
+2026-06-16T09:00:00,CC,Upper A,Chin Ups,1,6,10,6.0
+2026-06-16T09:00:00,CC,Upper A,Chin Ups,2,6,10,8.0
+2026-06-16T09:00:00,CC,Upper A,Chin Ups,3,6,10,8.0
+2026-06-16T09:00:00,CC,Upper A,Bench Press,1,6,60,6.0
+2026-06-16T09:00:00,CC,Upper A,Bench Press,2,6,60,7.0
+2026-06-16T09:00:00,CC,Upper A,Bench Press,3,7,60,7.0
+2026-06-16T09:00:00,CC,Upper A,Bench Press,4,6,60,9.0
+2026-06-16T09:00:00,CC,Upper A,Single Arm DB Row,1,10,26,4.0
+2026-06-16T09:00:00,CC,Upper A,Single Arm DB Row,2,10,26,5.0
+2026-06-16T09:00:00,CC,Upper A,Single Arm DB Row,3,10,26,6.0
+2026-06-16T09:00:00,CC,Upper A,Single Arm DB Row,4,10,26,7.0
+2026-06-16T09:00:00,CC,Upper A,Incline DB Bench Press,1,12,18,3.0
+2026-06-16T09:00:00,CC,Upper A,Incline DB Bench Press,2,10,18,3.0
+2026-06-16T09:00:00,CC,Upper A,Incline DB Bench Press,3,10,20,5.0
+2026-06-16T09:00:00,CC,Upper A,Incline DB Bench Press,4,12,20,7.0
+2026-06-16T09:00:00,CC,Upper A,Reverse DB Flys (Chest Supported),1,5,8,6.0
+2026-06-16T09:00:00,CC,Upper A,Reverse DB Flys (Chest Supported),2,8,6,6.0
+2026-06-16T09:00:00,CC,Upper A,Reverse DB Flys (Chest Supported),3,10,5,6.0
+2026-06-16T09:00:00,SK,Upper A,Chin Ups,1,5,0,0.0
+2026-06-16T09:00:00,SK,Upper A,Chin Ups,2,5,0,
+2026-06-16T09:00:00,SK,Upper A,Chin Ups,3,5,0,
+2026-06-16T09:00:00,SK,Upper A,Chin Ups,4,5,0,
+2026-06-16T09:00:00,SK,Upper A,Bench Press,1,5,35,0.0
+2026-06-16T09:00:00,SK,Upper A,Bench Press,2,5,35,
+2026-06-16T09:00:00,SK,Upper A,Bench Press,3,5,35,
+2026-06-16T09:00:00,SK,Upper A,Bench Press,4,5,38,
+2026-06-16T09:00:00,SK,Upper A,Single Arm DB Row,1,22,8,0.0
+2026-06-16T09:00:00,SK,Upper A,Single Arm DB Row,2,22,8,
+2026-06-16T09:00:00,SK,Upper A,Single Arm DB Row,3,22,8,
+2026-06-16T09:00:00,SK,Upper A,Single Arm DB Row,4,22,8,
+2026-06-16T09:00:00,SK,Upper A,Incline DB Bench Press,1,8,32,0.0
+2026-06-16T09:00:00,SK,Upper A,Incline DB Bench Press,2,8,32,
+2026-06-16T09:00:00,SK,Upper A,Incline DB Bench Press,3,8,32,
+2026-06-16T09:00:00,SK,Upper A,Incline DB Bench Press,4,8,32,
+2026-06-16T09:00:00,SK,Upper A,Reverse DB Flys (Chest Supported),1,10,10,0.0
+2026-06-16T09:00:00,SK,Upper A,Reverse DB Flys (Chest Supported),2,10,10,
+2026-06-16T09:00:00,SK,Upper A,Reverse DB Flys (Chest Supported),3,10,10,
+2026-06-16T09:00:00,SK,Upper A,Plate Weighted Sit Ups,1,12,10,0.0
+2026-06-16T09:00:00,SK,Upper A,Plate Weighted Sit Ups,2,12,10,
+2026-06-16T09:00:00,SK,Upper A,Plate Weighted Sit Ups,3,12,10,
+2026-06-16T09:00:00,SK,Upper A,Swiss Ball Deadbug,1,20,0,0.0
+2026-06-16T09:00:00,SK,Upper A,Swiss Ball Deadbug,2,20,,
+2026-06-16T09:00:00,SK,Upper A,Swiss Ball Deadbug,3,20,,
+2026-06-16T09:00:00,TL,Lower A,BB High Pull,1,8,40,6.0
+2026-06-16T09:00:00,TL,Lower A,BB High Pull,2,8,45,7.0
+2026-06-16T09:00:00,TL,Lower A,BB High Pull,3,8,45,8.0
+2026-06-16T09:00:00,TL,Lower A,Hurdle Jump & Stick Landing,1,8,0,2.0
+2026-06-16T09:00:00,TL,Lower A,Hurdle Jump & Stick Landing,2,8,0,2.0
+2026-06-16T09:00:00,TL,Lower A,Hurdle Jump & Stick Landing,3,8,0,3.0
+2026-06-16T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),1,8,60,7.0
+2026-06-16T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),2,5,85,9.0
+2026-06-16T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),3,8,80,9.0
+2026-06-16T09:00:00,TL,Lower A,Ankle Mobility Dorsiflexion,1,15,0,1.0
+2026-06-16T09:00:00,TL,Lower A,Ankle Mobility Dorsiflexion,2,15,0,1.0
+2026-06-16T09:00:00,TL,Lower A,Ankle Mobility Dorsiflexion,3,15,0,1.0
+2026-06-16T09:00:00,TL,Lower A,Eccentric Hamstring Sliders,1,10,10,4.0
+2026-06-16T09:00:00,TL,Lower A,Single Leg Calf Raise on Step,1,10,8,6.0
+2026-06-16T09:00:00,TL,Lower A,Single Leg Calf Raise on Step,2,10,8,6.0
+2026-06-16T09:00:00,TL,Lower A,Single Leg Calf Raise on Step,3,10,8,6.0
+2026-06-16T09:00:00,JC,Lower A,BB High Pull,1,6,60,
+2026-06-16T09:00:00,JC,Lower A,BB High Pull,2,7,60,
+2026-06-16T09:00:00,JC,Lower A,BB High Pull,3,6,60,
+2026-06-16T09:00:00,JC,Lower A,BB Back Squat (Heels Elevated),1,8,105,
+2026-06-16T09:00:00,JC,Lower A,BB Back Squat (Heels Elevated),2,8,110,
+2026-06-16T09:00:00,JC,Lower A,BB Back Squat (Heels Elevated),3,6,110,
+2026-06-16T09:00:00,JC,Lower A,Front Foot Elevated Split Squat,1,8,28,
+2026-06-16T09:00:00,JC,Lower A,Front Foot Elevated Split Squat,2,8,28,
+2026-06-16T09:00:00,JC,Lower A,Front Foot Elevated Split Squat,3,8,28,
+2026-06-16T09:00:00,JC,Lower A,Single Leg Calf Raise on Step,1,12,40,
+2026-06-16T09:00:00,JC,Lower A,Single Leg Calf Raise on Step,2,12,40,
+2026-06-16T09:00:00,JC,Lower A,Single Leg Calf Raise on Step,3,12,40,
+2026-06-17T09:00:00,RR,Lower A,BB High Pull,1,6,30,6.0
+2026-06-17T09:00:00,RR,Lower A,BB High Pull,2,6,30,6.0
+2026-06-17T09:00:00,RR,Lower A,BB High Pull,3,6,32.5,6.0
+2026-06-17T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,1,5,,1.0
+2026-06-17T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,2,5,,1.0
+2026-06-17T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,3,5,,1.0
+2026-06-17T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),1,6,55,7.0
+2026-06-17T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),2,6,55,7.0
+2026-06-17T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),3,6,60,9.0
+2026-06-17T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,1,8,,1.0
+2026-06-17T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,2,8,,1.0
+2026-06-17T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,3,8,,1.0
+2026-06-17T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,1,8,12,8.0
+2026-06-17T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,2,8,12,7.0
+2026-06-17T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,3,8,14,8.0
+2026-06-17T09:00:00,RR,Lower A,GHD Anti-Lateral Flexion Hold,1,20,7,8.0
+2026-06-17T09:00:00,RR,Lower A,GHD Anti-Lateral Flexion Hold,2,20,7,8.0
+2026-06-17T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,1,8,,8.0
+2026-06-17T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,2,8,,7.0
+2026-06-17T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,3,8,,8.0
+2026-06-17T09:00:00,RR,Lower A,Single Leg Calf Raise on Step,1,8,14,6.0
+2026-06-17T09:00:00,RR,Lower A,Single Leg Calf Raise on Step,2,8,16,7.0
+2026-06-17T09:00:00,RR,Lower A,Single Leg Calf Raise on Step,3,8,16,7.0
+2026-06-17T09:00:00,HM,Upper B,Bench Pull,1,8,40,
+2026-06-17T09:00:00,HM,Upper B,Bench Pull,2,6,50,
+2026-06-17T09:00:00,HM,Upper B,Bench Pull,3,8,50,
+2026-06-17T09:00:00,HM,Upper B,BB Shoulder Press,1,8,25,
+2026-06-17T09:00:00,HM,Upper B,BB Shoulder Press,2,8,20,
+2026-06-17T09:00:00,HM,Upper B,BB Shoulder Press,3,8,20,
+2026-06-17T09:00:00,HM,Upper B,DB Lateral Raise,1,6,8,
+2026-06-17T09:00:00,HM,Upper B,DB Lateral Raise,2,6,8,
+2026-06-17T09:00:00,HM,Upper B,DB Lateral Raise,3,6,8,
+2026-06-17T09:00:00,HM,Upper B,Biceps of Your Choice,1,8,40,
+2026-06-17T09:00:00,HM,Upper B,Biceps of Your Choice,2,8,40,
+2026-06-17T09:00:00,HM,Upper B,Biceps of Your Choice,3,8,40,
+2026-06-16T09:00:00,CC,Lower A,BB High Pull,1,8,40,3.0
+2026-06-16T09:00:00,CC,Lower A,BB High Pull,2,6,50,5.0
+2026-06-16T09:00:00,CC,Lower A,BB High Pull,3,6,50,5.0
+2026-06-16T09:00:00,CC,Lower A,Hurdle Jump & Stick Landing,1,6,,
+2026-06-16T09:00:00,CC,Lower A,Hurdle Jump & Stick Landing,2,6,,
+2026-06-16T09:00:00,CC,Lower A,Hurdle Jump & Stick Landing,3,6,,
+2026-06-16T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),1,8,50,
+2026-06-16T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),2,8,70,
+2026-06-16T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),3,8,80,
+2026-06-16T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),4,8,90,
+2026-06-16T09:00:00,CC,Lower A,GHD Anti-Lateral Flexion Hold,1,30,10,
+2026-06-16T09:00:00,CC,Lower A,Single Leg Calf Raise on Step,1,10,16,
+2026-06-16T09:00:00,CC,Lower A,Single Leg Calf Raise on Step,2,10,16,
+2026-06-16T09:00:00,CC,Lower A,Single Leg Calf Raise on Step,3,10,16,
+2026-06-16T09:00:00,CC,Lower A,Belt Squat,1,10,50,2.0
+2026-06-16T09:00:00,CC,Lower A,Belt Squat,2,8,70,
+2026-06-16T09:00:00,CC,Lower A,Belt Squat,3,12,20,
+2026-06-16T09:00:00,CC,Lower A,Belt Squat,4,8,70,
+2026-06-16T09:00:00,CC,Lower A,Nordic Hamstring Curl,1,8,,
+2026-06-16T09:00:00,CC,Lower A,Nordic Hamstring Curl,2,8,,
+2026-06-16T09:00:00,CC,Lower A,Nordic Hamstring Curl,3,8,,
+2026-06-17T09:00:00,AF,Lower A,BB High Pull,1,6,32.5,7.0
+2026-06-17T09:00:00,AF,Lower A,BB High Pull,2,6,30,7.0
+2026-06-17T09:00:00,AF,Lower A,BB High Pull,3,6,32.5,7.0
+2026-06-17T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,1,5,0,2.0
+2026-06-17T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,2,5,,2.0
+2026-06-17T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,3,5,,2.0
+2026-06-17T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),1,6,60,9.0
+2026-06-17T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),2,6,57.25,7.0
+2026-06-17T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),3,6,60,8.0
+2026-06-17T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),4,6,60,9.0
+2026-06-17T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,1,8,0,1.0
+2026-06-17T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,2,8,,1.0
+2026-06-17T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,3,8,,1.0
+2026-06-17T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,1,8,14,8.0
+2026-06-17T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,2,8,14,8.0
+2026-06-17T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,3,8,14,8.0
+2026-06-17T09:00:00,AF,Lower A,GHD Anti-Lateral Flexion Hold,1,30,7,8.0
+2026-06-17T09:00:00,AF,Lower A,GHD Anti-Lateral Flexion Hold,2,25,7,8.0
+2026-06-17T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,1,8,0,7.0
+2026-06-17T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,2,8,,7.0
+2026-06-17T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,3,8,,7.0
+2026-06-17T09:00:00,AF,Lower A,Single Leg Calf Raise on Step,1,8,16,7.0
+2026-06-17T09:00:00,AF,Lower A,Single Leg Calf Raise on Step,2,8,16,7.0
+2026-06-17T09:00:00,AF,Lower A,Single Leg Calf Raise on Step,3,8,16,7.0
+2026-06-16T09:00:00,MA,Upper A,Chin Ups,1,10,0,
+2026-06-16T09:00:00,MA,Upper A,Chin Ups,2,10,0,
+2026-06-16T09:00:00,MA,Upper A,Bench Press,1,6,82.5,9.0
+2026-06-16T09:00:00,MA,Upper A,Bench Press,2,6,80,6.0
+2026-06-16T09:00:00,MA,Upper A,Bench Press,3,5,80,10.0
+2026-06-16T09:00:00,MA,Upper A,Single Arm DB Row,1,8,36,
+2026-06-16T09:00:00,MA,Upper A,Single Arm DB Row,2,8,36,
+2026-06-16T09:00:00,MA,Upper A,Single Arm DB Row,3,8,36,
+2026-06-16T09:00:00,MA,Upper A,Incline DB Bench Press,1,8,30,
+2026-06-16T09:00:00,MA,Upper A,Incline DB Bench Press,2,5,30,
+2026-06-16T09:00:00,MA,Upper A,Plate Weighted Sit Ups,1,8,25,
+2026-06-16T09:00:00,MA,Upper A,Plate Weighted Sit Ups,2,8,25,
+2026-06-16T09:00:00,MA,Upper A,Plate Weighted Sit Ups,3,8,25,
+2026-06-17T09:00:00,SK,Lower B,BB RDL,1,6,80,6.0
+2026-06-17T09:00:00,SK,Lower B,BB RDL,2,6,80,6.0
+2026-06-17T09:00:00,SK,Lower B,BB RDL,3,6,80,7.0
+2026-06-17T09:00:00,SK,Lower B,BB RDL,4,6,80,7.0
+2026-06-17T09:00:00,SK,Lower B,Leg Press,1,8,50,6.0
+2026-06-17T09:00:00,SK,Lower B,Leg Press,2,8,80,7.0
+2026-06-17T09:00:00,SK,Lower B,Leg Press,3,8,80,
+2026-06-17T09:00:00,SK,Lower B,Leg Press,4,8,90,
+2026-06-17T09:00:00,SK,Lower B,Hanging Straight Leg Raise,1,10,,
+2026-06-17T09:00:00,SK,Lower B,Hanging Straight Leg Raise,2,10,,
+2026-06-17T09:00:00,SK,Lower B,Hanging Straight Leg Raise,3,10,,
+2026-06-17T09:00:00,MA,Lower B,BB RDL,1,6,125,7.0
+2026-06-17T09:00:00,MA,Lower B,BB RDL,2,6,125,7.0
+2026-06-17T09:00:00,MA,Lower B,BB RDL,3,5,130,9.0
+2026-06-17T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,1,15,,8.0
+2026-06-17T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,2,15,,8.0
+2026-06-17T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,3,15,,8.0
+2026-06-17T09:00:00,MA,Lower B,Leg Press,1,200,8,7.0
+2026-06-17T09:00:00,MA,Lower B,Leg Press,2,200,8,7.0
+2026-06-17T09:00:00,MA,Lower B,Leg Press,3,200,8,7.0
+2026-06-17T09:00:00,MA,Lower B,Hanging Straight Leg Raise,1,10,0,8.0
+2026-06-17T09:00:00,MA,Lower B,Hanging Straight Leg Raise,2,10,0,8.0
+2026-06-17T09:00:00,MA,Lower B,Hanging Straight Leg Raise,3,10,0,8.0
+2026-06-17T09:00:00,MA,Lower B,Single Leg Hip Thrust,1,8,40,8.0
+2026-06-17T09:00:00,MA,Lower B,Single Leg Hip Thrust,2,8,40,8.0
+2026-06-17T09:00:00,MA,Lower B,Single Leg Hip Thrust,3,8,40,8.0
+2026-06-18T09:00:00,RR,Upper B,Bench Pull,1,6,37.5,7.0
+2026-06-18T09:00:00,RR,Upper B,Bench Pull,2,6,37.5,7.0
+2026-06-18T09:00:00,RR,Upper B,Bench Pull,3,6,40,8.0
+2026-06-18T09:00:00,RR,Upper B,Bench Pull,4,6,40,8.0
+2026-06-18T09:00:00,RR,Upper B,Bench Pull,5,6,42.5,9.0
+2026-06-18T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,1,6,,1.0
+2026-06-18T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,,1.0
+2026-06-18T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,3,6,,1.0
+2026-06-18T09:00:00,RR,Upper B,BB Shoulder Press,1,6,22.5,10.0
+2026-06-18T09:00:00,RR,Upper B,BB Shoulder Press,2,6,22.5,9.0
+2026-06-18T09:00:00,RR,Upper B,BB Shoulder Press,3,6,22.5,10.0
+2026-06-18T09:00:00,RR,Upper B,BB Shoulder Press,4,6,22.5,10.0
+2026-06-18T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,1,6,Red,8.0
+2026-06-18T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,2,6,Red,7.0
+2026-06-18T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,3,6,Red,8.0
+2026-06-18T09:00:00,RR,Upper B,DB Lateral Raise,1,10,5,8.0
+2026-06-18T09:00:00,RR,Upper B,DB Lateral Raise,2,10,5,10.0
+2026-06-18T09:00:00,RR,Upper B,DB Lateral Raise,3,10,5,10.0
+2026-06-18T09:00:00,RR,Upper B,Biceps of Your Choice,1,10,20,9.0
+2026-06-18T09:00:00,RR,Upper B,Biceps of Your Choice,2,10,20,9.0
+2026-06-18T09:00:00,RR,Upper B,Biceps of Your Choice,3,10,20,10.0
+2026-06-18T09:00:00,RR,Upper B,Pallof Press ISO Hold,1,20,Blue,6.0
+2026-06-18T09:00:00,RR,Upper B,Pallof Press ISO Hold,2,20,Blue,6.0
+2026-06-18T09:00:00,RR,Upper B,Pallof Press ISO Hold,3,20,Blue,6.0
+2026-06-18T09:00:00,AF,Upper B,Bench Pull,1,6,45.5,9.0
+2026-06-18T09:00:00,AF,Upper B,Bench Pull,2,6,37.5,7.0
+2026-06-18T09:00:00,AF,Upper B,Bench Pull,3,6,37.5,8.0
+2026-06-18T09:00:00,AF,Upper B,Bench Pull,4,6,40,8.0
+2026-06-18T09:00:00,AF,Upper B,Bench Pull,5,6,45.5,9.0
+2026-06-18T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,1,6,0,1.0
+2026-06-18T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,,1.0
+2026-06-18T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,3,63,,1.0
+2026-06-18T09:00:00,AF,Upper B,BB Shoulder Press,1,6,27.5,9.0
+2026-06-18T09:00:00,AF,Upper B,BB Shoulder Press,2,6,25,7.0
+2026-06-18T09:00:00,AF,Upper B,BB Shoulder Press,3,6,25,8.0
+2026-06-18T09:00:00,AF,Upper B,BB Shoulder Press,4,6,27.5,9.0
+2026-06-18T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,1,6,red band,8.0
+2026-06-18T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,2,6,red band,7.0
+2026-06-18T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,3,6,red band,8.0
+2026-06-18T09:00:00,AF,Upper B,DB Lateral Raise,1,10,6,10.0
+2026-06-18T09:00:00,AF,Upper B,DB Lateral Raise,2,10,6,9.0
+2026-06-18T09:00:00,AF,Upper B,DB Lateral Raise,3,10,6,10.0
+2026-06-18T09:00:00,AF,Upper B,Biceps of Your Choice,1,10,20,10.0
+2026-06-18T09:00:00,AF,Upper B,Biceps of Your Choice,2,10,20,9.0
+2026-06-18T09:00:00,AF,Upper B,Biceps of Your Choice,3,10,20,10.0
+2026-06-18T09:00:00,AF,Upper B,Pallof Press ISO Hold,1,20,blue band,7.0
+2026-06-18T09:00:00,AF,Upper B,Pallof Press ISO Hold,2,20,blue band,7.0
+2026-06-18T09:00:00,AF,Upper B,Pallof Press ISO Hold,3,20,blue band,7.0
+2026-06-18T09:00:00,JC,Upper B,Bench Pull,1,8,75,
+2026-06-18T09:00:00,JC,Upper B,Bench Pull,2,8,75,
+2026-06-18T09:00:00,JC,Upper B,Bench Pull,3,8,75,
+2026-06-18T09:00:00,JC,Upper B,DB Lateral Raise,1,12,14,
+2026-06-18T09:00:00,JC,Upper B,DB Lateral Raise,2,12,14,
+2026-06-18T09:00:00,JC,Upper B,DB Lateral Raise,3,12,14,
+2026-06-18T09:00:00,JC,Upper B,Biceps of Your Choice,1,12,16,
+2026-06-18T09:00:00,JC,Upper B,Biceps of Your Choice,2,12,16,
+2026-06-18T09:00:00,JC,Upper B,Biceps of Your Choice,3,12,16,
+2026-06-18T09:00:00,JC,Upper B,Cable Row,1,6,80,
+2026-06-18T09:00:00,JC,Upper B,Cable Row,2,10,75,
+2026-06-18T09:00:00,JC,Upper B,Cable Row,3,10,75,
+2026-06-18T09:00:00,MA,Upper B,Bench Pull,1,7,60,5.0
+2026-06-18T09:00:00,MA,Upper B,Bench Pull,2,5,70,8.0
+2026-06-18T09:00:00,MA,Upper B,Bench Pull,3,,70,
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Wall Thoracic Rotation,1,8,,
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Wall Thoracic Rotation,2,8,,
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Wall Thoracic Rotation,3,8,,
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Banded Cuban Press,1,7,,
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Banded Cuban Press,2,6,,
+2026-06-18T09:00:00,MA,Upper B,DB Lateral Raise,1,6,12,
+2026-06-18T09:00:00,MA,Upper B,DB Lateral Raise,2,6,12,
+2026-06-18T09:00:00,MA,Upper B,Biceps of Your Choice,1,16,5,
+2026-06-18T09:00:00,MA,Upper B,Biceps of Your Choice,2,16,4,
+2026-06-18T09:00:00,CC,Upper B,Bench Pull,1,10,40,2.0
+2026-06-18T09:00:00,CC,Upper B,Bench Pull,2,8,60,4.0
+2026-06-18T09:00:00,CC,Upper B,Bench Pull,3,8,60,5.0
+2026-06-18T09:00:00,CC,Upper B,Bench Pull,4,7,70,7.0
+2026-06-18T09:00:00,CC,Upper B,BB Shoulder Press,1,12,45,
+2026-06-18T09:00:00,CC,Upper B,BB Shoulder Press,2,12,45,
+2026-06-18T09:00:00,CC,Upper B,BB Shoulder Press,3,12,45,
+2026-06-18T09:00:00,CC,Upper B,BB Shoulder Press,4,12,45,
+2026-06-18T09:00:00,CC,Upper B,Half Kneeling Banded Cuban Press,1,5,,
+2026-06-18T09:00:00,CC,Upper B,Half Kneeling Banded Cuban Press,2,5,,
+2026-06-18T09:00:00,CC,Upper B,Half Kneeling Banded Cuban Press,3,5,,
+2026-06-18T09:00:00,CC,Upper B,DB Lateral Raise,1,8,10,
+2026-06-18T09:00:00,CC,Upper B,DB Lateral Raise,2,7,10,
+2026-06-18T09:00:00,CC,Upper B,DB Lateral Raise,3,7,10,
+2026-06-18T09:00:00,CC,Upper B,Biceps of Your Choice,1,8,28,
+2026-06-18T09:00:00,CC,Upper B,Biceps of Your Choice,2,8,28,
+2026-06-18T09:00:00,CC,Upper B,Biceps of Your Choice,3,8,28,
+2026-06-18T09:00:00,CC,Upper B,Cable Row,1,8,50,
+2026-06-18T09:00:00,CC,Upper B,Cable Row,2,8,55,
+2026-06-18T09:00:00,CC,Upper B,Cable Row,3,8,55,
+2026-06-18T09:00:00,CC,Lower B,BB RDL,1,12,50,
+2026-06-18T09:00:00,CC,Lower B,BB RDL,2,12,60,
+2026-06-18T09:00:00,CC,Lower B,BB RDL,3,8,60,
+2026-06-18T09:00:00,CC,Lower B,BB RDL,4,8,60,
+2026-06-18T09:00:00,CC,Lower B,SB Roll Out + Plank Hold,1,30,,
+2026-06-18T09:00:00,CC,Lower B,SB Roll Out + Plank Hold,2,30,,
+2026-06-18T09:00:00,CC,Lower B,SB Roll Out + Plank Hold,3,30,,
+2026-06-18T09:00:00,CC,Lower B,Hanging Straight Leg Raise,1,8,,
+2026-06-18T09:00:00,CC,Lower B,Hanging Straight Leg Raise,2,8,,
+2026-06-18T09:00:00,CC,Lower B,Hanging Straight Leg Raise,3,8,,
+2026-06-18T09:00:00,CC,Lower B,Leg Extension,1,12,30,
+2026-06-18T09:00:00,CC,Lower B,Leg Extension,2,15,40,
+2026-06-18T09:00:00,CC,Lower B,Leg Extension,3,14,50,
+2026-06-18T09:00:00,CC,Lower B,Leg Extension,4,12,50,
+2026-06-18T09:00:00,CC,Lower B,Landmine Rotation,1,12,25,
+2026-06-18T09:00:00,CC,Lower B,Landmine Rotation,2,8,30,
+2026-06-18T09:00:00,CC,Lower B,Landmine Rotation,3,8,30,
+2026-06-18T09:00:00,CC,Lower B,Single Leg Hip Thrust,1,10,36,
+2026-06-18T09:00:00,CC,Lower B,Single Leg Hip Thrust,2,10,36,
+2026-06-18T09:00:00,CC,Lower B,Single Leg Hip Thrust,3,10,36,
+2026-06-18T09:00:00,CC,Lower B,Belt Squat,1,10,50,
+2026-06-18T09:00:00,CC,Lower B,Belt Squat,2,10,70,
+2026-06-18T09:00:00,HM,Upper B,Bench Pull,1,6,40,
+2026-06-18T09:00:00,HM,Upper B,Bench Pull,2,6,40,
+2026-06-18T09:00:00,HM,Upper B,Bench Pull,3,6,45,
+2026-06-18T09:00:00,HM,Upper B,Bench Pull,4,6,45,
+2026-06-18T09:00:00,HM,Upper B,Bench Pull,5,6,45,
+2026-06-18T09:00:00,HM,Upper B,Bench Pull,6,6,45,
+2026-06-18T09:00:00,HM,Upper B,Half Kneeling Wall Thoracic Rotation,1,8,,
+2026-06-18T09:00:00,HM,Upper B,Half Kneeling Wall Thoracic Rotation,2,8,,
+2026-06-18T09:00:00,HM,Upper B,Half Kneeling Wall Thoracic Rotation,3,8,,
+2026-06-18T09:00:00,HM,Upper B,BB Shoulder Press,1,6,25,
+2026-06-18T09:00:00,HM,Upper B,BB Shoulder Press,2,6,30,
+2026-06-18T09:00:00,HM,Upper B,BB Shoulder Press,3,6,30,
+2026-06-18T09:00:00,HM,Upper B,Half Kneeling Banded Cuban Press,1,10,,
+2026-06-18T09:00:00,HM,Upper B,Half Kneeling Banded Cuban Press,2,10,,
+2026-06-18T09:00:00,HM,Upper B,Half Kneeling Banded Cuban Press,3,10,,
+2026-06-18T09:00:00,HM,Upper B,DB Lateral Raise,1,10,8,
+2026-06-18T09:00:00,HM,Upper B,DB Lateral Raise,2,10,8,
+2026-06-18T09:00:00,HM,Upper B,DB Lateral Raise,3,10,8,
+2026-06-18T09:00:00,HM,Upper B,Biceps of Your Choice,1,12,12,
+2026-06-18T09:00:00,HM,Upper B,Biceps of Your Choice,2,12,12,
+2026-06-18T09:00:00,HM,Upper B,Biceps of Your Choice,3,12,12,
+2026-06-18T09:00:00,HM,Upper B,Pallof Press ISO Hold,1,20,,
+2026-06-18T09:00:00,HM,Upper B,Pallof Press ISO Hold,2,20,,
+2026-06-18T09:00:00,HM,Upper B,Pallof Press ISO Hold,3,20,,
+2026-06-19T09:00:00,SK,Upper B,Bench Pull,1,6,40,6.0
+2026-06-19T09:00:00,SK,Upper B,Bench Pull,2,6,45,6.0
+2026-06-19T09:00:00,SK,Upper B,Bench Pull,3,6,45,6.0
+2026-06-19T09:00:00,SK,Upper B,Bench Pull,4,6,45,6.0
+2026-06-19T09:00:00,SK,Upper B,Bench Pull,5,6,45,6.0
+2026-06-19T09:00:00,SK,Upper B,Bench Pull,6,6,45,6.0
+2026-06-19T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,1,12,,6.0
+2026-06-19T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,2,12,,6.0
+2026-06-19T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,3,12,,6.0
+2026-06-19T09:00:00,SK,Upper B,BB Shoulder Press,1,8,30,6.0
+2026-06-19T09:00:00,SK,Upper B,BB Shoulder Press,2,8,30,6.0
+2026-06-19T09:00:00,SK,Upper B,BB Shoulder Press,3,8,30,6.0
+2026-06-19T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,1,8,,6.0
+2026-06-19T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,2,8,,6.0
+2026-06-19T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,3,8,,6.0
+2026-06-19T09:00:00,SK,Upper B,DB Lateral Raise,1,10,16,6.0
+2026-06-19T09:00:00,SK,Upper B,DB Lateral Raise,2,10,16,6.0
+2026-06-19T09:00:00,SK,Upper B,DB Lateral Raise,3,10,16,6.0
+2026-06-19T09:00:00,SK,Upper B,Biceps of Your Choice,1,10,24,6.0
+2026-06-19T09:00:00,SK,Upper B,Biceps of Your Choice,2,10,24,6.0
+2026-06-19T09:00:00,SK,Upper B,Biceps of Your Choice,3,10,24,6.0
+2026-06-19T09:00:00,SK,Upper B,Pallof Press ISO Hold,1,20,,6.0
+2026-06-19T09:00:00,SK,Upper B,Pallof Press ISO Hold,2,20,,6.0
+2026-06-19T09:00:00,SK,Upper B,Pallof Press ISO Hold,3,20,,6.0
+2026-06-17T09:00:00,ASy,Upper A,Chin Ups,1,8,15,
+2026-06-17T09:00:00,ASy,Upper A,Chin Ups,2,8,10,
+2026-06-17T09:00:00,ASy,Upper A,Chin Ups,3,5,10,
+2026-06-17T09:00:00,ASy,Upper A,Chin Ups,4,5,BW,
+2026-06-17T09:00:00,ASy,Upper A,Bench Press,1,70,6,
+2026-06-17T09:00:00,ASy,Upper A,Bench Press,2,65,6,
+2026-06-17T09:00:00,ASy,Upper A,Bench Press,3,55,10,
+2026-06-20T09:00:00,JDT,Upper B,Bench Pull,1,25,120,
+2026-06-20T09:00:00,JDT,Lower A,GHD Anti-Lateral Flexion Hold,1,20,50,
+2026-06-21T09:00:00,RR,Lower B,BB RDL,1,6,65,8.0
+2026-06-21T09:00:00,RR,Lower B,BB RDL,2,6,65,8.0
+2026-06-21T09:00:00,RR,Lower B,BB RDL,3,6,65,8.0
+2026-06-21T09:00:00,RR,Lower B,BB RDL,4,6,65,9.0
+2026-06-21T09:00:00,RR,Lower B,Leg Press,1,8,126,5.0
+2026-06-21T09:00:00,RR,Lower B,Leg Press,2,8,146,7.0
+2026-06-21T09:00:00,RR,Lower B,Leg Press,3,8,146,7.0
+2026-06-21T09:00:00,RR,Lower B,Leg Press,4,8,156,8.0
+2026-06-21T09:00:00,RR,Lower B,Hanging Straight Leg Raise,1,10,,8.0
+2026-06-21T09:00:00,RR,Lower B,Hanging Straight Leg Raise,2,10,,9.0
+2026-06-21T09:00:00,RR,Lower B,Hanging Straight Leg Raise,3,10,,9.0
+2026-06-21T09:00:00,RR,Lower B,Leg Extension,1,10,30,9.0
+2026-06-21T09:00:00,RR,Lower B,Leg Extension,2,10,30,10.0
+2026-06-21T09:00:00,RR,Lower B,Leg Extension,3,10,10,8.0
+2026-06-21T09:00:00,RR,Lower B,Leg Extension,4,10,10,9.0
+2026-06-21T09:00:00,RR,Lower B,Landmine Rotation,1,12,22.5,7.0
+2026-06-21T09:00:00,RR,Lower B,Landmine Rotation,2,12,22.5,8.0
+2026-06-21T09:00:00,RR,Lower B,Landmine Rotation,3,12,22.5,8.0
+2026-06-21T09:00:00,RR,Lower B,Single Leg Hip Thrust,1,10,40,8.0
+2026-06-21T09:00:00,RR,Lower B,Single Leg Hip Thrust,2,10,40,8.0
+2026-06-21T09:00:00,RR,Lower B,Single Leg Hip Thrust,3,10,40,9.0
+2026-06-21T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,1,10,16,7.0
+2026-06-21T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,2,10,16,7.0
+2026-06-21T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,3,10,16,8.0
+2026-06-18T09:00:00,AF,Lower B,BB RDL,1,6,65,8.0
+2026-06-18T09:00:00,AF,Lower B,BB RDL,2,6,65,9.0
+2026-06-18T09:00:00,AF,Lower B,BB RDL,3,6,65,8.0
+2026-06-18T09:00:00,AF,Lower B,BB RDL,4,6,65,9.0
+2026-06-18T09:00:00,AF,Lower B,Leg Press,1,8,126,7.0
+2026-06-18T09:00:00,AF,Lower B,Leg Press,2,8,146,8.0
+2026-06-18T09:00:00,AF,Lower B,Leg Press,3,8,146,8.0
+2026-06-18T09:00:00,AF,Lower B,Leg Press,4,8,156,10.0
+2026-06-18T09:00:00,AF,Lower B,Hanging Straight Leg Raise,1,10,,9.0
+2026-06-18T09:00:00,AF,Lower B,Hanging Straight Leg Raise,2,10,,9.0
+2026-06-18T09:00:00,AF,Lower B,Hanging Straight Leg Raise,3,10,,9.0
+2026-06-18T09:00:00,AF,Lower B,Leg Extension,1,10,30,8.0
+2026-06-18T09:00:00,AF,Lower B,Leg Extension,2,10,30,9.0
+2026-06-18T09:00:00,AF,Lower B,Leg Extension,3,10,15,9.0
+2026-06-18T09:00:00,AF,Lower B,Leg Extension,4,10,15,10.0
+2026-06-18T09:00:00,AF,Lower B,Landmine Rotation,1,12,22.5,7.0
+2026-06-18T09:00:00,AF,Lower B,Landmine Rotation,2,12,22.5,8.0
+2026-06-18T09:00:00,AF,Lower B,Landmine Rotation,3,12,22.5,9.0
+2026-06-18T09:00:00,AF,Lower B,Single Leg Hip Thrust,1,10,40,8.0
+2026-06-18T09:00:00,AF,Lower B,Single Leg Hip Thrust,2,10,40,8.0
+2026-06-18T09:00:00,AF,Lower B,Single Leg Hip Thrust,3,10,40,9.0
+2026-06-18T09:00:00,AF,Lower B,Single Leg Calf Raise on Step,1,10,16,7.0
+2026-06-18T09:00:00,AF,Lower B,Single Leg Calf Raise on Step,2,10,16,7.0
+2026-06-18T09:00:00,AF,Lower B,Single Leg Calf Raise on Step,3,10,16,8.0
+2026-06-15T09:00:00,AS,Lower A,BB High Pull,1,8,25,4.0
+2026-06-15T09:00:00,AS,Lower A,BB High Pull,2,8,25,4.0
+2026-06-15T09:00:00,AS,Lower A,BB High Pull,3,8,25,4.0
+2026-06-15T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,1,10,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,2,10,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,3,10,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),1,5,80,4.0
+2026-06-15T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),2,5,80,4.0
+2026-06-15T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),3,5,80,4.0
+2026-06-15T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,1,10,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,2,10,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,3,10,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Front Foot Elevated Split Squat,1,10,36,4.0
+2026-06-15T09:00:00,AS,Lower A,Front Foot Elevated Split Squat,2,10,36,4.0
+2026-06-15T09:00:00,AS,Lower A,GHD Anti-Lateral Flexion Hold,1,30,10,4.0
+2026-06-15T09:00:00,AS,Lower A,GHD Anti-Lateral Flexion Hold,2,30,10,4.0
+2026-06-15T09:00:00,AS,Lower A,GHD Anti-Lateral Flexion Hold,3,30,10,4.0
+2026-06-15T09:00:00,AS,Lower A,Eccentric Hamstring Sliders,1,15,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Eccentric Hamstring Sliders,2,15,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Eccentric Hamstring Sliders,3,15,BW,4.0
+2026-06-15T09:00:00,AS,Lower A,Single Leg Calf Raise on Step,1,20,20,4.0
+2026-06-15T09:00:00,AS,Lower A,Single Leg Calf Raise on Step,2,20,20,4.0
+2026-06-15T09:00:00,AS,Lower A,Single Leg Calf Raise on Step,3,20,20,4.0
+2026-06-15T09:00:00,AS,Lower A,Belt Squat,1,10,60,4.0
+2026-06-15T09:00:00,AS,Lower A,Belt Squat,2,10,70,4.0
+2026-06-15T09:00:00,AS,Lower A,Belt Squat,3,10,70,4.0
+2026-06-15T09:00:00,AS,Lower A,Belt Squat,4,8,50,4.0
+2026-06-15T09:00:00,AS,Lower A,Leg Curl,1,10,60,4.0
+2026-06-15T09:00:00,AS,Lower A,Leg Curl,2,10,60,4.0
+2026-06-17T09:00:00,AS,Upper A,Chin Ups,1,10,0,3.0
+2026-06-17T09:00:00,AS,Upper A,Chin Ups,2,10,0,3.0
+2026-06-17T09:00:00,AS,Upper A,Chin Ups,3,10,0,3.0
+2026-06-17T09:00:00,AS,Upper A,Bench Press,1,10,50,3.0
+2026-06-17T09:00:00,AS,Upper A,Bench Press,2,10,50,3.0
+2026-06-17T09:00:00,AS,Upper A,Bench Press,3,10,50,3.0
+2026-06-17T09:00:00,AS,Upper A,Single Arm DB Row,1,8,30,3.0
+2026-06-17T09:00:00,AS,Upper A,Single Arm DB Row,2,10,20,3.0
+2026-06-17T09:00:00,AS,Upper A,Single Arm DB Row,3,10,20,3.0
+2026-06-17T09:00:00,AS,Upper A,Incline DB Bench Press,1,8,40,3.0
+2026-06-17T09:00:00,AS,Upper A,Incline DB Bench Press,2,828,40,3.0
+2026-06-17T09:00:00,AS,Upper A,Reverse DB Flys (Chest Supported),1,10,32,3.0
+2026-06-17T09:00:00,AS,Upper A,Reverse DB Flys (Chest Supported),2,10,32,3.0
+2026-06-17T09:00:00,AS,Upper A,Plate Weighted Sit Ups,1,10,15,3.0
+2026-06-17T09:00:00,AS,Upper A,Plate Weighted Sit Ups,2,10,15,3.0
+2026-06-17T09:00:00,AS,Upper A,Plate Weighted Sit Ups,3,10,15,3.0
+2026-06-17T09:00:00,AS,Upper A,Plate Weighted Sit Ups,4,10,15,3.0
+2026-06-17T09:00:00,AS,Upper A,Swiss Ball Deadbug,1,20,10,3.0
+2026-06-17T09:00:00,AS,Upper A,Swiss Ball Deadbug,2,20,10,3.0
+2026-06-17T09:00:00,AS,Upper A,Swiss Ball Deadbug,3,20,10,3.0
+2026-06-17T09:00:00,AS,Upper A,Hammer Curl,1,10,12,3.0
+2026-06-17T09:00:00,AS,Upper A,Hammer Curl,2,10,12,3.0
+2026-06-17T09:00:00,AS,Lower B,BB RDL,1,10,50,5.0
+2026-06-17T09:00:00,AS,Lower B,BB RDL,2,10,50,5.0
+2026-06-17T09:00:00,AS,Lower B,SB Roll Out + Plank Hold,1,60,BW,5.0
+2026-06-17T09:00:00,AS,Lower B,SB Roll Out + Plank Hold,2,60,BW,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Press,1,70,10,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Press,2,70,10,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Press,3,60,10,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Press,4,60,10,5.0
+2026-06-17T09:00:00,AS,Lower B,Hanging Straight Leg Raise,1,20,0,5.0
+2026-06-17T09:00:00,AS,Lower B,Hanging Straight Leg Raise,2,20,0,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Extension,1,10,60,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Extension,2,10,60,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Extension,3,10,60,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Extension,4,10,60,5.0
+2026-06-17T09:00:00,AS,Lower B,Landmine Rotation,1,10,5,5.0
+2026-06-17T09:00:00,AS,Lower B,Landmine Rotation,2,10,5,5.0
+2026-06-17T09:00:00,AS,Lower B,Landmine Rotation,3,10,5,5.0
+2026-06-17T09:00:00,AS,Lower B,Single Leg Hip Thrust,1,10,40,5.0
+2026-06-17T09:00:00,AS,Lower B,Single Leg Hip Thrust,2,10,40,5.0
+2026-06-17T09:00:00,AS,Lower B,Single Leg Hip Thrust,3,10,40,5.0
+2026-06-17T09:00:00,AS,Lower B,Single Leg Calf Raise on Step,1,20,20,5.0
+2026-06-17T09:00:00,AS,Lower B,Single Leg Calf Raise on Step,2,20,20,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Curl,1,10,60,5.0
+2026-06-17T09:00:00,AS,Lower B,Leg Curl,2,10,60,5.0
+2026-06-18T09:00:00,AS,Upper B,Bench Pull,1,50,8,4.0
+2026-06-18T09:00:00,AS,Upper B,Bench Pull,2,50,8,4.0
+2026-06-18T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,1,10,10,4.0
+2026-06-18T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,2,10,10,4.0
+2026-06-18T09:00:00,AS,Upper B,BB Shoulder Press,1,10,25,4.0
+2026-06-18T09:00:00,AS,Upper B,BB Shoulder Press,2,10,25,4.0
+2026-06-18T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,1,10,10,4.0
+2026-06-18T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,2,10,10,4.0
+2026-06-18T09:00:00,AS,Upper B,DB Lateral Raise,1,10,24,4.0
+2026-06-18T09:00:00,AS,Upper B,DB Lateral Raise,2,10,24,4.0
+2026-06-18T09:00:00,AS,Upper B,DB Lateral Raise,3,10,24,4.0
+2026-06-18T09:00:00,AS,Upper B,Biceps of Your Choice,1,20,24,4.0
+2026-06-18T09:00:00,AS,Upper B,Biceps of Your Choice,2,20,24,4.0
+2026-06-18T09:00:00,AS,Upper B,Biceps of Your Choice,3,20,24,4.0
+2026-06-18T09:00:00,AS,Upper B,Biceps of Your Choice,4,20,24,4.0
+2026-06-18T09:00:00,AS,Upper B,Pull Ups,1,10,BW,4.0
+2026-06-18T09:00:00,AS,Upper B,Pull Ups,2,10,BW,4.0
+2026-06-21T09:00:00,TL,Lower A,BB High Pull,1,8,50,7.0
+2026-06-21T09:00:00,TL,Lower A,BB High Pull,2,7,55,9.0
+2026-06-21T09:00:00,TL,Lower A,BB High Pull,3,7,55,9.0
+2026-06-21T09:00:00,TL,Lower A,Hurdle Jump & Stick Landing,1,6,,8.0
+2026-06-21T09:00:00,TL,Lower A,Hurdle Jump & Stick Landing,2,6,,8.0
+2026-06-21T09:00:00,TL,Lower A,Hurdle Jump & Stick Landing,3,6,,8.0
+2026-06-21T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),1,8,60,7.0
+2026-06-21T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),2,8,80,8.0
+2026-06-21T09:00:00,TL,Lower A,BB Back Squat (Heels Elevated),3,6,85,9.0
+2026-06-21T09:00:00,TL,Lower A,Ankle Mobility Dorsiflexion,1,15,,8.0
+2026-06-21T09:00:00,TL,Lower A,Ankle Mobility Dorsiflexion,2,15,,8.0
+2026-06-21T09:00:00,TL,Lower A,Ankle Mobility Dorsiflexion,3,15,,8.0
+2026-06-21T09:00:00,TL,Lower A,Front Foot Elevated Split Squat,1,8,22,7.0
+2026-06-21T09:00:00,TL,Lower A,Front Foot Elevated Split Squat,2,8,22,8.0
+2026-06-22T09:00:00,RR,Lower A,BB High Pull,1,6,32.5,5.0
+2026-06-22T09:00:00,RR,Lower A,BB High Pull,2,6,32.5,6.0
+2026-06-22T09:00:00,RR,Lower A,BB High Pull,3,6,32.5,6.0
+2026-06-22T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,1,5,Grey,7.0
+2026-06-22T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,2,5,Grey,7.0
+2026-06-22T09:00:00,RR,Lower A,Hurdle Jump & Stick Landing,3,5,Grey,7.0
+2026-06-22T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),1,5,62.5,7.0
+2026-06-22T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),2,5,65,8.0
+2026-06-22T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),3,5,67.5,8.0
+2026-06-22T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),4,5,67.5,9.0
+2026-06-22T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,1,8,,1.0
+2026-06-22T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,2,8,,1.0
+2026-06-22T09:00:00,RR,Lower A,Ankle Mobility Dorsiflexion,3,8,,1.0
+2026-06-22T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,1,6,16,8.0
+2026-06-22T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,2,6,16,8.0
+2026-06-22T09:00:00,RR,Lower A,Front Foot Elevated Split Squat,3,6,16,9.0
+2026-06-22T09:00:00,RR,Lower A,GHD Anti-Lateral Flexion Hold,1,20,7,7.0
+2026-06-22T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,1,10,,8.0
+2026-06-22T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,2,10,,9.0
+2026-06-22T09:00:00,RR,Lower A,Eccentric Hamstring Sliders,3,10,,9.0
+2026-06-22T09:00:00,RR,Lower A,Single Leg Calf Raise on Step,1,10,16,8.0
+2026-06-22T09:00:00,RR,Lower A,Single Leg Calf Raise on Step,2,10,16,7.0
+2026-06-22T09:00:00,RR,Lower A,Single Leg Calf Raise on Step,3,10,16,8.0
+2026-06-21T09:00:00,HM,Lower A,BB High Pull,1,8,40,
+2026-06-21T09:00:00,HM,Lower A,BB High Pull,2,8,40,
+2026-06-21T09:00:00,HM,Lower A,BB Back Squat (Heels Elevated),1,8,40,
+2026-06-21T09:00:00,HM,Lower A,BB Back Squat (Heels Elevated),2,8,40,
+2026-06-21T09:00:00,HM,Lower A,BB Back Squat (Heels Elevated),3,8,45,
+2026-06-21T09:00:00,HM,Lower A,Front Foot Elevated Split Squat,1,8,16,
+2026-06-21T09:00:00,HM,Lower A,Front Foot Elevated Split Squat,2,8,16,
+2026-06-22T09:00:00,AF,Lower A,BB High Pull,1,6,32.5,7.0
+2026-06-22T09:00:00,AF,Lower A,BB High Pull,2,6,32.5,7.0
+2026-06-22T09:00:00,AF,Lower A,BB High Pull,3,6,32.5,8.0
+2026-06-22T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,1,5,grey hurdles,6.0
+2026-06-22T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,2,5,grey hurdles,6.0
+2026-06-22T09:00:00,AF,Lower A,Hurdle Jump & Stick Landing,3,5,grey hurdles,6.0
+2026-06-22T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),1,5,62.5,8.0
+2026-06-22T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),2,5,65,8.0
+2026-06-22T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),3,5,67.5,9.0
+2026-06-22T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),4,5,67.5,10.0
+2026-06-22T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,1,8,,1.0
+2026-06-22T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,2,8,,1.0
+2026-06-22T09:00:00,AF,Lower A,Ankle Mobility Dorsiflexion,3,8,,1.0
+2026-06-22T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,1,6,16,7.0
+2026-06-22T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,2,6,16,7.0
+2026-06-22T09:00:00,AF,Lower A,Front Foot Elevated Split Squat,3,6,18,8.0
+2026-06-22T09:00:00,AF,Lower A,GHD Anti-Lateral Flexion Hold,1,20,8,8.0
+2026-06-22T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,1,10,,7.0
+2026-06-22T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,2,10,,8.0
+2026-06-22T09:00:00,AF,Lower A,Eccentric Hamstring Sliders,3,10,,6.0
+2026-06-22T09:00:00,AF,Lower A,Single Leg Calf Raise on Step,1,10,16,7.0
+2026-06-22T09:00:00,AF,Lower A,Single Leg Calf Raise on Step,2,10,16,8.0
+2026-06-22T09:00:00,AF,Lower A,Single Leg Calf Raise on Step,3,10,16,8.0
+2026-06-22T09:00:00,JDT,Lower B,SL BB RDL,1,20,50,
+2026-06-22T09:00:00,JDT,Lower B,SL BB RDL,2,20,50,
+2026-06-22T09:00:00,JDT,Lower B,SL BB RDL,3,20,50,
+2026-06-22T09:00:00,JDT,Lower B,SL BB RDL,4,21,50,
+2026-06-18T09:00:00,ASy,Lower A,BB High Pull,1,10,40,4.0
+2026-06-18T09:00:00,ASy,Lower A,BB High Pull,2,10,40,4.0
+2026-06-18T09:00:00,ASy,Lower A,BB High Pull,3,10,40,4.0
+2026-06-18T09:00:00,ASy,Lower A,BB High Pull,4,10,40,4.0
+2026-06-18T09:00:00,ASy,Lower A,Hurdle Jump & Stick Landing,1,5,0,2.0
+2026-06-18T09:00:00,ASy,Lower A,Hurdle Jump & Stick Landing,2,5,0,2.0
+2026-06-18T09:00:00,ASy,Lower A,Hurdle Jump & Stick Landing,3,5,0,2.0
+2026-06-18T09:00:00,ASy,Lower A,Hurdle Jump & Stick Landing,4,5,0,2.0
+2026-06-18T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),1,8,60,4.0
+2026-06-18T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),2,8,80,6.0
+2026-06-18T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),3,8,70,5.0
+2026-06-18T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),4,8,70,4.0
+2026-06-18T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,1,10,12,3.0
+2026-06-18T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,2,10,12,3.0
+2026-06-18T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,3,10,12,3.0
+2026-06-18T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,4,10,12,3.0
+2026-06-18T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,5,10,12,3.0
+2026-06-18T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,6,10,12,3.0
+2026-06-22T09:00:00,JDT,Upper B,Bench Pull,1,100,,
+2026-06-22T09:00:00,JC,Lower B,BB RDL,1,6,150,
+2026-06-22T09:00:00,JC,Lower B,BB RDL,2,6,150,
+2026-06-22T09:00:00,JC,Lower B,BB RDL,3,6,150,
+2026-06-22T09:00:00,JC,Lower B,SB Roll Out + Plank Hold,1,45,,
+2026-06-22T09:00:00,JC,Lower B,SB Roll Out + Plank Hold,2,45,,
+2026-06-22T09:00:00,JC,Lower B,SB Roll Out + Plank Hold,3,45,,
+2026-06-22T09:00:00,JC,Lower B,Hanging Straight Leg Raise,1,10,,
+2026-06-22T09:00:00,JC,Lower B,Hanging Straight Leg Raise,2,10,,
+2026-06-22T09:00:00,JC,Lower B,Hanging Straight Leg Raise,3,10,,
+2026-06-22T09:00:00,JC,Lower B,Leg Extension,1,15,97.5,
+2026-06-22T09:00:00,JC,Lower B,Leg Extension,2,15,97.5,
+2026-06-22T09:00:00,JC,Lower B,Leg Extension,3,15,97.5,
+2026-06-22T09:00:00,JC,Lower B,Single Leg Hip Thrust,1,8,160,
+2026-06-22T09:00:00,JC,Lower B,Single Leg Hip Thrust,2,8,170,
+2026-06-22T09:00:00,JC,Lower B,Single Leg Hip Thrust,3,8,160,
+2026-06-22T09:00:00,JC,Lower B,Belt Squat,1,8,130,
+2026-06-22T09:00:00,JC,Lower B,Belt Squat,2,8,130,
+2026-06-22T09:00:00,JC,Lower B,Belt Squat,3,8,130,
+2026-06-22T09:00:00,CC,Upper A,Chin Ups,1,6,10,
+2026-06-22T09:00:00,CC,Upper A,Chin Ups,2,6,10,
+2026-06-22T09:00:00,CC,Upper A,Chin Ups,3,6,10,
+2026-06-22T09:00:00,CC,Upper A,Chin Ups,4,6,10,
+2026-06-22T09:00:00,CC,Upper A,Bench Press,1,10,40,
+2026-06-22T09:00:00,CC,Upper A,Bench Press,2,10,60,
+2026-06-22T09:00:00,CC,Upper A,Bench Press,3,6,65,
+2026-06-22T09:00:00,CC,Upper A,Bench Press,4,9,60,
+2026-06-22T09:00:00,CC,Upper A,Single Arm DB Row,1,8,28,
+2026-06-22T09:00:00,CC,Upper A,Single Arm DB Row,2,8,28,
+2026-06-22T09:00:00,CC,Upper A,Single Arm DB Row,3,8,28,
+2026-06-22T09:00:00,CC,Upper A,Incline DB Bench Press,1,8,20,
+2026-06-22T09:00:00,CC,Upper A,Incline DB Bench Press,2,8,20,
+2026-06-22T09:00:00,CC,Upper A,Incline DB Bench Press,3,10,22,
+2026-06-22T09:00:00,CC,Upper A,Reverse DB Flys (Chest Supported),1,8,4,
+2026-06-22T09:00:00,CC,Upper A,Reverse DB Flys (Chest Supported),2,10,4,
+2026-06-22T09:00:00,CC,Upper A,Reverse DB Flys (Chest Supported),3,18,4,
+2026-06-22T09:00:00,ASy,Upper A,Chin Ups,1,8,10,8.0
+2026-06-22T09:00:00,ASy,Upper A,Chin Ups,2,6,10,10.0
+2026-06-22T09:00:00,ASy,Upper A,Chin Ups,3,6,10,10.0
+2026-06-22T09:00:00,ASy,Upper A,Chin Ups,4,6,5,10.0
+2026-06-22T09:00:00,ASy,Upper A,Bench Press,1,8,60,5.0
+2026-06-22T09:00:00,ASy,Upper A,Bench Press,2,7,70,9.0
+2026-06-22T09:00:00,ASy,Upper A,Bench Press,3,6,65,9.0
+2026-06-22T09:00:00,ASy,Upper A,Bench Press,4,10,55,9.0
+2026-06-22T09:00:00,ASy,Upper A,Single Arm DB Row,1,10,30,8.0
+2026-06-22T09:00:00,ASy,Upper A,Single Arm DB Row,2,10,30,8.0
+2026-06-22T09:00:00,ASy,Upper A,Single Arm DB Row,3,10,30,9.0
+2026-06-22T09:00:00,ASy,Upper A,Single Arm DB Row,4,10,30,9.0
+2026-06-22T09:00:00,ASy,Upper A,Incline DB Bench Press,1,8,26,8.0
+2026-06-22T09:00:00,ASy,Upper A,Incline DB Bench Press,2,8,22,9.0
+2026-06-22T09:00:00,ASy,Upper A,Incline DB Bench Press,3,6,22,10.0
+2026-06-22T09:00:00,ASy,Upper A,Incline DB Bench Press,4,6,20,10.0
+2026-06-22T09:00:00,ASy,Upper A,Reverse DB Flys (Chest Supported),1,10,6,2.0
+2026-06-22T09:00:00,ASy,Upper A,Reverse DB Flys (Chest Supported),2,12,8,6.0
+2026-06-22T09:00:00,ASy,Upper A,Reverse DB Flys (Chest Supported),3,12,8,6.0
+2026-06-22T09:00:00,ASy,Upper A,Reverse DB Flys (Chest Supported),4,12,8,6.0
+2026-06-22T09:00:00,ASy,Upper A,Plate Weighted Sit Ups,1,12,25,7.0
+2026-06-22T09:00:00,ASy,Upper A,Plate Weighted Sit Ups,2,12,25,8.0
+2026-06-22T09:00:00,ASy,Upper A,Plate Weighted Sit Ups,3,10,25,9.0
+2026-06-22T09:00:00,ASy,Upper A,Swiss Ball Deadbug,1,20,0,5.0
+2026-06-22T09:00:00,ASy,Upper A,Tricep Pushdown,1,10,27,10.0
+2026-06-22T09:00:00,ASy,Upper A,Tricep Pushdown,2,6,27,10.0
+2026-06-22T09:00:00,ASy,Upper A,Tricep Pushdown,3,8,22,10.0
+2026-06-23T09:00:00,SK,Lower A,BB High Pull,1,6,15,6.0
+2026-06-23T09:00:00,SK,Lower A,BB High Pull,2,6,10,6.0
+2026-06-23T09:00:00,SK,Lower A,BB High Pull,3,6,10,6.0
+2026-06-23T09:00:00,SK,Lower A,BB High Pull,4,6,10,6.0
+2026-06-23T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),1,5,70,6.0
+2026-06-23T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),2,5,70,6.0
+2026-06-23T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),3,5,70,6.0
+2026-06-23T09:00:00,SK,Lower A,BB Back Squat (Heels Elevated),4,5,70,6.0
+2026-06-23T09:00:00,SK,Lower A,Ankle Mobility Dorsiflexion,1,8,,6.0
+2026-06-23T09:00:00,SK,Lower A,Ankle Mobility Dorsiflexion,2,8,,6.0
+2026-06-23T09:00:00,SK,Lower A,Ankle Mobility Dorsiflexion,3,8,,6.0
+2026-06-23T09:00:00,SK,Lower A,Front Foot Elevated Split Squat,1,12,26,6.0
+2026-06-23T09:00:00,SK,Lower A,Front Foot Elevated Split Squat,2,12,26,6.0
+2026-06-23T09:00:00,SK,Lower A,Front Foot Elevated Split Squat,3,12,26,6.0
+2026-06-23T09:00:00,SK,Lower A,GHD Anti-Lateral Flexion Hold,1,30,,6.0
+2026-06-23T09:00:00,SK,Lower A,GHD Anti-Lateral Flexion Hold,2,30,,6.0
+2026-06-23T09:00:00,SK,Lower A,GHD Anti-Lateral Flexion Hold,3,30,,6.0
+2026-06-23T09:00:00,SK,Lower A,Eccentric Hamstring Sliders,1,10,,6.0
+2026-06-23T09:00:00,SK,Lower A,Eccentric Hamstring Sliders,2,10,,6.0
+2026-06-23T09:00:00,SK,Lower A,Eccentric Hamstring Sliders,3,10,,6.0
+2026-06-22T09:00:00,JC,Upper A,Chin Ups,1,8,5,
+2026-06-22T09:00:00,JC,Upper A,Chin Ups,2,7,5,
+2026-06-22T09:00:00,JC,Upper A,Chin Ups,3,6,5,
+2026-06-22T09:00:00,JC,Upper A,Bench Press,1,6,80,
+2026-06-22T09:00:00,JC,Upper A,Bench Press,2,6,80,
+2026-06-22T09:00:00,JC,Upper A,Bench Press,3,6,80,
+2026-06-22T09:00:00,JC,Upper A,Single Arm DB Row,1,6,47.5,
+2026-06-22T09:00:00,JC,Upper A,Single Arm DB Row,2,6,47.5,
+2026-06-22T09:00:00,JC,Upper A,Single Arm DB Row,3,6,47.5,
+2026-06-22T09:00:00,JC,Upper A,Incline DB Bench Press,1,8,36,
+2026-06-22T09:00:00,JC,Upper A,Incline DB Bench Press,2,6,36,
+2026-06-22T09:00:00,JC,Upper A,Incline DB Bench Press,3,6,36,
+2026-06-22T09:00:00,JC,Upper A,Reverse DB Flys (Chest Supported),1,12,14,
+2026-06-22T09:00:00,JC,Upper A,Reverse DB Flys (Chest Supported),2,12,14,
+2026-06-22T09:00:00,JC,Upper A,Reverse DB Flys (Chest Supported),3,12,14,
+2026-06-23T09:00:00,CC,Lower A,BB High Pull,1,8,40,
+2026-06-23T09:00:00,CC,Lower A,BB High Pull,2,6,60,
+2026-06-23T09:00:00,CC,Lower A,BB High Pull,3,6,50,
+2026-06-23T09:00:00,CC,Lower A,BB High Pull,4,6,50,
+2026-06-23T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),1,8,50,
+2026-06-23T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),2,10,80,
+2026-06-23T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),3,8,90,
+2026-06-23T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),4,8,90,
+2026-06-23T09:00:00,CC,Lower A,Ankle Mobility Dorsiflexion,1,8,,
+2026-06-23T09:00:00,CC,Lower A,Ankle Mobility Dorsiflexion,2,8,,
+2026-06-23T09:00:00,CC,Lower A,Ankle Mobility Dorsiflexion,3,8,,
+2026-06-23T09:00:00,CC,Lower A,GHD Anti-Lateral Flexion Hold,1,30,10,
+2026-06-23T09:00:00,CC,Lower A,GHD Anti-Lateral Flexion Hold,2,30,10,
+2026-06-23T09:00:00,CC,Lower A,Calf Raise on Step,1,15,40,
+2026-06-23T09:00:00,CC,Lower A,Calf Raise on Step,2,15,40,
+2026-06-23T09:00:00,CC,Lower A,Calf Raise on Step,3,15,40,
+2026-06-23T09:00:00,CC,Lower A,Box Jump,1,6,,
+2026-06-23T09:00:00,CC,Lower A,Box Jump,2,6,,
+2026-06-23T09:00:00,CC,Lower A,Box Jump,3,6,,
+2026-06-23T09:00:00,ASy,Lower B,BB RDL,1,10,50,1.0
+2026-06-23T09:00:00,ASy,Lower B,BB RDL,2,10,60,1.0
+2026-06-23T09:00:00,ASy,Lower B,BB RDL,3,10,40,1.0
+2026-06-23T09:00:00,ASy,Lower B,Hanging Straight Leg Raise,1,10,8 - weighted knee raises as alternitave,4.0
+2026-06-23T09:00:00,ASy,Lower B,Hanging Straight Leg Raise,2,10,10,6.0
+2026-06-23T09:00:00,ASy,Lower B,Hanging Straight Leg Raise,3,10,10,6.0
+2026-06-23T09:00:00,ASy,Lower B,Hanging Straight Leg Raise,4,10,10,7.0
+2026-06-23T09:00:00,ASy,Lower B,Leg Extension,1,10,97.5 + blue band for added resistance,8.0
+2026-06-23T09:00:00,ASy,Lower B,Leg Extension,2,8,97.5 + blue band for added resistance,9.0
+2026-06-23T09:00:00,ASy,Lower B,Leg Extension,3,8,97.5 + blue band for added resistance,10.0
+2026-06-23T09:00:00,ASy,Lower B,Goblet Squat,1,10,26,1.0
+2026-06-23T09:00:00,ASy,Lower B,Goblet Squat,2,10,40,6.0
+2026-06-23T09:00:00,ASy,Lower B,Goblet Squat,3,10,40,7.0
+2026-06-23T09:00:00,ASy,Lower B,Goblet Squat,4,10,40,7.0
+2026-06-24T09:00:00,RR,Upper A,Chin Ups,1,5,Blue,7.0
+2026-06-24T09:00:00,RR,Upper A,Chin Ups,2,5,Blue,8.0
+2026-06-24T09:00:00,RR,Upper A,Chin Ups,3,5,Blue,9.0
+2026-06-24T09:00:00,RR,Upper A,Chin Ups,4,,Blue,9.0
+2026-06-24T09:00:00,RR,Upper A,Bench Press,1,6,35,9.0
+2026-06-24T09:00:00,RR,Upper A,Bench Press,2,6,35,10.0
+2026-06-24T09:00:00,RR,Upper A,Bench Press,3,6,35,10.0
+2026-06-24T09:00:00,RR,Upper A,Bench Press,4,6,32.5,9.0
+2026-06-24T09:00:00,RR,Upper A,Single Arm DB Row,1,10,16,9.0
+2026-06-24T09:00:00,RR,Upper A,Single Arm DB Row,2,10,16,9.0
+2026-06-24T09:00:00,RR,Upper A,Single Arm DB Row,3,10,16,10.0
+2026-06-24T09:00:00,RR,Upper A,Single Arm DB Row,4,10,16,10.0
+2026-06-24T09:00:00,RR,Upper A,Plate Weighted Sit Ups,1,12,15,10.0
+2026-06-24T09:00:00,RR,Upper A,Plate Weighted Sit Ups,2,12,10,8.0
+2026-06-24T09:00:00,RR,Upper A,Plate Weighted Sit Ups,3,12,10,9.0
+2026-06-24T09:00:00,RR,Upper A,Swiss Ball Deadbug,1,8,,5.0
+2026-06-24T09:00:00,RR,Upper A,Swiss Ball Deadbug,2,8,,6.0
+2026-06-24T09:00:00,RR,Upper A,Swiss Ball Deadbug,3,8,,5.0
+2026-06-24T09:00:00,AF,Upper A,Chin Ups,1,5,blue band,8.0
+2026-06-24T09:00:00,AF,Upper A,Chin Ups,2,5,blue band,9.0
+2026-06-24T09:00:00,AF,Upper A,Chin Ups,3,5,blue band,10.0
+2026-06-24T09:00:00,AF,Upper A,Chin Ups,4,8,green band,9.0
+2026-06-24T09:00:00,AF,Upper A,Bench Press,1,6,35,8.0
+2026-06-24T09:00:00,AF,Upper A,Bench Press,2,6,35,9.0
+2026-06-24T09:00:00,AF,Upper A,Bench Press,3,6,35,9.0
+2026-06-24T09:00:00,AF,Upper A,Bench Press,4,6,35,9.0
+2026-06-24T09:00:00,AF,Upper A,Single Arm DB Row,1,10,16,9.0
+2026-06-24T09:00:00,AF,Upper A,Single Arm DB Row,2,10,14,8.0
+2026-06-24T09:00:00,AF,Upper A,Single Arm DB Row,3,10,14,9.0
+2026-06-24T09:00:00,AF,Upper A,Single Arm DB Row,4,10,14,10.0
+2026-06-24T09:00:00,AF,Upper A,Plate Weighted Sit Ups,1,12,15,7.0
+2026-06-24T09:00:00,AF,Upper A,Plate Weighted Sit Ups,2,12,15,8.0
+2026-06-24T09:00:00,AF,Upper A,Plate Weighted Sit Ups,3,12,15,8.0
+2026-06-24T09:00:00,AF,Upper A,Swiss Ball Deadbug,1,10,,6.0
+2026-06-24T09:00:00,AF,Upper A,Swiss Ball Deadbug,2,10,,6.0
+2026-06-24T09:00:00,AF,Upper A,Swiss Ball Deadbug,3,10,,6.0
+2026-06-24T09:00:00,ASy,Upper B,Bench Pull,1,8,70,7.0
+2026-06-24T09:00:00,ASy,Upper B,Bench Pull,2,8,70,8.0
+2026-06-24T09:00:00,ASy,Upper B,Bench Pull,3,8,70,8.0
+2026-06-24T09:00:00,ASy,Upper B,Bench Pull,4,6,70,9.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Wall Thoracic Rotation,1,8,,1.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Wall Thoracic Rotation,2,8,,1.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Wall Thoracic Rotation,3,8,,1.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Wall Thoracic Rotation,4,8,,1.0
+2026-06-24T09:00:00,ASy,Upper B,BB Shoulder Press,1,8,40,6.0
+2026-06-24T09:00:00,ASy,Upper B,BB Shoulder Press,2,6,50,9.0
+2026-06-24T09:00:00,ASy,Upper B,BB Shoulder Press,3,4,50,10.0
+2026-06-24T09:00:00,ASy,Upper B,BB Shoulder Press,4,6,45,10.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Banded Cuban Press,1,8,,7.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Banded Cuban Press,2,8,,7.0
+2026-06-24T09:00:00,ASy,Upper B,Half Kneeling Banded Cuban Press,3,8,,7.0
+2026-06-24T09:00:00,ASy,Upper B,DB Lateral Raise,1,12,10,8.0
+2026-06-24T09:00:00,ASy,Upper B,DB Lateral Raise,2,12,10,9.0
+2026-06-24T09:00:00,ASy,Upper B,Biceps of Your Choice,1,8,20,9.0
+2026-06-24T09:00:00,ASy,Upper B,Biceps of Your Choice,2,6,20,9.0
+2026-06-24T09:00:00,ASy,Upper B,Biceps of Your Choice,3,6,18,10.0
+2026-06-24T09:00:00,ASy,Upper B,Biceps of Your Choice,4,4,18,10.0
+2026-06-23T09:00:00,CC,Upper B,Bench Pull,1,8,40,
+2026-06-23T09:00:00,CC,Upper B,Bench Pull,2,6,70,
+2026-06-23T09:00:00,CC,Upper B,Bench Pull,3,8,60,
+2026-06-23T09:00:00,CC,Upper B,Bench Pull,4,8,60,
+2026-06-23T09:00:00,CC,Upper B,BB Shoulder Press,1,10,50,
+2026-06-23T09:00:00,CC,Upper B,BB Shoulder Press,2,10,50,
+2026-06-23T09:00:00,CC,Upper B,BB Shoulder Press,3,10,50,
+2026-06-23T09:00:00,CC,Upper B,Half Kneeling Banded Cuban Press,1,1,,
+2026-06-23T09:00:00,CC,Upper B,Half Kneeling Banded Cuban Press,2,4,,
+2026-06-23T09:00:00,CC,Upper B,Half Kneeling Banded Cuban Press,3,4,,
+2026-06-23T09:00:00,CC,Upper B,DB Lateral Raise,1,12,5,
+2026-06-23T09:00:00,CC,Upper B,DB Lateral Raise,2,10,7,
+2026-06-23T09:00:00,CC,Upper B,DB Lateral Raise,3,10,7,
+2026-06-23T09:00:00,CC,Upper B,Biceps of Your Choice,1,12,12,
+2026-06-23T09:00:00,CC,Upper B,Biceps of Your Choice,2,12,12,
+2026-06-23T09:00:00,CC,Upper B,Biceps of Your Choice,3,10,12,
+2026-06-24T09:00:00,SK,Upper A,Chin Ups,1,5,Blue,
+2026-06-24T09:00:00,SK,Upper A,Chin Ups,2,5,Blue,
+2026-06-24T09:00:00,SK,Upper A,Chin Ups,3,5,Blue,
+2026-06-24T09:00:00,SK,Upper A,Chin Ups,4,5,Blue,
+2026-06-24T09:00:00,SK,Upper A,Bench Press,1,5,35,
+2026-06-24T09:00:00,SK,Upper A,Bench Press,2,5,35,
+2026-06-24T09:00:00,SK,Upper A,Bench Press,3,5,35,
+2026-06-24T09:00:00,SK,Upper A,Bench Press,4,5,40,
+2026-06-24T09:00:00,SK,Upper A,Single Arm DB Row,1,10,22,
+2026-06-24T09:00:00,SK,Upper A,Single Arm DB Row,2,10,22,
+2026-06-24T09:00:00,SK,Upper A,Single Arm DB Row,3,10,22,
+2026-06-24T09:00:00,SK,Upper A,Single Arm DB Row,4,10,22,
+2026-06-24T09:00:00,SK,Upper A,Incline DB Bench Press,1,8,32,
+2026-06-24T09:00:00,SK,Upper A,Incline DB Bench Press,2,8,32,
+2026-06-24T09:00:00,SK,Upper A,Incline DB Bench Press,3,8,32,
+2026-06-24T09:00:00,SK,Upper A,Incline DB Bench Press,4,8,32,
+2026-06-24T09:00:00,SK,Upper A,Reverse DB Flys (Chest Supported),1,12,10,
+2026-06-24T09:00:00,SK,Upper A,Reverse DB Flys (Chest Supported),2,12,10,
+2026-06-24T09:00:00,SK,Upper A,Reverse DB Flys (Chest Supported),3,12,10,
+2026-06-24T09:00:00,SK,Upper A,Plate Weighted Sit Ups,1,12,15,
+2026-06-24T09:00:00,SK,Upper A,Plate Weighted Sit Ups,2,12,10,
+2026-06-24T09:00:00,SK,Upper A,Plate Weighted Sit Ups,3,12,10,
+2026-06-20T09:00:00,MA,Lower B,BB RDL,1,7,130,7.0
+2026-06-20T09:00:00,MA,Lower B,BB RDL,2,7,130,7.0
+2026-06-20T09:00:00,MA,Lower B,BB RDL,3,7,130,7.0
+2026-06-20T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,1,15,,7.0
+2026-06-20T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,2,15,,7.0
+2026-06-20T09:00:00,MA,Lower B,SB Roll Out + Plank Hold,3,15,,7.0
+2026-06-20T09:00:00,MA,Lower B,Leg Press,1,7,320,7.0
+2026-06-20T09:00:00,MA,Lower B,Leg Press,2,8,320,7.0
+2026-06-20T09:00:00,MA,Lower B,Leg Press,3,8,320,7.0
+2026-06-20T09:00:00,MA,Lower B,Hanging Straight Leg Raise,1,10,,7.0
+2026-06-20T09:00:00,MA,Lower B,Hanging Straight Leg Raise,2,10,,7.0
+2026-06-20T09:00:00,MA,Lower B,Hanging Straight Leg Raise,3,10,,7.0
+2026-06-20T09:00:00,MA,Lower B,Single Leg Hip Thrust,1,8,40,7.0
+2026-06-20T09:00:00,MA,Lower B,Single Leg Hip Thrust,2,8,40,7.0
+2026-06-20T09:00:00,MA,Lower B,Single Leg Hip Thrust,3,12,40,7.0
+2026-06-18T09:00:00,MA,Upper B,Bench Pull,1,5,70,9.0
+2026-06-18T09:00:00,MA,Upper B,Bench Pull,2,5,70,9.0
+2026-06-18T09:00:00,MA,Upper B,Bench Pull,3,5,70,9.0
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Wall Thoracic Rotation,1,8,,9.0
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Wall Thoracic Rotation,2,8,,9.0
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Wall Thoracic Rotation,3,8,,9.0
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Banded Cuban Press,1,7,,9.0
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Banded Cuban Press,2,7,,9.0
+2026-06-18T09:00:00,MA,Upper B,Half Kneeling Banded Cuban Press,3,7,,9.0
+2026-06-18T09:00:00,MA,Upper B,DB Lateral Raise,1,6,12,9.0
+2026-06-18T09:00:00,MA,Upper B,DB Lateral Raise,2,6,12,9.0
+2026-06-18T09:00:00,MA,Upper B,DB Lateral Raise,3,6,12,9.0
+2026-06-18T09:00:00,MA,Upper B,Biceps of Your Choice,1,5,16,9.0
+2026-06-18T09:00:00,MA,Upper B,Biceps of Your Choice,2,6,16,9.0
+2026-06-18T09:00:00,MA,Upper B,Biceps of Your Choice,3,6,16,9.0
+2026-06-24T09:00:00,JDT,Lower B,Single Leg RDL,1,10,60,
+2026-06-25T09:00:00,RR,Upper B,Bench Pull,1,6,42.5,10.0
+2026-06-25T09:00:00,RR,Upper B,Bench Pull,2,6,40,9.0
+2026-06-25T09:00:00,RR,Upper B,Bench Pull,3,6,40,9.0
+2026-06-25T09:00:00,RR,Upper B,Bench Pull,4,6,40,10.0
+2026-06-25T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,1,6,,1.0
+2026-06-25T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,,1.0
+2026-06-25T09:00:00,RR,Upper B,Half Kneeling Wall Thoracic Rotation,3,6,,1.0
+2026-06-25T09:00:00,RR,Upper B,BB Shoulder Press,1,6,22.5,8.0
+2026-06-25T09:00:00,RR,Upper B,BB Shoulder Press,2,6,22.5,9.0
+2026-06-25T09:00:00,RR,Upper B,BB Shoulder Press,3,6,22.5,9.0
+2026-06-25T09:00:00,RR,Upper B,BB Shoulder Press,4,6,25,10.0
+2026-06-25T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,1,10,Red,9.0
+2026-06-25T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,2,10,Red,10.0
+2026-06-25T09:00:00,RR,Upper B,Half Kneeling Banded Cuban Press,3,10,Red,9.0
+2026-06-25T09:00:00,RR,Upper B,DB Lateral Raise,1,10,4,8.0
+2026-06-25T09:00:00,RR,Upper B,DB Lateral Raise,2,10,4,8.0
+2026-06-25T09:00:00,RR,Upper B,DB Lateral Raise,3,10,5,9.0
+2026-06-25T09:00:00,RR,Upper B,Biceps of Your Choice,1,10,20,9.0
+2026-06-25T09:00:00,RR,Upper B,Biceps of Your Choice,2,10,20,9.0
+2026-06-25T09:00:00,RR,Upper B,Biceps of Your Choice,3,10,20,10.0
+2026-06-25T09:00:00,RR,Upper B,Pallof Press ISO Hold,1,20,Red,5.0
+2026-06-25T09:00:00,RR,Upper B,Pallof Press ISO Hold,2,20,Red,7.0
+2026-06-25T09:00:00,RR,Upper B,Pallof Press ISO Hold,3,20,Red,7.0
+2026-06-23T09:00:00,CC,Lower B,BB RDL,1,8,60,
+2026-06-23T09:00:00,CC,Lower B,BB RDL,2,8,80,
+2026-06-23T09:00:00,CC,Lower B,BB RDL,3,8,80,
+2026-06-23T09:00:00,CC,Lower B,Hanging Straight Leg Raise,1,8,,
+2026-06-23T09:00:00,CC,Lower B,Hanging Straight Leg Raise,2,8,,
+2026-06-23T09:00:00,CC,Lower B,Hanging Straight Leg Raise,3,8,,
+2026-06-23T09:00:00,CC,Lower B,Leg Extension,1,14,40,
+2026-06-23T09:00:00,CC,Lower B,Leg Extension,2,12,50,
+2026-06-23T09:00:00,CC,Lower B,Leg Extension,3,10,60,
+2026-06-23T09:00:00,CC,Lower B,Leg Extension,4,10,70,
+2026-06-23T09:00:00,CC,Lower B,Hip Thrust,1,10,60,
+2026-06-23T09:00:00,CC,Lower B,Hip Thrust,2,10,100,
+2026-06-23T09:00:00,CC,Lower B,Hip Thrust,3,10,100,
+2026-06-23T09:00:00,CC,Lower B,Belt Squat,1,8,60,
+2026-06-23T09:00:00,CC,Lower B,Belt Squat,2,8,80,
+2026-06-23T09:00:00,CC,Lower B,Belt Squat,3,8,80,
+2026-06-23T09:00:00,CC,Lower B,Nordic Hamstring Curl,1,8,,
+2026-06-23T09:00:00,CC,Lower B,Nordic Hamstring Curl,2,8,,
+2026-06-23T09:00:00,CC,Lower B,Nordic Hamstring Curl,3,8,,
+2026-06-25T09:00:00,AF,Upper B,Bench Pull,1,6,42.5,9.0
+2026-06-25T09:00:00,AF,Upper B,Bench Pull,2,6,42.5,9.0
+2026-06-25T09:00:00,AF,Upper B,Bench Pull,3,6,42.5,10.0
+2026-06-25T09:00:00,AF,Upper B,Bench Pull,4,6,42.5,10.0
+2026-06-25T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,1,6,,9.0
+2026-06-25T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,2,6,,9.0
+2026-06-25T09:00:00,AF,Upper B,Half Kneeling Wall Thoracic Rotation,3,6,,9.0
+2026-06-25T09:00:00,AF,Upper B,BB Shoulder Press,1,6,27.5,8.0
+2026-06-25T09:00:00,AF,Upper B,BB Shoulder Press,2,6,27.5,8.0
+2026-06-25T09:00:00,AF,Upper B,BB Shoulder Press,3,6,27.5,8.0
+2026-06-25T09:00:00,AF,Upper B,BB Shoulder Press,4,6,30,10.0
+2026-06-25T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,1,10,red band,9.0
+2026-06-25T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,2,10,red band,10.0
+2026-06-25T09:00:00,AF,Upper B,Half Kneeling Banded Cuban Press,3,8,red band,9.0
+2026-06-25T09:00:00,AF,Upper B,DB Lateral Raise,1,10,6,9.0
+2026-06-25T09:00:00,AF,Upper B,DB Lateral Raise,2,10,6,10.0
+2026-06-25T09:00:00,AF,Upper B,DB Lateral Raise,3,10,6,10.0
+2026-06-25T09:00:00,AF,Upper B,Biceps of Your Choice,1,10,20,8.0
+2026-06-25T09:00:00,AF,Upper B,Biceps of Your Choice,2,10,20,9.0
+2026-06-25T09:00:00,AF,Upper B,Biceps of Your Choice,3,10,22.5,10.0
+2026-06-25T09:00:00,AF,Upper B,Pallof Press ISO Hold,1,20,,7.0
+2026-06-25T09:00:00,AF,Upper B,Pallof Press ISO Hold,2,20,,7.0
+2026-06-25T09:00:00,AF,Upper B,Pallof Press ISO Hold,3,20,,8.0
+2026-06-25T09:00:00,MA,Upper A,Chin Ups,1,10,5,
+2026-06-25T09:00:00,MA,Upper A,Chin Ups,2,10,5,
+2026-06-25T09:00:00,MA,Upper A,Chin Ups,3,10,2,
+2026-06-25T09:00:00,MA,Upper A,Bench Press,1,6,82.5,
+2026-06-25T09:00:00,MA,Upper A,Bench Press,2,6,82.5,
+2026-06-25T09:00:00,MA,Upper A,Bench Press,3,6,82.5,
+2026-06-25T09:00:00,MA,Upper A,Single Arm DB Row,1,8,40,
+2026-06-25T09:00:00,MA,Upper A,Single Arm DB Row,2,8,40,
+2026-06-25T09:00:00,MA,Upper A,Single Arm DB Row,3,8,40,
+2026-06-25T09:00:00,MA,Upper A,Reverse DB Flys (Chest Supported),1,8,10,
+2026-06-25T09:00:00,MA,Upper A,Reverse DB Flys (Chest Supported),2,8,10,
+2026-06-25T09:00:00,MA,Upper A,Reverse DB Flys (Chest Supported),3,8,10,
+2026-06-25T09:00:00,MA,Upper A,Plate Weighted Sit Ups,1,12,25,
+2026-06-25T09:00:00,MA,Upper A,Plate Weighted Sit Ups,2,12,25,
+2026-06-25T09:00:00,MA,Upper A,Plate Weighted Sit Ups,3,12,25,
+2026-06-25T09:00:00,MA,Upper A,Incline DB Bench Press,1,7,70,
+2026-06-25T09:00:00,MA,Upper A,Incline DB Bench Press,2,7,70,
+2026-06-25T09:00:00,MA,Upper A,Incline DB Bench Press,3,7,70,
+2026-06-25T09:00:00,SK,Lower B,BB RDL,1,5,80,
+2026-06-25T09:00:00,SK,Lower B,BB RDL,2,5,80,
+2026-06-25T09:00:00,SK,Lower B,BB RDL,3,5,80,
+2026-06-25T09:00:00,SK,Lower B,BB RDL,4,5,80,
+2026-06-25T09:00:00,SK,Lower B,Leg Press,1,6,90,
+2026-06-25T09:00:00,SK,Lower B,Leg Press,2,6,90,
+2026-06-25T09:00:00,SK,Lower B,Leg Press,3,6,90,
+2026-06-25T09:00:00,SK,Lower B,Hanging Straight Leg Raise,1,10,,
+2026-06-25T09:00:00,SK,Lower B,Hanging Straight Leg Raise,2,10,,
+2026-06-25T09:00:00,SK,Lower B,Hanging Straight Leg Raise,3,10,,
+2026-06-25T09:00:00,SK,Lower B,Leg Extension,1,10,60,
+2026-06-25T09:00:00,SK,Lower B,Leg Extension,2,10,30,
+2026-06-25T09:00:00,SK,Lower B,Leg Extension,3,10,60,
+2026-06-25T09:00:00,SK,Lower B,Leg Extension,4,10,30,
+2026-06-25T09:00:00,SK,Lower B,Landmine Rotation,1,5,,
+2026-06-25T09:00:00,SK,Lower B,Landmine Rotation,2,5,,
+2026-06-25T09:00:00,SK,Lower B,Landmine Rotation,3,5,,
+2026-06-26T09:00:00,SK,Upper B,Bench Pull,1,6,50,
+2026-06-26T09:00:00,SK,Upper B,Bench Pull,2,6,50,
+2026-06-26T09:00:00,SK,Upper B,Bench Pull,3,6,50,
+2026-06-26T09:00:00,SK,Upper B,Bench Pull,4,6,50,
+2026-06-26T09:00:00,SK,Upper B,Bench Pull,5,6,50,
+2026-06-26T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,1,12,,
+2026-06-26T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,2,12,,
+2026-06-26T09:00:00,SK,Upper B,Half Kneeling Wall Thoracic Rotation,3,12,,
+2026-06-26T09:00:00,SK,Upper B,BB Shoulder Press,1,6,25,
+2026-06-26T09:00:00,SK,Upper B,BB Shoulder Press,2,6,25,
+2026-06-26T09:00:00,SK,Upper B,BB Shoulder Press,3,6,25,
+2026-06-26T09:00:00,SK,Upper B,BB Shoulder Press,4,6,25,
+2026-06-26T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,1,10,,
+2026-06-26T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,2,10,,
+2026-06-26T09:00:00,SK,Upper B,Half Kneeling Banded Cuban Press,3,10,,
+2026-06-26T09:00:00,SK,Upper B,DB Lateral Raise,1,10,16,
+2026-06-26T09:00:00,SK,Upper B,DB Lateral Raise,2,10,16,
+2026-06-26T09:00:00,SK,Upper B,DB Lateral Raise,3,10,16,
+2026-06-26T09:00:00,SK,Upper B,Biceps of Your Choice,1,10,12,
+2026-06-26T09:00:00,SK,Upper B,Biceps of Your Choice,2,10,12,
+2026-06-26T09:00:00,SK,Upper B,Biceps of Your Choice,3,10,12,
+2026-06-26T09:00:00,SK,Upper B,Pallof Press ISO Hold,1,20,,
+2026-06-26T09:00:00,SK,Upper B,Pallof Press ISO Hold,2,20,,
+2026-06-26T09:00:00,SK,Upper B,Pallof Press ISO Hold,3,20,,
+2026-06-27T09:00:00,RR,Lower B,BB RDL,1,8,60,7.0
+2026-06-27T09:00:00,RR,Lower B,BB RDL,2,8,60,7.0
+2026-06-27T09:00:00,RR,Lower B,BB RDL,3,8,60,8.0
+2026-06-27T09:00:00,RR,Lower B,BB RDL,4,8,65,8.0
+2026-06-27T09:00:00,RR,Lower B,Leg Press,1,8,166,10.0
+2026-06-27T09:00:00,RR,Lower B,Leg Press,2,8,166,10.0
+2026-06-27T09:00:00,RR,Lower B,Leg Press,3,8,161,9.0
+2026-06-27T09:00:00,RR,Lower B,Leg Press,4,8,161,9.0
+2026-06-27T09:00:00,RR,Lower B,Hanging Straight Leg Raise,1,8,,8.0
+2026-06-27T09:00:00,RR,Lower B,Hanging Straight Leg Raise,2,8,,9.0
+2026-06-27T09:00:00,RR,Lower B,Hanging Straight Leg Raise,3,8,,9.0
+2026-06-27T09:00:00,RR,Lower B,Hip Thrust,1,8,65,10.0
+2026-06-27T09:00:00,RR,Lower B,Hip Thrust,2,8,65,10.0
+2026-06-27T09:00:00,RR,Lower B,Hip Thrust,3,8,65,9.0
+2026-06-27T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,1,12,28,7.0
+2026-06-27T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,2,12,33,7.0
+2026-06-27T09:00:00,RR,Lower B,Single Leg Calf Raise on Step,3,10,33,8.0
+2026-06-27T09:00:00,AF,Lower B,BB RDL,1,8,65,8.0
+2026-06-27T09:00:00,AF,Lower B,BB RDL,2,8,65,9.0
+2026-06-27T09:00:00,AF,Lower B,BB RDL,3,8,60,8.0
+2026-06-27T09:00:00,AF,Lower B,BB RDL,4,8,65,9.0
+2026-06-27T09:00:00,AF,Lower B,Leg Press,1,8,166,9.0
+2026-06-27T09:00:00,AF,Lower B,Leg Press,2,8,166,10.0
+2026-06-27T09:00:00,AF,Lower B,Leg Press,3,8,161,9.0
+2026-06-27T09:00:00,AF,Lower B,Leg Press,4,8,161,9.0
+2026-06-27T09:00:00,AF,Lower B,Hanging Straight Leg Raise,1,8,,8.0
+2026-06-27T09:00:00,AF,Lower B,Hanging Straight Leg Raise,2,8,,9.0
+2026-06-27T09:00:00,AF,Lower B,Hanging Straight Leg Raise,3,8,,9.0
+2026-06-27T09:00:00,AF,Lower B,Hip Thrust,1,8,65,9.0
+2026-06-27T09:00:00,AF,Lower B,Hip Thrust,2,8,65,10.0
+2026-06-27T09:00:00,AF,Lower B,Hip Thrust,3,8,65,10.0
+2026-06-27T09:00:00,AF,Lower B,Calf Raise on Step,1,10,33,8.0
+2026-06-27T09:00:00,AF,Lower B,Calf Raise on Step,2,10,33,7.0
+2026-06-27T09:00:00,AF,Lower B,Calf Raise on Step,3,10,33,8.0
+2026-06-23T09:00:00,AS,Lower A,BB High Pull,1,8,25,4.0
+2026-06-23T09:00:00,AS,Lower A,BB High Pull,2,8,25,4.0
+2026-06-23T09:00:00,AS,Lower A,BB High Pull,3,8,25,4.0
+2026-06-23T09:00:00,AS,Lower A,BB High Pull,4,8,25,4.0
+2026-06-23T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,1,10,60,4.0
+2026-06-23T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,2,10,60,4.0
+2026-06-23T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,3,10,60,4.0
+2026-06-23T09:00:00,AS,Lower A,Hurdle Jump & Stick Landing,4,10,60,4.0
+2026-06-23T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),1,8,80,4.0
+2026-06-23T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),2,8,80,4.0
+2026-06-23T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),3,8,80,4.0
+2026-06-23T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),4,8,60,4.0
+2026-06-23T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),5,8,60,4.0
+2026-06-23T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,1,10,10,4.0
+2026-06-23T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,2,10,10,4.0
+2026-06-23T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,3,10,10,4.0
+2026-06-23T09:00:00,AS,Lower A,Ankle Mobility Dorsiflexion,4,10,10,4.0
+2026-06-23T09:00:00,AS,Lower A,Front Foot Elevated Split Squat,1,10,40,4.0
+2026-06-23T09:00:00,AS,Lower A,Front Foot Elevated Split Squat,2,10,40,4.0
+2026-06-23T09:00:00,AS,Lower A,Calf Raise on Step,1,25,20,4.0
+2026-06-23T09:00:00,AS,Lower A,Calf Raise on Step,2,25,20,4.0
+2026-06-23T09:00:00,AS,Lower A,Calf Raise on Step,3,25,20,4.0
+2026-06-23T09:00:00,AS,Lower A,Calf Raise on Step,4,25,20,4.0
+2026-06-23T09:00:00,AS,Lower A,Belt Squat,1,10,80,4.0
+2026-06-23T09:00:00,AS,Lower A,Belt Squat,2,10,80,4.0
+2026-06-23T09:00:00,AS,Lower A,Belt Squat,3,10,80,4.0
+2026-06-23T09:00:00,AS,Lower A,Belt Squat,4,10,80,4.0
+2026-06-23T09:00:00,AS,Lower A,Belt Squat,5,10,80,4.0
+2026-06-23T09:00:00,AS,Lower A,Leg Curl,1,10,60,4.0
+2026-06-23T09:00:00,AS,Lower A,Leg Curl,2,10,60,4.0
+2026-06-26T09:00:00,MA,Upper A,Bench Press,1,7,85,
+2026-06-26T09:00:00,MA,Upper A,Bench Press,2,7,85,
+2026-06-26T09:00:00,MA,Upper A,Bench Press,3,7,85,
+2026-06-26T09:00:00,MA,Upper A,Single Arm DB Row,1,8,40,
+2026-06-26T09:00:00,MA,Upper A,Single Arm DB Row,2,9,40,
+2026-06-26T09:00:00,MA,Upper A,Single Arm DB Row,3,9,40,
+2026-06-26T09:00:00,MA,Upper A,Incline DB Bench Press,1,7,70,
+2026-06-26T09:00:00,MA,Upper A,Incline DB Bench Press,2,7,70,
+2026-06-26T09:00:00,MA,Upper A,Incline DB Bench Press,3,7,70,
+2026-06-26T09:00:00,MA,Upper A,Reverse DB Flys (Chest Supported),1,8,10,
+2026-06-26T09:00:00,MA,Upper A,Reverse DB Flys (Chest Supported),2,8,10,
+2026-06-26T09:00:00,MA,Upper A,Reverse DB Flys (Chest Supported),3,8,10,
+2026-06-26T09:00:00,MA,Upper A,Plate Weighted Sit Ups,1,12,25,
+2026-06-26T09:00:00,MA,Upper A,Plate Weighted Sit Ups,2,12,25,
+2026-06-26T09:00:00,MA,Upper A,Plate Weighted Sit Ups,3,12,25,
+2026-06-26T09:00:00,MA,Upper A,Swiss Ball Deadbug,1,8,5,
+2026-06-26T09:00:00,MA,Upper A,Swiss Ball Deadbug,2,8,5,
+2026-06-26T09:00:00,MA,Upper A,Swiss Ball Deadbug,3,8,5,
+2026-06-26T09:00:00,MA,Upper A,Tricep Pushdown,1,6,30,
+2026-06-26T09:00:00,MA,Upper A,Tricep Pushdown,2,6,30,
+2026-06-26T09:00:00,MA,Upper A,Tricep Pushdown,3,6,30,
+2026-06-24T09:00:00,AS,Upper A,Chin Ups,1,10,60,4.0
+2026-06-24T09:00:00,AS,Upper A,Chin Ups,2,10,60,4.0
+2026-06-24T09:00:00,AS,Upper A,Bench Press,1,50,8,4.0
+2026-06-24T09:00:00,AS,Upper A,Bench Press,2,50,8,4.0
+2026-06-24T09:00:00,AS,Upper A,Single Arm DB Row,1,10,20,4.0
+2026-06-24T09:00:00,AS,Upper A,Single Arm DB Row,2,10,20,4.0
+2026-06-24T09:00:00,AS,Upper A,Single Arm DB Row,3,10,20,4.0
+2026-06-24T09:00:00,AS,Upper A,Single Arm DB Row,4,10,20,4.0
+2026-06-24T09:00:00,AS,Upper A,Incline DB Bench Press,1,10,40,4.0
+2026-06-24T09:00:00,AS,Upper A,Incline DB Bench Press,2,10,40,4.0
+2026-06-24T09:00:00,AS,Upper A,Reverse DB Flys (Chest Supported),1,10,14,4.0
+2026-06-24T09:00:00,AS,Upper A,Reverse DB Flys (Chest Supported),2,10,14,4.0
+2026-06-24T09:00:00,AS,Upper A,Reverse DB Flys (Chest Supported),3,10,14,4.0
+2026-06-24T09:00:00,AS,Upper A,Reverse DB Flys (Chest Supported),4,10,14,4.0
+2026-06-24T09:00:00,AS,Upper A,Plate Weighted Sit Ups,1,10,15,4.0
+2026-06-24T09:00:00,AS,Upper A,Plate Weighted Sit Ups,2,10,15,4.0
+2026-06-24T09:00:00,AS,Upper A,Plate Weighted Sit Ups,3,10,15,4.0
+2026-06-24T09:00:00,AS,Upper A,Plate Weighted Sit Ups,4,10,15,4.0
+2026-06-24T09:00:00,AS,Upper A,Hammer Curl,1,10,24,4.0
+2026-06-24T09:00:00,AS,Upper A,Hammer Curl,2,10,24,4.0
+2026-06-24T09:00:00,AS,Upper A,Hammer Curl,3,10,20,4.0
+2026-06-24T09:00:00,AS,Upper A,Hammer Curl,4,10,16,4.0
+2026-06-25T09:00:00,AS,Upper B,Bench Pull,1,8,50,3.0
+2026-06-25T09:00:00,AS,Upper B,Bench Pull,2,8,50,3.0
+2026-06-25T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,1,10,10,3.0
+2026-06-25T09:00:00,AS,Upper B,Half Kneeling Wall Thoracic Rotation,2,10,10,3.0
+2026-06-25T09:00:00,AS,Upper B,BB Shoulder Press,1,10,25,3.0
+2026-06-25T09:00:00,AS,Upper B,BB Shoulder Press,2,10,25,3.0
+2026-06-25T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,1,10,10,3.0
+2026-06-25T09:00:00,AS,Upper B,Half Kneeling Banded Cuban Press,2,10,10,3.0
+2026-06-25T09:00:00,AS,Upper B,DB Lateral Raise,1,10,28,3.0
+2026-06-25T09:00:00,AS,Upper B,DB Lateral Raise,2,10,28,3.0
+2026-06-25T09:00:00,AS,Upper B,DB Lateral Raise,3,10,20,3.0
+2026-06-25T09:00:00,AS,Upper B,DB Lateral Raise,4,10,20,3.0
+2026-06-25T09:00:00,AS,Upper B,Biceps of Your Choice,1,10,24,3.0
+2026-06-25T09:00:00,AS,Upper B,Biceps of Your Choice,2,10,24,3.0
+2026-06-25T09:00:00,AS,Upper B,Biceps of Your Choice,3,10,20,3.0
+2026-06-25T09:00:00,AS,Upper B,Biceps of Your Choice,4,10,16,3.0
+2026-06-25T09:00:00,AS,Upper B,Pallof Press ISO Hold,1,30,0,3.0
+2026-06-25T09:00:00,AS,Upper B,Pallof Press ISO Hold,2,30,0,3.0
+2026-06-25T09:00:00,AS,Upper B,Tricep Pushdown,1,10,30,3.0
+2026-06-25T09:00:00,AS,Upper B,Tricep Pushdown,2,10,30,3.0
+2026-06-25T09:00:00,AS,Lower B,BB RDL,1,10,50,6.0
+2026-06-25T09:00:00,AS,Lower B,BB RDL,2,10,50,6.0
+2026-06-25T09:00:00,AS,Lower B,SB Roll Out + Plank Hold,1,60,40,6.0
+2026-06-25T09:00:00,AS,Lower B,SB Roll Out + Plank Hold,2,60,40,6.0
+2026-06-25T09:00:00,AS,Lower B,Leg Press,1,10,70,6.0
+2026-06-25T09:00:00,AS,Lower B,Leg Press,2,10,70,6.0
+2026-06-25T09:00:00,AS,Lower B,Leg Press,3,10,70,6.0
+2026-06-25T09:00:00,AS,Lower B,Leg Press,4,10,70,6.0
+2026-06-25T09:00:00,AS,Lower B,Hanging Straight Leg Raise,1,10,0,6.0
+2026-06-25T09:00:00,AS,Lower B,Hanging Straight Leg Raise,2,10,0,6.0
+2026-06-25T09:00:00,AS,Lower B,Leg Extension,1,10,60,6.0
+2026-06-25T09:00:00,AS,Lower B,Leg Extension,2,10,60,6.0
+2026-06-25T09:00:00,AS,Lower B,Landmine Rotation,1,10,5,6.0
+2026-06-25T09:00:00,AS,Lower B,Landmine Rotation,2,10,5,6.0
+2026-06-25T09:00:00,AS,Lower B,Hip Thrust,1,5,100,6.0
+2026-06-25T09:00:00,AS,Lower B,Hip Thrust,2,5,100,6.0
+2026-06-25T09:00:00,AS,Lower B,Hip Thrust,3,5,100,6.0
+2026-06-25T09:00:00,AS,Lower B,Hip Thrust,4,5,100,6.0
+2026-06-25T09:00:00,AS,Lower B,Hip Thrust,5,5,100,6.0
+2026-06-25T09:00:00,AS,Lower B,Calf Raise on Step,1,25,20,6.0
+2026-06-25T09:00:00,AS,Lower B,Calf Raise on Step,2,25,20,6.0
+2026-06-25T09:00:00,AS,Lower B,Calf Raise on Step,3,25,20,6.0
+2026-06-25T09:00:00,AS,Lower B,Calf Raise on Step,4,25,20,6.0
+2026-06-25T09:00:00,AS,Lower B,Belt Squat,1,10,80,6.0
+2026-06-25T09:00:00,AS,Lower B,Belt Squat,2,10,80,6.0
+2026-06-25T09:00:00,AS,Lower B,Belt Squat,3,10,70,6.0
+2026-06-25T09:00:00,AS,Lower B,Belt Squat,4,10,70,6.0
+2026-06-27T09:00:00,MA,Lower A,Belt Squat,1,8,200,
+2026-06-27T09:00:00,MA,Lower A,Belt Squat,2,5,220,9.0
+2026-06-27T09:00:00,MA,Lower A,Belt Squat,3,8,200,
+2026-06-27T09:00:00,MA,Lower A,Hip Thrust,1,8,60,
+2026-06-27T09:00:00,MA,Lower A,Hip Thrust,2,8,60,
+2026-06-27T09:00:00,MA,Lower A,Hip Thrust,3,8,60,
+2026-06-27T09:00:00,MA,Lower A,Leg Curl,1,12,65,
+2026-06-27T09:00:00,MA,Lower A,Leg Curl,2,12,65,
+2026-06-27T09:00:00,MA,Lower A,Leg Curl,3,12,65,
+2026-06-29T09:00:00,AF,Upper A,Pullups,1,8,band,8.0
+2026-06-29T09:00:00,AF,Upper A,Pullups,2,8,band,8.0
+2026-06-29T09:00:00,AF,Upper A,Pullups,3,8,band,9.0
+2026-06-29T09:00:00,AF,Upper A,Pullups,4,8,band,10.0
+2026-06-29T09:00:00,AF,Upper A,Military Press,1,8,25,9.0
+2026-06-29T09:00:00,AF,Upper A,Military Press,2,8,25,9.0
+2026-06-29T09:00:00,AF,Upper A,Military Press,3,8,25,10.0
+2026-06-29T09:00:00,AF,Upper A,BB High-Pull,1,8,30,7.0
+2026-06-29T09:00:00,AF,Upper A,BB High-Pull,2,8,32.5,8.0
+2026-06-29T09:00:00,AF,Upper A,BB High-Pull,3,8,32.5,8.0
+2026-06-29T09:00:00,AF,Upper A,DB Y Raises,1,8,5,7.0
+2026-06-29T09:00:00,AF,Upper A,DB Y Raises,2,8,5,8.0
+2026-06-29T09:00:00,AF,Upper A,DB Y Raises,3,8,5,7.0
+2026-06-29T09:00:00,AF,Upper A,Bicep Curl Of Choice,1,8,20,8.0
+2026-06-29T09:00:00,AF,Upper A,Bicep Curl Of Choice,2,8,22.5,9.0
+2026-06-29T09:00:00,AF,Upper A,Bicep Curl Of Choice,3,8,22.5,10.0
+2026-06-29T09:00:00,AF,Upper A,Banded Lat Stretch,1,30,,8.0
+2026-06-29T09:00:00,AF,Upper A,Banded Lat Stretch,2,30,,8.0
+2026-06-29T09:00:00,AF,Upper A,Banded Lat Stretch,3,30,,8.0
+2026-06-25T09:00:00,ASy,Lower A,BB High Pull,1,8,50,7.0
+2026-06-25T09:00:00,ASy,Lower A,BB High Pull,2,8,50,7.0
+2026-06-25T09:00:00,ASy,Lower A,BB High Pull,3,8,50,7.0
+2026-06-25T09:00:00,ASy,Lower A,BB High Pull,4,8,50,7.0
+2026-06-25T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),1,8,80,6.0
+2026-06-25T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),2,8,90,8.0
+2026-06-25T09:00:00,ASy,Lower A,BB Back Squat (Heels Elevated),3,8,80,7.0
+2026-06-25T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,1,8,16,6.0
+2026-06-25T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,2,8,16,6.0
+2026-06-25T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,3,8,12,3.0
+2026-06-25T09:00:00,ASy,Lower A,Ankle Mobility Dorsiflexion,4,8,12,3.0
+2026-06-30T09:00:00,CC,Lower A,Heel Elevated BB Back Squat,1,8,50,
+2026-06-30T09:00:00,CC,Lower A,Heel Elevated BB Back Squat,2,8,70,
+2026-06-30T09:00:00,CC,Lower A,Heel Elevated BB Back Squat,3,8,80,
+2026-06-30T09:00:00,CC,Lower A,Heel Elevated BB Back Squat,4,10,80,
+2026-06-30T09:00:00,CC,Lower A,GHD Back Extension,1,10,20,
+2026-06-30T09:00:00,CC,Lower A,GHD Back Extension,2,10,20,
+2026-06-30T09:00:00,CC,Lower A,GHD Back Extension,3,12,20,
+2026-06-30T09:00:00,CC,Lower A,Leg Extension,1,10,40,
+2026-06-30T09:00:00,CC,Lower A,Leg Extension,2,12,50,
+2026-06-30T09:00:00,CC,Lower A,Leg Extension,3,10,60,
+2026-06-30T09:00:00,CC,Lower A,Nordic Hamstring Curl,1,8,,
+2026-06-30T09:00:00,CC,Lower A,Nordic Hamstring Curl,2,8,,
+2026-06-30T09:00:00,CC,Lower A,Hip Thrust,1,10,80,
+2026-06-30T09:00:00,CC,Lower A,Hip Thrust,2,10,80,
+2026-06-30T09:00:00,AF,Lower A,Heel Elevated BB Back Squat,1,8,60,8.0
+2026-06-30T09:00:00,AF,Lower A,Heel Elevated BB Back Squat,2,8,60,8.0
+2026-06-30T09:00:00,AF,Lower A,Heel Elevated BB Back Squat,3,8,65,9.0
+2026-06-30T09:00:00,AF,Lower A,GHD Back Extension,1,10,9,7.0
+2026-06-30T09:00:00,AF,Lower A,GHD Back Extension,2,10,9,7.0
+2026-06-30T09:00:00,AF,Lower A,GHD Back Extension,3,10,9,7.0
+2026-06-30T09:00:00,AF,Lower A,Leg Extension,1,8,35,8.0
+2026-06-30T09:00:00,AF,Lower A,Leg Extension,2,8,35,8.0
+2026-06-30T09:00:00,AF,Lower A,Leg Extension,3,8,35,8.0
+2026-06-30T09:00:00,AF,Lower A,Leg Extension,4,8,42,9.0
+2026-06-30T09:00:00,AF,Lower A,Hanging Leg Raises,1,8,,8.0
+2026-06-30T09:00:00,AF,Lower A,Hanging Leg Raises,2,8,,9.0
+2026-06-30T09:00:00,AF,Lower A,Hanging Leg Raises,3,8,,9.0
+2026-06-30T09:00:00,AF,Lower A,Torsonator Twist,1,10,,7.0
+2026-06-30T09:00:00,AF,Lower A,Torsonator Twist,2,10,,8.0
+2026-06-30T09:00:00,AF,Lower A,Torsonator Twist,3,10,,8.0
+2026-06-30T09:00:00,AF,Lower A,Reverse Nordics,1,8,,7.0
+2026-06-30T09:00:00,AF,Lower A,Reverse Nordics,2,8,,8.0
+2026-06-30T09:00:00,AF,Lower A,Reverse Nordics,3,8,,9.0
+2026-06-30T09:00:00,AF,Lower A,Step Ups,1,8,14,8.0
+2026-06-30T09:00:00,AF,Lower A,Step Ups,2,8,14,8.0
+2026-06-29T09:00:00,ASy,Upper A,Pullups,1,6,10,6.0
+2026-06-29T09:00:00,ASy,Upper A,Pullups,2,5,20,9.0
+2026-06-29T09:00:00,ASy,Upper A,Pullups,3,5,15,9.0
+2026-06-29T09:00:00,ASy,Upper A,Pullups,4,6,,9.0
+2026-06-29T09:00:00,ASy,Upper A,Military Press,1,10,40,8.0
+2026-06-29T09:00:00,ASy,Upper A,Military Press,2,8,45,9.0
+2026-06-29T09:00:00,ASy,Upper A,Military Press,3,6,45,9.0
+2026-06-29T09:00:00,ASy,Upper A,Military Press,4,6,40,9.0
+2026-06-29T09:00:00,ASy,Upper A,DB Y Raises,1,12,8,7.0
+2026-06-29T09:00:00,ASy,Upper A,DB Y Raises,2,10,8,7.0
+2026-06-29T09:00:00,ASy,Upper A,DB Y Raises,3,16,8,8.0
+2026-06-29T09:00:00,ASy,Upper A,Bicep Curl Of Choice,1,5,20,10.0
+2026-06-29T09:00:00,ASy,Upper A,Bicep Curl Of Choice,2,8,16,9.0
+2026-06-29T09:00:00,ASy,Upper A,Bicep Curl Of Choice,3,8,16,10.0
+2026-06-29T09:00:00,ASy,Upper A,Bicep Curl Of Choice,4,6,16,10.0
+2026-06-29T09:00:00,ASy,Upper A,Banded Lat Stretch,1,30,,1.0
+2026-06-29T09:00:00,ASy,Upper A,Banded Lat Stretch,2,30,,1.0
+2026-06-29T09:00:00,ASy,Upper A,Banded Lat Stretch,3,30,,1.0
+2026-06-29T09:00:00,ASy,Upper A,Banded Lat Stretch,4,30,,1.0
+2026-06-29T09:00:00,ASy,Upper A,Tricep Pushdown,1,8,22,9.0
+2026-06-29T09:00:00,ASy,Upper A,Tricep Pushdown,2,7,22,9.0
+2026-06-29T09:00:00,ASy,Upper A,Tricep Pushdown,3,6,22,10.0
+2026-06-29T09:00:00,ASy,Upper A,Tricep Pushdown,4,6,22,10.0
+2026-07-02T09:00:00,CW,Upper A,Pullups,1,6,0,7.0
+2026-07-02T09:00:00,CW,Upper A,Pullups,2,6,5,9.0
+2026-07-02T09:00:00,CW,Upper A,Pullups,3,6,5,9.0
+2026-07-02T09:00:00,CW,Upper A,Military Press,1,6,40,9.0
+2026-07-02T09:00:00,CW,Upper A,Military Press,2,7,40,9.0
+2026-07-02T09:00:00,CW,Upper A,Military Press,3,6,40,10.0
+2026-07-02T09:00:00,CW,Upper A,BB High-Pull,1,7,50,9.0
+2026-07-02T09:00:00,CW,Upper A,BB High-Pull,2,7,50,8.0
+2026-07-02T09:00:00,CW,Upper A,BB High-Pull,3,5,50,9.0
+2026-07-02T09:00:00,CW,Upper A,DB Y Raises,1,13,6,5.0
+2026-07-02T09:00:00,CW,Upper A,DB Y Raises,2,7,10,9.0
+2026-07-02T09:00:00,CW,Upper A,DB Y Raises,3,10,8,8.0
+2026-07-02T09:00:00,CW,Upper A,Bicep Curl Of Choice,1,12,12,9.0
+2026-07-02T09:00:00,CW,Upper A,Bicep Curl Of Choice,2,6,14,10.0
+2026-07-02T09:00:00,CW,Upper A,Bicep Curl Of Choice,3,6,14,10.0
+2026-07-02T09:00:00,CW,Upper A,Banded Lat Stretch,1,20,,6.0
+2026-07-02T09:00:00,CW,Upper A,Banded Lat Stretch,2,20,,6.0
+2026-07-02T09:00:00,TD,Lower B,Leg Press,1,10,100,
+2026-07-02T09:00:00,TD,Lower B,Leg Press,2,10,100,
+2026-07-02T09:00:00,TD,Lower B,Leg Press,3,10,90,
+2026-07-02T09:00:00,TD,Lower B,Leg Press,4,10,90,
+2026-07-02T09:00:00,TD,Lower B,RDL,1,12,32,
+2026-07-02T09:00:00,TD,Lower B,RDL,2,12,32,
+2026-07-02T09:00:00,TD,Lower B,RDL,3,12,32,
+2026-07-02T09:00:00,TD,Lower B,Leg Extension,1,12,47.5,
+2026-07-02T09:00:00,TD,Lower B,Leg Extension,2,12,47.5,
+2026-07-02T09:00:00,TD,Lower B,Leg Extension,3,10,47.5,
+2026-07-02T09:00:00,TD,Lower B,Double Deadbug With Plate,1,8,10,
+2026-07-02T09:00:00,TD,Lower B,Double Deadbug With Plate,2,12,10,
+2026-07-02T09:00:00,TD,Lower B,Double Deadbug With Plate,3,10,10,
+2026-07-02T09:00:00,TD,Lower B,Seated Leg Raises,1,14,0,
+2026-07-02T09:00:00,TD,Lower B,Seated Leg Raises,2,14,0,
+2026-07-02T09:00:00,TD,Lower B,Leg Curl,1,10,40,
+2026-07-02T09:00:00,TD,Lower B,Leg Curl,2,10,42.5,
+2026-07-02T09:00:00,TD,Lower B,Hip Thrust,1,10,20,
+2026-07-02T09:00:00,TD,Lower B,Hip Thrust,2,10,40,
+2026-07-02T09:00:00,TD,Lower B,Hip Thrust,3,10,40,
+2026-07-02T09:00:00,TD,Upper A,Pullups,1,8,,
+2026-07-02T09:00:00,TD,Upper A,Pullups,2,6,,
+2026-07-02T09:00:00,TD,Upper A,Pullups,3,9,,
+2026-07-02T09:00:00,TD,Upper A,DB Y Raises,1,10,16,
+2026-07-02T09:00:00,TD,Upper A,DB Y Raises,2,10,16,
+2026-07-02T09:00:00,TD,Upper A,DB Y Raises,3,10,16,
+2026-07-02T09:00:00,TD,Upper A,Bicep Curl Of Choice,1,10,20,
+2026-07-02T09:00:00,TD,Upper A,Bicep Curl Of Choice,2,10,16,
+2026-07-02T09:00:00,TD,Upper A,Bicep Curl Of Choice,3,10,16,
+2026-07-03T09:00:00,AF,Upper B,Bench Pull,1,8,40,7.0
+2026-07-03T09:00:00,AF,Upper B,Bench Pull,2,8,40,7.0
+2026-07-03T09:00:00,AF,Upper B,Bench Pull,3,8,42.5,8.0
+2026-07-03T09:00:00,AF,Upper B,Bench Pull,4,8,42.5,9.0
+2026-07-03T09:00:00,AF,Upper B,Incline DB Bench Press,1,8,12,7.0
+2026-07-03T09:00:00,AF,Upper B,Incline DB Bench Press,2,8,12,7.0
+2026-07-03T09:00:00,AF,Upper B,Incline DB Bench Press,3,10,12,8.0
+2026-07-03T09:00:00,AF,Upper B,Incline DB Bench Press,4,10,12,8.0
+2026-07-03T09:00:00,AF,Upper B,Bird-Dog Row,1,8,10,7.0
+2026-07-03T09:00:00,AF,Upper B,Bird-Dog Row,2,8,10,7.0
+2026-07-03T09:00:00,AF,Upper B,Bird-Dog Row,3,8,12,8.0
+2026-07-03T09:00:00,AF,Upper B,Weighted Thread-The-Needle,1,8,4,6.0
+2026-07-03T09:00:00,AF,Upper B,Weighted Thread-The-Needle,2,8,4,7.0
+2026-07-03T09:00:00,AF,Upper B,Weighted Thread-The-Needle,3,8,4,8.0
+2026-07-03T09:00:00,AF,Upper B,Supine Lumbar Rotations,1,8,,7.0
+2026-07-03T09:00:00,AF,Upper B,Supine Lumbar Rotations,2,8,,7.0
+2026-07-03T09:00:00,AF,Upper B,Supine Lumbar Rotations,3,8,,7.0
+2026-07-03T09:00:00,AF,Upper B,Bicep Curl Of Choice,1,8,21,8.0
+2026-07-03T09:00:00,AF,Upper B,Bicep Curl Of Choice,2,8,21,8.0
+2026-07-03T09:00:00,AF,Upper B,Bicep Curl Of Choice,3,8,21,8.0
+2026-07-03T09:00:00,AF,Upper B,Bicep Curl Of Choice,4,8,21,9.0
+2026-07-03T09:00:00,RR,Upper B,Bench Pull,1,8,40,7.0
+2026-07-03T09:00:00,RR,Upper B,Bench Pull,2,8,40,8.0
+2026-07-03T09:00:00,RR,Upper B,Bench Pull,3,8,42.5,9.0
+2026-07-03T09:00:00,RR,Upper B,Bench Pull,4,8,42.5,10.0
+2026-07-03T09:00:00,RR,Upper B,Incline DB Bench Press,1,8,10,7.0
+2026-07-03T09:00:00,RR,Upper B,Incline DB Bench Press,2,8,12,8.0
+2026-07-03T09:00:00,RR,Upper B,Incline DB Bench Press,3,8,12,8.0
+2026-07-03T09:00:00,RR,Upper B,Incline DB Bench Press,4,8,12,9.0
+2026-07-03T09:00:00,RR,Upper B,Bird-Dog Row,1,8,10,7.0
+2026-07-03T09:00:00,RR,Upper B,Bird-Dog Row,2,8,12,8.0
+2026-07-03T09:00:00,RR,Upper B,Bird-Dog Row,3,8,12,8.0
+2026-07-03T09:00:00,RR,Upper B,Weighted Thread-The-Needle,1,8,4,8.0
+2026-07-03T09:00:00,RR,Upper B,Weighted Thread-The-Needle,2,8,4,9.0
+2026-07-03T09:00:00,RR,Upper B,Weighted Thread-The-Needle,3,8,4,9.0
+2026-07-03T09:00:00,RR,Upper B,Supine Lumbar Rotations,1,8,,8.0
+2026-07-03T09:00:00,RR,Upper B,Supine Lumbar Rotations,2,8,,8.0
+2026-07-03T09:00:00,RR,Upper B,Supine Lumbar Rotations,3,8,,8.0
+2026-07-03T09:00:00,RR,Upper B,Bicep Curl Of Choice,1,8,21,9.0
+2026-07-03T09:00:00,RR,Upper B,Bicep Curl Of Choice,2,8,21,9.0
+2026-07-03T09:00:00,RR,Upper B,Bicep Curl Of Choice,3,8,21,9.0
+2026-07-01T09:00:00,CC,Upper A,Pullups,1,10,5,
+2026-07-01T09:00:00,CC,Upper A,Pullups,2,10,10,
+2026-07-01T09:00:00,CC,Upper A,Pullups,3,10,10,
+2026-07-01T09:00:00,CC,Upper A,Pullups,4,10,10,
+2026-07-01T09:00:00,CC,Upper A,Military Press,1,10,16,
+2026-07-01T09:00:00,CC,Upper A,Military Press,2,10,16,
+2026-07-01T09:00:00,CC,Upper A,Military Press,3,10,16,
+2026-07-01T09:00:00,CC,Upper A,BB High-Pull,1,8,50,
+2026-07-01T09:00:00,CC,Upper A,BB High-Pull,2,8,50,
+2026-07-01T09:00:00,CC,Upper A,BB High-Pull,3,8,50,
+2026-07-01T09:00:00,CC,Upper A,DB Y Raises,1,12,4,
+2026-07-01T09:00:00,CC,Upper A,DB Y Raises,2,12,4,
+2026-07-01T09:00:00,CC,Upper A,DB Y Raises,3,12,4,
+2026-07-01T09:00:00,CC,Upper A,Bicep Curl Of Choice,1,8,20,
+2026-07-01T09:00:00,CC,Upper A,Bicep Curl Of Choice,2,8,20,
+2026-07-01T09:00:00,CC,Upper A,Bicep Curl Of Choice,3,8,20,
+2026-07-01T09:00:00,CC,Upper A,DB Shoulder Press,1,8,20,
+2026-07-01T09:00:00,CC,Upper A,DB Shoulder Press,2,8,20,
+2026-07-01T09:00:00,CC,Upper A,DB Shoulder Press,3,8,20,
+2026-07-03T09:00:00,AF,Lower B,Trap Bar Deadlift,1,8,45,7.0
+2026-07-03T09:00:00,AF,Lower B,Trap Bar Deadlift,2,8,55,8.0
+2026-07-03T09:00:00,AF,Lower B,Trap Bar Deadlift,3,8,55,9.0
+2026-07-03T09:00:00,AF,Lower B,Box Jump,1,8,,6.0
+2026-07-03T09:00:00,AF,Lower B,Box Jump,2,8,,7.0
+2026-07-03T09:00:00,AF,Lower B,Box Jump,3,8,,6.0
+2026-07-03T09:00:00,AF,Lower B,Seated Leg Press,1,8,165,8.0
+2026-07-03T09:00:00,AF,Lower B,Seated Leg Press,2,8,165,9.0
+2026-07-03T09:00:00,AF,Lower B,Seated Leg Press,3,8,165,8.0
+2026-07-03T09:00:00,AF,Lower B,GHD Side Hold,1,30,7,8.0
+2026-07-03T09:00:00,AF,Lower B,GHD Side Hold,2,30,7,9.0
+2026-07-03T09:00:00,AF,Lower B,Hip Thrust,1,8,65,7.0
+2026-07-03T09:00:00,AF,Lower B,Hip Thrust,2,8,67.5,8.0
+2026-07-03T09:00:00,AF,Lower B,Hip Thrust,3,8,67.5,8.0
+2026-07-03T09:00:00,AF,Lower B,Banded Aleknas,1,10,green band,8.0
+2026-07-03T09:00:00,AF,Lower B,Banded Aleknas,2,10,green band,8.0
+2026-07-03T09:00:00,AF,Lower B,Banded Aleknas,3,10,green band,8.0
+2026-07-03T09:00:00,AF,Lower B,Leg Extension,1,8,42,8.0
+2026-07-03T09:00:00,AF,Lower B,Leg Extension,2,10,42,8.0
+2026-07-03T09:00:00,AF,Lower B,Leg Extension,3,8,49,9.0
+2026-07-03T09:00:00,AF,Lower B,Elevated Hamstring Bridge,1,8,,8.0
+2026-07-03T09:00:00,AF,Lower B,Elevated Hamstring Bridge,2,8,,8.0
+2026-07-03T09:00:00,AF,Lower B,Elevated Hamstring Bridge,3,8,,8.0
+2026-07-04T09:00:00,CW,Lower A,DB Countermovement Jump,1,4,10,6.0
+2026-07-04T09:00:00,CW,Lower A,DB Countermovement Jump,2,4,10,6.0
+2026-07-04T09:00:00,CW,Lower A,DB Countermovement Jump,3,4,10,6.0
+2026-07-04T09:00:00,CW,Lower A,RDL,1,8,60,6.0
+2026-07-04T09:00:00,CW,Lower A,RDL,2,8,80,7.0
+2026-07-04T09:00:00,CW,Lower A,RDL,3,8,80,8.0
+2026-07-04T09:00:00,CW,Lower A,BB Back Squat (Heels Elevated),1,6,80,7.0
+2026-07-04T09:00:00,CW,Lower A,BB Back Squat (Heels Elevated),2,8,80,8.0
+2026-07-04T09:00:00,CW,Lower A,BB Back Squat (Heels Elevated),3,,80,6.0
+2026-07-04T09:00:00,CW,Lower A,Chaos Pallof Press,1,8,2.5,7.0
+2026-07-04T09:00:00,CW,Lower A,Chaos Pallof Press,2,8,2.5,6.0
+2026-07-04T09:00:00,CW,Lower A,Hanging Straight Leg Raise,1,10,0,8.0
+2026-07-04T09:00:00,CW,Lower A,Hanging Straight Leg Raise,2,11,0,9.0
+2026-07-04T09:00:00,CW,Lower A,Hanging Straight Leg Raise,3,10,0,6.0
+2026-07-04T09:00:00,CW,Lower A,Hanging Straight Leg Raise,4,8,0,6.0
+2026-07-04T09:00:00,RR,Lower B,Trap Bar Deadlift,1,8,45,6.0
+2026-07-04T09:00:00,RR,Lower B,Trap Bar Deadlift,2,8,55,7.0
+2026-07-04T09:00:00,RR,Lower B,Trap Bar Deadlift,3,8,55,7.0
+2026-07-04T09:00:00,RR,Lower B,Box Jump,1,8,,3.0
+2026-07-04T09:00:00,RR,Lower B,Box Jump,2,8,,4.0
+2026-07-04T09:00:00,RR,Lower B,Box Jump,3,8,,5.0
+2026-07-04T09:00:00,RR,Lower B,Seated Leg Press,1,8,165,8.0
+2026-07-04T09:00:00,RR,Lower B,Seated Leg Press,2,8,165,8.0
+2026-07-04T09:00:00,RR,Lower B,Seated Leg Press,3,8,165,8.0
+2026-07-04T09:00:00,RR,Lower B,GHD Side Hold,1,30,7,9.0
+2026-07-04T09:00:00,RR,Lower B,GHD Side Hold,2,30,7,9.0
+2026-07-04T09:00:00,RR,Lower B,Hip Thrust,1,8,65,7.0
+2026-07-04T09:00:00,RR,Lower B,Hip Thrust,2,8,70,8.0
+2026-07-04T09:00:00,RR,Lower B,Hip Thrust,3,8,70,8.0
+2026-07-04T09:00:00,RR,Lower B,Banded Aleknas,1,10,Green,7.0
+2026-07-04T09:00:00,RR,Lower B,Banded Aleknas,2,10,Green,8.0
+2026-07-04T09:00:00,RR,Lower B,Banded Aleknas,3,10,Green,9.0
+2026-07-04T09:00:00,RR,Lower B,Leg Extension,1,8,28,7.0
+2026-07-04T09:00:00,RR,Lower B,Leg Extension,2,8,35,8.0
+2026-07-04T09:00:00,RR,Lower B,Leg Extension,3,8,42,8.0
+2026-07-04T09:00:00,RR,Lower B,Elevated Hamstring Bridge,1,8,,7.0
+2026-07-04T09:00:00,RR,Lower B,Elevated Hamstring Bridge,2,8,,7.0
+2026-07-04T09:00:00,RR,Lower B,Elevated Hamstring Bridge,3,8,,7.0
+2026-07-01T09:00:00,CC,Lower B,Seated Leg Press,1,12,80,
+2026-07-01T09:00:00,CC,Lower B,Seated Leg Press,2,10,100,
+2026-07-01T09:00:00,CC,Lower B,Seated Leg Press,3,10,100,
+2026-07-01T09:00:00,CC,Lower B,Hip Thrust,1,12,60,
+2026-07-01T09:00:00,CC,Lower B,Hip Thrust,2,12,80,
+2026-07-01T09:00:00,CC,Lower B,Hip Thrust,3,12,100,
+2026-07-01T09:00:00,CC,Lower B,Leg Extension,1,10,40,
+2026-07-01T09:00:00,CC,Lower B,Leg Extension,2,10,40,
+2026-07-01T09:00:00,CC,Lower B,Leg Extension,3,10,40,
+2026-07-01T09:00:00,CC,Lower B,Elevated Hamstring Bridge,1,20,,
+2026-07-01T09:00:00,CC,Lower B,Elevated Hamstring Bridge,2,20,,
+2026-07-01T09:00:00,CC,Lower B,Elevated Hamstring Bridge,3,20,,
+2026-07-01T09:00:00,CC,Lower B,Calf Raise,1,14,45,
+2026-07-01T09:00:00,CC,Lower B,Calf Raise,2,14,45,
+2026-07-01T09:00:00,CC,Lower B,Calf Raise,3,14,45,
+2026-07-01T09:00:00,CC,Lower B,Nordic Hamstring Curl,1,8,20,
+2026-07-01T09:00:00,CC,Lower B,Nordic Hamstring Curl,2,8,20,
+2026-07-04T09:00:00,CC,Upper B,BB Shoulder Press,1,10,20,
+2026-07-04T09:00:00,CC,Upper B,BB Shoulder Press,2,12,20,
+2026-07-04T09:00:00,CC,Upper B,BB Shoulder Press,3,10,20,
+2026-07-04T09:00:00,CC,Upper B,DB Single Arm Farmers Walk,1,10,26,
+2026-07-04T09:00:00,CC,Upper B,DB Single Arm Farmers Walk,2,10,26,
+2026-07-04T09:00:00,CC,Upper B,Cable Row,1,10,35,
+2026-07-04T09:00:00,CC,Upper B,Cable Row,2,10,45,
+2026-07-04T09:00:00,CC,Upper B,Cable Row,3,12,55,
+2026-07-04T09:00:00,CC,Upper B,Hammer Curl,1,10,14,
+2026-07-04T09:00:00,CC,Upper B,Hammer Curl,2,10,14,
+2026-07-04T09:00:00,CC,Upper B,Hammer Curl,3,8,14,
+2026-07-04T09:00:00,CC,Upper B,Band Pull Apart,1,10,,
+2026-07-04T09:00:00,CC,Upper B,Band Pull Apart,2,10,,
+2026-07-04T09:00:00,CC,Upper B,Band Pull Apart,3,10,,
+2026-07-04T09:00:00,CC,Upper B,Pull Ups,1,6,5,
+2026-07-04T09:00:00,CC,Upper B,Pull Ups,2,6,10,
+2026-07-04T09:00:00,CC,Upper B,Pull Ups,3,7,10,
+2026-07-04T09:00:00,CC,Upper B,Pull Ups,4,6,10,
+2026-07-05T09:00:00,RR,Upper A,Chin Ups,1,6,Red,8.0
+2026-07-05T09:00:00,RR,Upper A,Chin Ups,2,6,Red,8.0
+2026-07-05T09:00:00,RR,Upper A,Chin Ups,3,6,Red,10.0
+2026-07-05T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,6,,7.0
+2026-07-05T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,6,,7.0
+2026-07-05T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,3,6,,7.0
+2026-07-05T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,4,6,,7.0
+2026-07-05T09:00:00,RR,Upper A,Bench Press,1,6,35,8.0
+2026-07-05T09:00:00,RR,Upper A,Bench Press,2,6,35,9.0
+2026-07-05T09:00:00,RR,Upper A,Bench Press,3,6,35,8.0
+2026-07-05T09:00:00,RR,Upper A,Bench Press,4,6,35,10.0
+2026-07-05T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,1,20,2.5,8.0
+2026-07-05T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,2,30,2.5,7.0
+2026-07-05T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,3,30,2.5,8.0
+2026-07-05T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,4,30,2.5,8.0
+2026-07-05T09:00:00,RR,Upper A,Split Stance Cable Row,1,8,60,9.0
+2026-07-05T09:00:00,RR,Upper A,Split Stance Cable Row,2,8,60,8.0
+2026-07-05T09:00:00,RR,Upper A,Split Stance Cable Row,3,8,60,9.0
+2026-07-05T09:00:00,RR,Upper A,High Plank KB Pull Through,1,8,5.5,7.0
+2026-07-05T09:00:00,RR,Upper A,High Plank KB Pull Through,2,8,5.5,8.0
+2026-07-05T09:00:00,RR,Upper A,High Plank KB Pull Through,3,8,5.5,8.0
+2026-07-06T09:00:00,CW,Upper B,1/2 Kneeling Med Ball Rotational Throw,1,4,5,6.0
+2026-07-06T09:00:00,CW,Upper B,1/2 Kneeling Med Ball Rotational Throw,2,4,5,7.0
+2026-07-06T09:00:00,CW,Upper B,1/2 Kneeling Med Ball Rotational Throw,3,4,5,7.0
+2026-07-06T09:00:00,CW,Upper B,BB Shoulder Press,1,8,40,7.0
+2026-07-06T09:00:00,CW,Upper B,BB Shoulder Press,2,8,45,9.0
+2026-07-06T09:00:00,CW,Upper B,BB Shoulder Press,3,6,45,10.0
+2026-07-06T09:00:00,CW,Upper B,TRX Single Arm Row with Reach,1,7,,10.0
+2026-07-06T09:00:00,CW,Upper B,TRX Single Arm Row with Reach,2,7,,9.0
+2026-07-06T09:00:00,CW,Upper B,TRX Single Arm Row with Reach,3,5,,10.0
+2026-07-06T09:00:00,CW,Upper B,TRX Single Arm Row with Reach,4,5,,10.0
+2026-07-06T09:00:00,CW,Upper B,DB Single Arm Farmers Walk,1,20,16,6.0
+2026-07-06T09:00:00,CW,Upper B,DB Single Arm Farmers Walk,2,20,20,7.0
+2026-07-06T09:00:00,CW,Upper B,DB Single Arm Farmers Walk,3,20,24,8.0
+2026-07-06T09:00:00,CW,Upper B,Banded Face Pulls,1,10,0,7.0
+2026-07-06T09:00:00,CW,Upper B,Banded Face Pulls,2,10,0,6.0
+2026-07-06T09:00:00,CW,Upper B,Banded Face Pulls,3,10,0,7.0
+2026-07-06T09:00:00,CW,Upper B,TRX Ab Fallout,1,10,,8.0
+2026-07-06T09:00:00,CW,Upper B,TRX Ab Fallout,2,10,,8.0
+2026-07-06T09:00:00,CW,Upper B,TRX Ab Fallout,3,12,,8.0
+2026-07-06T09:00:00,CW,Upper B,Bench Pull,1,7,55,9.0
+2026-07-06T09:00:00,CW,Upper B,Bench Pull,2,8,55,8.0
+2026-07-06T09:00:00,CW,Upper B,Bench Pull,3,8,55,8.0
+2026-07-02T09:00:00,RR,Lower A,DB Countermovement Jump,1,8,14,8.0
+2026-07-02T09:00:00,RR,Lower A,DB Countermovement Jump,2,8,14,8.0
+2026-07-02T09:00:00,RR,Lower A,DB Countermovement Jump,3,8,14,8.0
+2026-07-02T09:00:00,RR,Lower A,RDL,1,8,62.5,8.0
+2026-07-02T09:00:00,RR,Lower A,RDL,2,8,62.5,8.0
+2026-07-02T09:00:00,RR,Lower A,RDL,3,8,62.5,8.0
+2026-07-02T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),1,6,65,8.0
+2026-07-02T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),2,6,65,8.0
+2026-07-02T09:00:00,RR,Lower A,BB Back Squat (Heels Elevated),3,6,65,8.0
+2026-07-02T09:00:00,RR,Lower A,DB Rear Foot Elevated Split Squat,1,8,10,8.0
+2026-07-02T09:00:00,RR,Lower A,DB Rear Foot Elevated Split Squat,2,8,12,8.0
+2026-07-02T09:00:00,RR,Lower A,DB Rear Foot Elevated Split Squat,3,8,12,8.0
+2026-07-02T09:00:00,RR,Lower A,GHD Back Extension,1,15,7,8.0
+2026-07-02T09:00:00,RR,Lower A,GHD Back Extension,2,15,7,8.0
+2026-07-02T09:00:00,RR,Lower A,GHD Back Extension,3,15,7,8.0
+2026-07-02T09:00:00,RR,Lower A,Hanging Straight Leg Raise,1,10,,8.0
+2026-07-02T09:00:00,RR,Lower A,Hanging Straight Leg Raise,2,10,,8.0
+2026-07-02T09:00:00,RR,Lower A,Hanging Straight Leg Raise,3,10,,8.0
+2026-07-07T09:00:00,CW,Lower B,Trap Bar Deadlift,1,10,60,6.0
+2026-07-07T09:00:00,CW,Lower B,Trap Bar Deadlift,2,10,80,8.0
+2026-07-07T09:00:00,CW,Lower B,Trap Bar Deadlift,3,8,90,9.0
+2026-07-07T09:00:00,CW,Lower B,Trap Bar Deadlift,4,6,90,10.0
+2026-07-07T09:00:00,CW,Lower B,GHD Side Hold,1,20,0,7.0
+2026-07-07T09:00:00,CW,Lower B,GHD Side Hold,2,20,,6.0
+2026-07-07T09:00:00,CW,Lower B,Hip Thrust,1,8,60,8.0
+2026-07-07T09:00:00,CW,Lower B,Hip Thrust,2,7,60,9.0
+2026-07-07T09:00:00,CW,Lower B,Hip Thrust,3,4,80,10.0
+2026-07-07T09:00:00,CW,Lower B,Leg Extension,1,12,60,8.0
+2026-07-07T09:00:00,CW,Lower B,Leg Extension,2,15,60,9.0
+2026-07-07T09:00:00,CW,Lower B,Leg Extension,3,10,65,10.0
+2026-07-07T09:00:00,CW,Lower B,Elevated Hamstring Bridge,1,10,0,7.0
+2026-07-09T09:00:00,AF,Lower A,DB Countermovement Jump,1,10,6,7.0
+2026-07-09T09:00:00,AF,Lower A,DB Countermovement Jump,2,10,6,7.0
+2026-07-09T09:00:00,AF,Lower A,DB Countermovement Jump,3,10,6,7.0
+2026-07-09T09:00:00,AF,Lower A,RDL,1,8,65,9.0
+2026-07-09T09:00:00,AF,Lower A,RDL,2,8,65,9.0
+2026-07-09T09:00:00,AF,Lower A,RDL,3,8,65,9.0
+2026-07-09T09:00:00,AF,Lower A,RDL,4,8,65,9.0
+2026-07-09T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),1,8,60,9.0
+2026-07-09T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),2,8,60,8.0
+2026-07-09T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),3,8,60,10.0
+2026-07-09T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),4,8,60,10.0
+2026-07-09T09:00:00,AF,Lower A,DB Rear Foot Elevated Split Squat,1,10,20,7.0
+2026-07-09T09:00:00,AF,Lower A,DB Rear Foot Elevated Split Squat,2,8,25,8.0
+2026-07-09T09:00:00,AF,Lower A,DB Rear Foot Elevated Split Squat,3,8,25,8.0
+2026-07-09T09:00:00,AF,Lower A,Hanging Straight Leg Raise,1,8,,9.0
+2026-07-09T09:00:00,AF,Lower A,Hanging Straight Leg Raise,2,10,,10.0
+2026-07-09T09:00:00,AF,Lower A,Hanging Straight Leg Raise,3,10,,10.0
+2026-07-09T09:00:00,AF,Lower A,Chaos Pallof Press,1,8,1.25,6.0
+2026-07-09T09:00:00,AF,Lower A,Chaos Pallof Press,2,8,1.25,6.0
+2026-07-09T09:00:00,AF,Lower A,Chaos Pallof Press,3,8,1.25,6.0
+2026-07-08T09:00:00,CC,Lower A,RDL,1,12,60,
+2026-07-08T09:00:00,CC,Lower A,RDL,2,10,60,
+2026-07-08T09:00:00,CC,Lower A,RDL,3,10,80,
+2026-07-08T09:00:00,CC,Lower A,RDL,4,10,80,
+2026-07-08T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),1,8,60,
+2026-07-08T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),2,8,80,
+2026-07-08T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),3,8,80,
+2026-07-08T09:00:00,CC,Lower A,Hip Thrust,1,10,80,
+2026-07-08T09:00:00,CC,Lower A,Hip Thrust,2,10,80,
+2026-07-08T09:00:00,CC,Lower A,Calf Raise,1,14,40,
+2026-07-08T09:00:00,CC,Lower A,Calf Raise,2,14,40,
+2026-07-08T09:00:00,CC,Lower A,Calf Raise,3,14,40,
+2026-07-08T09:00:00,CC,Lower A,Leg Curl,1,10,40,
+2026-07-08T09:00:00,CC,Lower A,Leg Curl,2,10,40,
+2026-07-08T09:00:00,CC,Lower A,Leg Curl,3,10,40,
+2026-07-09T09:00:00,CC,Upper A,Chin Ups,1,8,,
+2026-07-09T09:00:00,CC,Upper A,Chin Ups,2,8,,
+2026-07-09T09:00:00,CC,Upper A,Chin Ups,3,8,,
+2026-07-09T09:00:00,CC,Upper A,Chin Ups,4,8,,
+2026-07-09T09:00:00,CC,Upper A,Bench Press,1,6,60,
+2026-07-09T09:00:00,CC,Upper A,Bench Press,2,6,60,
+2026-07-09T09:00:00,CC,Upper A,Bench Press,3,6,65,
+2026-07-09T09:00:00,CC,Upper A,Cable Row,1,8,40,
+2026-07-09T09:00:00,CC,Upper A,Cable Row,2,8,40,
+2026-07-09T09:00:00,CC,Upper A,DB Shoulder Press,1,8,50,
+2026-07-09T09:00:00,CC,Upper A,DB Shoulder Press,2,8,50,
+2026-07-09T09:00:00,CC,Upper A,DB Shoulder Press,3,8,50,
+2026-07-10T09:00:00,AF,Upper A,Chin Ups,1,8,green band,9.0
+2026-07-10T09:00:00,AF,Upper A,Chin Ups,2,6,red band,10.0
+2026-07-10T09:00:00,AF,Upper A,Chin Ups,3,5,red band,10.0
+2026-07-10T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,6,,8.0
+2026-07-10T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,6,,8.0
+2026-07-10T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,3,6,,8.0
+2026-07-10T09:00:00,AF,Upper A,Bench Press,1,10,28,6.0
+2026-07-10T09:00:00,AF,Upper A,Bench Press,2,10,28,7.0
+2026-07-10T09:00:00,AF,Upper A,Bench Press,3,6,38,9.0
+2026-07-10T09:00:00,AF,Upper A,Bench Press,4,6,38,9.0
+2026-07-10T09:00:00,AF,Upper A,Split Stance Cable Row,1,8,20,7.0
+2026-07-10T09:00:00,AF,Upper A,Split Stance Cable Row,2,8,20,8.0
+2026-07-10T09:00:00,AF,Upper A,Split Stance Cable Row,3,8,20,8.0
+2026-07-10T09:00:00,AF,Upper A,High Plank KB Pull Through,1,6,12,8.0
+2026-07-10T09:00:00,AF,Upper A,High Plank KB Pull Through,2,6,14,8.0
+2026-07-10T09:00:00,AF,Upper A,High Plank KB Pull Through,3,6,14,8.0
+2026-07-10T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,1,8,5,8.0
+2026-07-10T09:00:00,RR,Upper A,Chin Ups,1,6,Red,7.0
+2026-07-10T09:00:00,RR,Upper A,Chin Ups,2,6,Red,8.0
+2026-07-10T09:00:00,RR,Upper A,Chin Ups,3,8,Red,10.0
+2026-07-10T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,6,,6.0
+2026-07-10T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,6,,6.0
+2026-07-10T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,3,6,,6.0
+2026-07-10T09:00:00,RR,Upper A,Bench Press,1,8,32,7.0
+2026-07-10T09:00:00,RR,Upper A,Bench Press,2,6,38,9.0
+2026-07-10T09:00:00,RR,Upper A,Bench Press,3,6,38,9.0
+2026-07-10T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,1,20,3,6.0
+2026-07-10T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,2,20,3,6.0
+2026-07-10T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,3,20,3,6.0
+2026-07-10T09:00:00,RR,Upper A,Split Stance Cable Row,1,10,25,5.0
+2026-07-10T09:00:00,RR,Upper A,Split Stance Cable Row,2,10,25,6.0
+2026-07-10T09:00:00,RR,Upper A,Split Stance Cable Row,3,10,25,6.0
+2026-07-10T09:00:00,RR,Upper A,High Plank KB Pull Through,1,6,12,5.0
+2026-07-10T09:00:00,RR,Upper A,High Plank KB Pull Through,2,6,14,6.0
+2026-07-10T09:00:00,RR,Upper A,High Plank KB Pull Through,3,6,14,6.0
+2026-07-11T09:00:00,AF,Lower B,Box Jump,1,8,30 inches,7.0
+2026-07-11T09:00:00,AF,Lower B,Box Jump,2,8,30 inches,8.0
+2026-07-11T09:00:00,AF,Lower B,Box Jump,3,8,30 inches,8.0
+2026-07-11T09:00:00,AF,Lower B,Seated Leg Press,1,8,166,8.0
+2026-07-11T09:00:00,AF,Lower B,Seated Leg Press,2,8,166,9.0
+2026-07-11T09:00:00,AF,Lower B,Seated Leg Press,3,10,166,9.0
+2026-07-11T09:00:00,AF,Lower B,GHD Side Hold,1,30,8,7.0
+2026-07-11T09:00:00,AF,Lower B,GHD Side Hold,2,30,8,6.0
+2026-07-11T09:00:00,AF,Lower B,GHD Side Hold,3,30,8,7.0
+2026-07-11T09:00:00,AF,Lower B,Hip Thrust,1,8,67.5,9.0
+2026-07-11T09:00:00,AF,Lower B,Hip Thrust,2,8,67.5,8.0
+2026-07-11T09:00:00,AF,Lower B,Hip Thrust,3,8,70,9.0
+2026-07-11T09:00:00,AF,Lower B,Banded Aleknas,1,10,,8.0
+2026-07-11T09:00:00,AF,Lower B,Banded Aleknas,2,10,,8.0
+2026-07-11T09:00:00,AF,Lower B,Banded Aleknas,3,10,,8.0
+2026-07-11T09:00:00,AF,Lower B,Leg Extension,1,8,40,10.0
+2026-07-11T09:00:00,AF,Lower B,Leg Extension,2,8,35,9.0
+2026-07-11T09:00:00,AF,Lower B,Leg Extension,3,10,35,10.0
+2026-07-11T09:00:00,AF,Lower B,Elevated Hamstring Bridge,1,8,,8.0
+2026-07-11T09:00:00,AF,Lower B,Elevated Hamstring Bridge,2,8,,8.0
+2026-07-11T09:00:00,AF,Lower B,Elevated Hamstring Bridge,3,8,,8.0
+2026-06-29T09:00:00,AS,Lower A,DB Countermovement Jump,1,10,20,4.0
+2026-06-29T09:00:00,AS,Lower A,DB Countermovement Jump,2,10,20,4.0
+2026-06-29T09:00:00,AS,Lower A,DB Countermovement Jump,3,10,20,4.0
+2026-06-29T09:00:00,AS,Lower A,DB Countermovement Jump,4,,20,4.0
+2026-06-29T09:00:00,AS,Lower A,RDL,1,8,50,4.0
+2026-06-29T09:00:00,AS,Lower A,RDL,2,8,50,4.0
+2026-06-29T09:00:00,AS,Lower A,RDL,3,8,50,4.0
+2026-06-29T09:00:00,AS,Lower A,RDL,4,8,50,4.0
+2026-06-29T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),1,5,80,4.0
+2026-06-29T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),2,5,80,4.0
+2026-06-29T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),3,5,80,4.0
+2026-06-29T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),4,5,80,4.0
+2026-06-29T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),5,5,80,4.0
+2026-06-29T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,1,10,30,4.0
+2026-06-29T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,2,10,30,4.0
+2026-06-29T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,3,10,30,4.0
+2026-06-29T09:00:00,AS,Lower A,Chaos Pallof Press,1,10,10,4.0
+2026-06-29T09:00:00,AS,Lower A,Chaos Pallof Press,2,10,10,4.0
+2026-06-29T09:00:00,AS,Lower A,GHD Back Extension,1,10,40,4.0
+2026-06-29T09:00:00,AS,Lower A,GHD Back Extension,2,10,40,4.0
+2026-06-29T09:00:00,AS,Lower A,GHD Back Extension,3,10,40,4.0
+2026-06-29T09:00:00,AS,Lower A,GHD Back Extension,4,10,40,4.0
+2026-06-29T09:00:00,AS,Lower A,Hanging Straight Leg Raise,1,10,0,4.0
+2026-06-29T09:00:00,AS,Lower A,Hanging Straight Leg Raise,2,10,0,4.0
+2026-06-29T09:00:00,AS,Lower A,Hanging Straight Leg Raise,3,10,0,4.0
+2026-06-29T09:00:00,AS,Lower A,Hanging Straight Leg Raise,4,10,0,4.0
+2026-06-30T09:00:00,AS,Upper A,Chin Ups,1,10,70,2.0
+2026-06-30T09:00:00,AS,Upper A,Chin Ups,2,10,70,2.0
+2026-06-30T09:00:00,AS,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,10,2.5,2.0
+2026-06-30T09:00:00,AS,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,10,2.5,2.0
+2026-06-30T09:00:00,AS,Upper A,Bench Press,1,50,8,2.0
+2026-06-30T09:00:00,AS,Upper A,Bench Press,2,50,8,2.0
+2026-06-30T09:00:00,AS,Upper A,Bench Press,3,45,8,2.0
+2026-06-30T09:00:00,AS,Upper A,Bench Press,4,45,8,2.0
+2026-06-30T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,1,60,0,2.0
+2026-06-30T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,2,60,0,2.0
+2026-06-30T09:00:00,AS,Upper A,Split Stance Cable Row,1,10,40,2.0
+2026-06-30T09:00:00,AS,Upper A,Split Stance Cable Row,2,10,40,2.0
+2026-06-30T09:00:00,AS,Upper A,Split Stance Cable Row,3,10,40,2.0
+2026-06-30T09:00:00,AS,Upper A,Split Stance Cable Row,4,10,40,2.0
+2026-06-30T09:00:00,AS,Upper A,High Plank KB Pull Through,1,10,5,2.0
+2026-06-30T09:00:00,AS,Upper A,High Plank KB Pull Through,2,10,5,2.0
+2026-06-30T09:00:00,AS,Upper A,1/2 Kneeling Plate Woodchop,1,10,5,2.0
+2026-06-30T09:00:00,AS,Upper A,1/2 Kneeling Plate Woodchop,2,10,5,2.0
+2026-06-30T09:00:00,AS,Upper A,1/2 Kneeling Plate Woodchop,3,10,5,2.0
+2026-06-30T09:00:00,AS,Upper A,1/2 Kneeling Plate Woodchop,4,10,5,2.0
+2026-07-01T09:00:00,AS,Lower B,Trap Bar Deadlift,1,10,90,5.0
+2026-07-01T09:00:00,AS,Lower B,Trap Bar Deadlift,2,10,90,5.0
+2026-07-01T09:00:00,AS,Lower B,Box Jump,1,10,0,5.0
+2026-07-01T09:00:00,AS,Lower B,Box Jump,2,10,0,5.0
+2026-07-01T09:00:00,AS,Lower B,Seated Leg Press,1,10,70,5.0
+2026-07-01T09:00:00,AS,Lower B,Seated Leg Press,2,10,70,5.0
+2026-07-01T09:00:00,AS,Lower B,Seated Leg Press,3,10,70,5.0
+2026-07-01T09:00:00,AS,Lower B,Seated Leg Press,4,10,70,5.0
+2026-07-01T09:00:00,AS,Lower B,GHD Side Hold,1,60,5,5.0
+2026-07-01T09:00:00,AS,Lower B,GHD Side Hold,2,60,5,5.0
+2026-07-01T09:00:00,AS,Lower B,Hip Thrust,1,5,100,5.0
+2026-07-01T09:00:00,AS,Lower B,Hip Thrust,2,5,100,5.0
+2026-07-01T09:00:00,AS,Lower B,Hip Thrust,3,5,100,5.0
+2026-07-01T09:00:00,AS,Lower B,Hip Thrust,4,5,100,5.0
+2026-07-01T09:00:00,AS,Lower B,Hip Thrust,5,5,100,5.0
+2026-07-01T09:00:00,AS,Lower B,Banded Aleknas,1,20,0,5.0
+2026-07-01T09:00:00,AS,Lower B,Banded Aleknas,2,20,0,5.0
+2026-07-01T09:00:00,AS,Lower B,Leg Extension,1,10,60,5.0
+2026-07-01T09:00:00,AS,Lower B,Leg Extension,2,10,60,5.0
+2026-07-01T09:00:00,AS,Lower B,Leg Extension,3,10,60,5.0
+2026-07-01T09:00:00,AS,Lower B,Leg Extension,4,10,60,5.0
+2026-07-01T09:00:00,AS,Lower B,Elevated Hamstring Bridge,1,10,0,5.0
+2026-07-01T09:00:00,AS,Lower B,Elevated Hamstring Bridge,2,10,0,5.0
+2026-07-02T09:00:00,AS,Upper B,Bench Pull,1,10,50,4.0
+2026-07-02T09:00:00,AS,Upper B,Bench Pull,2,10,50,4.0
+2026-07-02T09:00:00,AS,Upper B,Bench Pull,3,10,50,4.0
+2026-07-02T09:00:00,AS,Upper B,Bench Pull,4,10,50,4.0
+2026-07-02T09:00:00,AS,Upper B,1/2 Kneeling Med Ball Rotational Throw,1,10,10,4.0
+2026-07-02T09:00:00,AS,Upper B,1/2 Kneeling Med Ball Rotational Throw,2,10,10,4.0
+2026-07-02T09:00:00,AS,Upper B,1/2 Kneeling Med Ball Rotational Throw,3,10,10,4.0
+2026-07-02T09:00:00,AS,Upper B,1/2 Kneeling Med Ball Rotational Throw,4,10,10,4.0
+2026-07-02T09:00:00,AS,Upper B,BB Shoulder Press,1,8,25,4.0
+2026-07-02T09:00:00,AS,Upper B,BB Shoulder Press,2,8,25,4.0
+2026-07-02T09:00:00,AS,Upper B,BB Shoulder Press,3,8,20,4.0
+2026-07-02T09:00:00,AS,Upper B,BB Shoulder Press,4,8,20,4.0
+2026-07-02T09:00:00,AS,Upper B,TRX Single Arm Row with Reach,1,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,TRX Single Arm Row with Reach,2,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,TRX Single Arm Row with Reach,3,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,TRX Single Arm Row with Reach,4,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,1,20,20,4.0
+2026-07-02T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,2,20,20,4.0
+2026-07-02T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,3,20,20,4.0
+2026-07-02T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,4,20,20,4.0
+2026-07-02T09:00:00,AS,Upper B,Banded Face Pulls,1,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,Banded Face Pulls,2,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,TRX Ab Fallout,1,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,TRX Ab Fallout,2,10,0,4.0
+2026-07-02T09:00:00,AS,Upper B,Pull Ups,1,10,70,4.0
+2026-07-02T09:00:00,AS,Upper B,Pull Ups,2,10,70,4.0
+2026-07-11T09:00:00,RR,Lower B,Trap Bar Deadlift,1,8,60,8.0
+2026-07-11T09:00:00,RR,Lower B,Trap Bar Deadlift,2,8,60,8.0
+2026-07-11T09:00:00,RR,Lower B,Trap Bar Deadlift,3,8,60,8.0
+2026-07-11T09:00:00,RR,Lower B,Box Jump,1,8,30inch,7.0
+2026-07-11T09:00:00,RR,Lower B,Box Jump,2,8,30inch,8.0
+2026-07-11T09:00:00,RR,Lower B,Box Jump,3,8,30inch,7.0
+2026-07-11T09:00:00,RR,Lower B,Seated Leg Press,1,8,165,9.0
+2026-07-11T09:00:00,RR,Lower B,Seated Leg Press,2,8,165,9.0
+2026-07-11T09:00:00,RR,Lower B,Seated Leg Press,3,8,165,8.0
+2026-07-11T09:00:00,RR,Lower B,GHD Side Hold,1,30,8,8.0
+2026-07-11T09:00:00,RR,Lower B,GHD Side Hold,2,30,8,9.0
+2026-07-11T09:00:00,RR,Lower B,GHD Side Hold,3,30,8,9.0
+2026-07-11T09:00:00,RR,Lower B,Hip Thrust,1,8,67.5,8.0
+2026-07-11T09:00:00,RR,Lower B,Hip Thrust,2,8,70,8.0
+2026-07-11T09:00:00,RR,Lower B,Hip Thrust,3,8,70,9.0
+2026-07-11T09:00:00,RR,Lower B,Banded Aleknas,1,10,Green,6.0
+2026-07-11T09:00:00,RR,Lower B,Banded Aleknas,2,10,Green,7.0
+2026-07-11T09:00:00,RR,Lower B,Banded Aleknas,3,10,Green,7.0
+2026-07-11T09:00:00,RR,Lower B,Leg Extension,1,8,35,10.0
+2026-07-11T09:00:00,RR,Lower B,Leg Extension,2,8,30,9.0
+2026-07-11T09:00:00,RR,Lower B,Leg Extension,3,8,35,9.0
+2026-07-11T09:00:00,RR,Lower B,Elevated Hamstring Bridge,1,8,,8.0
+2026-07-11T09:00:00,RR,Lower B,Elevated Hamstring Bridge,2,8,,8.0
+2026-07-11T09:00:00,RR,Lower B,Elevated Hamstring Bridge,3,8,,8.0
+2026-07-12T09:00:00,AF,Upper B,1/2 Kneeling Med Ball Rotational Throw,1,8,10,8.0
+2026-07-12T09:00:00,AF,Upper B,1/2 Kneeling Med Ball Rotational Throw,2,8,10,8.0
+2026-07-12T09:00:00,AF,Upper B,1/2 Kneeling Med Ball Rotational Throw,3,8,10,8.0
+2026-07-12T09:00:00,AF,Upper B,BB Shoulder Press,1,8,25,8.0
+2026-07-12T09:00:00,AF,Upper B,BB Shoulder Press,2,8,28,9.0
+2026-07-12T09:00:00,AF,Upper B,BB Shoulder Press,3,8,28,10.0
+2026-07-12T09:00:00,AF,Upper B,TRX Single Arm Row with Reach,1,8,,9.0
+2026-07-12T09:00:00,AF,Upper B,TRX Single Arm Row with Reach,2,8,,9.0
+2026-07-12T09:00:00,AF,Upper B,TRX Single Arm Row with Reach,3,8,,9.0
+2026-07-12T09:00:00,AF,Upper B,DB Single Arm Farmers Walk,1,10,32,8.0
+2026-07-12T09:00:00,AF,Upper B,DB Single Arm Farmers Walk,2,10,32,8.0
+2026-07-12T09:00:00,AF,Upper B,DB Single Arm Farmers Walk,3,10,32,8.0
+2026-07-12T09:00:00,AF,Upper B,Banded Face Pulls,1,10,,8.0
+2026-07-12T09:00:00,AF,Upper B,Banded Face Pulls,2,10,,8.0
+2026-07-12T09:00:00,AF,Upper B,Banded Face Pulls,3,10,,8.0
+2026-07-12T09:00:00,AF,Upper B,Banded Face Pulls,4,10,,8.0
+2026-07-12T09:00:00,AF,Upper B,TRX Ab Fallout,1,8,,7.0
+2026-07-12T09:00:00,AF,Upper B,TRX Ab Fallout,2,8,,8.0
+2026-07-12T09:00:00,AF,Upper B,TRX Ab Fallout,3,10,,8.0
+2026-07-12T09:00:00,AF,Upper B,Cable Row,1,8,40,8.0
+2026-07-12T09:00:00,AF,Upper B,Cable Row,2,8,40,8.0
+2026-07-12T09:00:00,AF,Upper B,Cable Row,3,8,40,8.0
+2026-07-12T09:00:00,RR,Upper B,1/2 Kneeling Med Ball Rotational Throw,1,8,10,8.0
+2026-07-12T09:00:00,RR,Upper B,1/2 Kneeling Med Ball Rotational Throw,2,8,10,8.0
+2026-07-12T09:00:00,RR,Upper B,1/2 Kneeling Med Ball Rotational Throw,3,8,10,9.0
+2026-07-12T09:00:00,RR,Upper B,BB Shoulder Press,1,6,23,7.0
+2026-07-12T09:00:00,RR,Upper B,BB Shoulder Press,2,6,25,9.0
+2026-07-12T09:00:00,RR,Upper B,BB Shoulder Press,3,5,28,10.0
+2026-07-12T09:00:00,RR,Upper B,TRX Single Arm Row with Reach,1,8,,8.0
+2026-07-12T09:00:00,RR,Upper B,TRX Single Arm Row with Reach,2,8,,10.0
+2026-07-12T09:00:00,RR,Upper B,TRX Single Arm Row with Reach,3,8,,10.0
+2026-07-12T09:00:00,RR,Upper B,DB Single Arm Farmers Walk,1,10,32,9.0
+2026-07-12T09:00:00,RR,Upper B,DB Single Arm Farmers Walk,2,10,32,9.0
+2026-07-12T09:00:00,RR,Upper B,DB Single Arm Farmers Walk,3,10,32,9.0
+2026-07-12T09:00:00,RR,Upper B,Banded Face Pulls,1,8,Red,7.0
+2026-07-12T09:00:00,RR,Upper B,Banded Face Pulls,2,8,Red,7.0
+2026-07-12T09:00:00,RR,Upper B,Banded Face Pulls,3,8,Red,8.0
+2026-07-12T09:00:00,RR,Upper B,Banded Face Pulls,4,8,Red,8.0
+2026-07-12T09:00:00,RR,Upper B,TRX Ab Fallout,1,8,,8.0
+2026-07-12T09:00:00,RR,Upper B,TRX Ab Fallout,2,8,,8.0
+2026-07-12T09:00:00,RR,Upper B,TRX Ab Fallout,3,8,,9.0
+2026-07-12T09:00:00,RR,Upper B,Cable Row,1,8,40,9.0
+2026-07-12T09:00:00,RR,Upper B,Cable Row,2,8,40,9.0
+2026-07-12T09:00:00,RR,Upper B,Cable Row,3,8,40,10.0
+2026-07-13T09:00:00,CC,Upper A,Chin Ups,1,6,10,
+2026-07-13T09:00:00,CC,Upper A,Chin Ups,2,6,10,
+2026-07-13T09:00:00,CC,Upper A,Chin Ups,3,4,15,
+2026-07-13T09:00:00,CC,Upper A,Chin Ups,4,4,10,
+2026-07-13T09:00:00,CC,Upper A,Bench Press,1,6,60,
+2026-07-13T09:00:00,CC,Upper A,Bench Press,2,6,60,
+2026-07-13T09:00:00,CC,Upper A,Bench Press,3,6,60,
+2026-07-13T09:00:00,CC,Upper A,DB Shoulder Press,1,10,20,
+2026-07-13T09:00:00,CC,Upper A,DB Shoulder Press,2,8,20,
+2026-07-13T09:00:00,CC,Upper A,DB Shoulder Press,3,10,20,
+2026-07-13T09:00:00,CC,Upper A,Hammer Curl,1,8,16,
+2026-07-13T09:00:00,CC,Upper A,Hammer Curl,2,8,16,
+2026-07-13T09:00:00,CC,Upper A,Hammer Curl,3,8,16,
+2026-07-13T09:00:00,CC,Upper A,Cable Row,1,10,60,
+2026-07-13T09:00:00,CC,Upper A,Cable Row,2,10,60,
+2026-07-13T09:00:00,CC,Upper A,Cable Row,3,10,60,
+2026-07-13T09:00:00,CC,Upper A,Cable Row,4,10,60,
+2026-07-15T09:00:00,RR,Upper A,Chin Ups,1,6,Orange,7.0
+2026-07-15T09:00:00,RR,Upper A,Chin Ups,2,6,Orange,7.0
+2026-07-15T09:00:00,RR,Upper A,Chin Ups,3,6,Orange,8.0
+2026-07-15T09:00:00,RR,Upper A,Chin Ups,4,6,Orange,10.0
+2026-07-15T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,6,,9.0
+2026-07-15T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,6,,9.0
+2026-07-15T09:00:00,RR,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,3,6,,9.0
+2026-07-15T09:00:00,RR,Upper A,Bench Press,1,6,38,10.0
+2026-07-15T09:00:00,RR,Upper A,Bench Press,2,6,38,10.0
+2026-07-15T09:00:00,RR,Upper A,Bench Press,3,6,38,10.0
+2026-07-15T09:00:00,RR,Upper A,Bench Press,4,5,38,10.0
+2026-07-15T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,1,20,3.5,9.0
+2026-07-15T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,2,20,3.5,9.0
+2026-07-15T09:00:00,RR,Upper A,Prone Y/T/90-90 Holds,3,20,3.5,10.0
+2026-07-15T09:00:00,RR,Upper A,Split Stance Cable Row,1,6,55,7.0
+2026-07-15T09:00:00,RR,Upper A,Split Stance Cable Row,2,8,55,8.0
+2026-07-15T09:00:00,RR,Upper A,Split Stance Cable Row,3,8,60,9.0
+2026-07-15T09:00:00,RR,Upper A,High Plank KB Pull Through,1,6,16,6.0
+2026-07-15T09:00:00,RR,Upper A,High Plank KB Pull Through,2,6,16,7.0
+2026-07-15T09:00:00,RR,Upper A,High Plank KB Pull Through,3,6,18,8.0
+2026-07-15T09:00:00,RR,Upper A,1/2 Kneeling Plate Woodchop,1,6,15,8.0
+2026-07-15T09:00:00,RR,Upper A,1/2 Kneeling Plate Woodchop,2,6,15,9.0
+2026-07-15T09:00:00,RR,Upper A,1/2 Kneeling Plate Woodchop,3,6,15,10.0
+2026-07-15T09:00:00,AF,Upper A,Chin Ups,1,6,orange band,10.0
+2026-07-15T09:00:00,AF,Upper A,Chin Ups,2,6,orange band,10.0
+2026-07-15T09:00:00,AF,Upper A,Chin Ups,3,4,orange band,10.0
+2026-07-15T09:00:00,AF,Upper A,Chin Ups,4,6,green band,9.0
+2026-07-15T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,6,,8.0
+2026-07-15T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,6,,8.0
+2026-07-15T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,3,6,,8.0
+2026-07-15T09:00:00,AF,Upper A,Bench Press,1,6,38,10.0
+2026-07-15T09:00:00,AF,Upper A,Bench Press,2,6,38,9.0
+2026-07-15T09:00:00,AF,Upper A,Bench Press,3,6,38,10.0
+2026-07-15T09:00:00,AF,Upper A,Bench Press,4,6,38,9.0
+2026-07-15T09:00:00,AF,Upper A,Prone Y/T/90-90 Holds,1,20,2.5,9.0
+2026-07-15T09:00:00,AF,Upper A,Prone Y/T/90-90 Holds,2,20,2.5,9.0
+2026-07-15T09:00:00,AF,Upper A,Prone Y/T/90-90 Holds,3,20,2.5,8.0
+2026-07-15T09:00:00,AF,Upper A,Split Stance Cable Row,1,8,50,7.0
+2026-07-15T09:00:00,AF,Upper A,Split Stance Cable Row,2,8,55,8.0
+2026-07-15T09:00:00,AF,Upper A,Split Stance Cable Row,3,8,60,9.0
+2026-07-15T09:00:00,AF,Upper A,High Plank KB Pull Through,1,8,16,8.0
+2026-07-15T09:00:00,AF,Upper A,High Plank KB Pull Through,2,8,16,8.0
+2026-07-15T09:00:00,AF,Upper A,High Plank KB Pull Through,3,8,16,8.0
+2026-07-15T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,1,8,15,8.0
+2026-07-15T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,2,8,15,8.0
+2026-07-15T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,3,8,15,8.0
+2026-07-11T09:00:00,AF,Lower B,Trap Bar Deadlift,1,8,60,7.0
+2026-07-11T09:00:00,AF,Lower B,Trap Bar Deadlift,2,8,65,9.0
+2026-07-11T09:00:00,AF,Lower B,Trap Bar Deadlift,3,8,65,9.0
+2026-07-17T09:00:00,CC,Lower A,RDL,1,8,80,
+2026-07-17T09:00:00,CC,Lower A,RDL,2,8,80,
+2026-07-17T09:00:00,CC,Lower A,RDL,3,14,60,
+2026-07-17T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),1,8,60,
+2026-07-17T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),2,8,60,
+2026-07-17T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),3,8,80,
+2026-07-17T09:00:00,CC,Lower A,GHD Back Extension,1,10,25,
+2026-07-17T09:00:00,CC,Lower A,GHD Back Extension,2,10,25,
+2026-07-17T09:00:00,CC,Lower A,GHD Back Extension,3,10,25,
+2026-07-17T09:00:00,CC,Lower A,Hip Thrust,1,12,60,
+2026-07-17T09:00:00,CC,Lower A,Hip Thrust,2,12,100,
+2026-07-17T09:00:00,RR,Lower B,Trap Bar Deadlift,1,8,60,8.0
+2026-07-17T09:00:00,RR,Lower B,Trap Bar Deadlift,2,8,60,9.0
+2026-07-17T09:00:00,RR,Lower B,Trap Bar Deadlift,3,8,60,9.0
+2026-07-17T09:00:00,RR,Lower B,Box Jump,1,8,,7.0
+2026-07-17T09:00:00,RR,Lower B,Box Jump,2,8,,8.0
+2026-07-17T09:00:00,RR,Lower B,Box Jump,3,8,,8.0
+2026-07-17T09:00:00,RR,Lower B,Seated Leg Press,1,8,165,7.0
+2026-07-17T09:00:00,RR,Lower B,Seated Leg Press,2,8,165,7.0
+2026-07-17T09:00:00,RR,Lower B,Seated Leg Press,3,8,170,8.0
+2026-07-17T09:00:00,RR,Lower B,Seated Leg Press,4,8,170,9.0
+2026-07-17T09:00:00,RR,Lower B,GHD Side Hold,1,30,8,9.0
+2026-07-17T09:00:00,RR,Lower B,GHD Side Hold,2,30,8,9.0
+2026-07-17T09:00:00,RR,Lower B,GHD Side Hold,3,30,8,10.0
+2026-07-17T09:00:00,RR,Lower B,Hip Thrust,1,8,70,8.0
+2026-07-17T09:00:00,RR,Lower B,Hip Thrust,2,8,70,9.0
+2026-07-17T09:00:00,RR,Lower B,Hip Thrust,3,8,70,10.0
+2026-07-17T09:00:00,RR,Lower B,Banded Aleknas,1,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Banded Aleknas,2,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Banded Aleknas,3,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Banded Aleknas,4,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Leg Extension,1,8,35,8.0
+2026-07-17T09:00:00,RR,Lower B,Leg Extension,2,8,35,8.0
+2026-07-17T09:00:00,RR,Lower B,Leg Extension,3,8,37,8.0
+2026-07-17T09:00:00,RR,Lower B,Elevated Hamstring Bridge,1,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Elevated Hamstring Bridge,2,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Elevated Hamstring Bridge,3,10,,8.0
+2026-07-17T09:00:00,RR,Lower B,Elevated Hamstring Bridge,4,10,,8.0
+2026-07-21T09:00:00,AF,Upper B,Bench Pull,1,6,45,10.0
+2026-07-21T09:00:00,AF,Upper B,Bench Pull,2,8,40,8.0
+2026-07-21T09:00:00,AF,Upper B,Bench Pull,3,6,40,10.0
+2026-07-21T09:00:00,AF,Upper B,1/2 Kneeling Med Ball Rotational Throw,1,8,,9.0
+2026-07-21T09:00:00,AF,Upper B,BB Shoulder Press,1,6,30,9.0
+2026-07-21T09:00:00,AF,Upper B,BB Shoulder Press,2,6,30,8.0
+2026-07-21T09:00:00,AF,Upper B,BB Shoulder Press,3,6,30,9.0
+2026-07-21T09:00:00,AF,Upper B,TRX Single Arm Row with Reach,1,8,,7.0
+2026-07-21T09:00:00,AF,Upper B,TRX Single Arm Row with Reach,2,8,,8.0
+2026-07-21T09:00:00,AF,Upper B,TRX Single Arm Row with Reach,3,8,,9.0
+2026-07-21T09:00:00,AF,Upper B,DB Single Arm Farmers Walk,1,10,32,9.0
+2026-07-21T09:00:00,AF,Upper B,DB Single Arm Farmers Walk,2,10,32,9.0
+2026-07-21T09:00:00,AF,Upper B,DB Single Arm Farmers Walk,3,10,32,9.0
+2026-07-21T09:00:00,AF,Upper B,TRX Ab Fallout,1,10,,9.0
+2026-07-21T09:00:00,AF,Upper B,TRX Ab Fallout,2,10,,9.0
+2026-07-21T09:00:00,AF,Upper B,TRX Ab Fallout,3,10,,9.0
+2026-07-20T09:00:00,CC,Upper A,Chin Ups,1,6,10,
+2026-07-20T09:00:00,CC,Upper A,Chin Ups,2,6,10,
+2026-07-20T09:00:00,CC,Upper A,Chin Ups,3,4,20,
+2026-07-20T09:00:00,CC,Upper A,Chin Ups,4,4,20,
+2026-07-20T09:00:00,CC,Upper A,Bench Press,1,8,40,
+2026-07-20T09:00:00,CC,Upper A,Bench Press,2,8,60,
+2026-07-20T09:00:00,CC,Upper A,Bench Press,3,8,60,
+2026-07-20T09:00:00,CC,Upper A,Cable Row,1,8,54,
+2026-07-20T09:00:00,CC,Upper A,Cable Row,2,8,54,
+2026-07-20T09:00:00,CC,Upper A,Hammer Curl,1,8,16,
+2026-07-20T09:00:00,CC,Upper A,Hammer Curl,2,8,16,
+2026-07-20T09:00:00,CC,Upper A,Hammer Curl,3,8,16,
+2026-07-20T09:00:00,CC,Upper A,DB Shoulder Press,1,10,22,
+2026-07-20T09:00:00,CC,Upper A,DB Shoulder Press,2,10,22,
+2026-07-20T09:00:00,CC,Upper A,DB Shoulder Press,3,8,22,
+2026-07-20T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),1,10,40,
+2026-07-20T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),2,10,70,
+2026-07-20T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),3,10,90,
+2026-07-20T09:00:00,CC,Lower A,BB Back Squat (Heels Elevated),4,8,100,
+2026-07-20T09:00:00,CC,Lower A,GHD Back Extension,1,14,25,
+2026-07-20T09:00:00,CC,Lower A,GHD Back Extension,2,10,40,
+2026-07-20T09:00:00,CC,Lower A,GHD Back Extension,3,10,40,
+2026-07-20T09:00:00,CC,Lower A,Hip Thrust,1,10,100,
+2026-07-20T09:00:00,CC,Lower A,Hip Thrust,2,10,100,
+2026-07-20T09:00:00,CC,Lower A,Hip Thrust,3,10,100,
+2026-07-20T09:00:00,CC,Lower A,Calf Raise,1,14,40,
+2026-07-20T09:00:00,CC,Lower A,Calf Raise,2,14,40,
+2026-07-20T09:00:00,CC,Lower A,Calf Raise,3,14,40,
+2026-07-20T09:00:00,CC,Lower A,Leg Curl,1,14,35,
+2026-07-20T09:00:00,CC,Lower A,Leg Curl,2,8,50,
+2026-07-21T09:00:00,AF,Lower A,RDL,1,8,65,8.0
+2026-07-21T09:00:00,AF,Lower A,RDL,2,8,65,8.0
+2026-07-21T09:00:00,AF,Lower A,RDL,3,8,65,9.0
+2026-07-21T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),1,8,65,9.0
+2026-07-21T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),2,8,65,9.0
+2026-07-21T09:00:00,AF,Lower A,BB Back Squat (Heels Elevated),3,8,65,9.0
+2026-07-21T09:00:00,AF,Lower A,DB Rear Foot Elevated Split Squat,1,8,28,8.0
+2026-07-21T09:00:00,AF,Lower A,DB Rear Foot Elevated Split Squat,2,8,28,7.0
+2026-07-21T09:00:00,AF,Lower A,DB Rear Foot Elevated Split Squat,3,8,28,8.0
+2026-07-21T09:00:00,AF,Lower A,Chaos Pallof Press,1,8,2.5,9.0
+2026-07-21T09:00:00,AF,Lower A,Chaos Pallof Press,2,8,2.5,9.0
+2026-07-21T09:00:00,AF,Lower A,GHD Back Extension,1,10,15,8.0
+2026-07-21T09:00:00,AF,Lower A,GHD Back Extension,2,10,15,8.0
+2026-07-21T09:00:00,AF,Lower A,GHD Back Extension,3,10,15,9.0
+2026-07-22T09:00:00,HM,Upper B,Bench Pull,1,6,40,
+2026-07-22T09:00:00,HM,Upper B,Bench Pull,2,6,50,
+2026-07-22T09:00:00,HM,Upper B,Bench Pull,3,6,50,
+2026-07-22T09:00:00,HM,Upper B,Bench Pull,4,6,50,
+2026-07-22T09:00:00,HM,Upper B,Bench Pull,5,6,50,
+2026-07-06T09:00:00,AS,Lower A,RDL,1,10,50,7.0
+2026-07-06T09:00:00,AS,Lower A,RDL,2,10,50,7.0
+2026-07-06T09:00:00,AS,Lower A,RDL,3,10,50,7.0
+2026-07-06T09:00:00,AS,Lower A,RDL,4,10,50,7.0
+2026-07-06T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),1,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),2,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),3,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),4,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),5,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,1,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,2,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,3,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,4,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,Chaos Pallof Press,1,10,10,7.0
+2026-07-06T09:00:00,AS,Lower A,Chaos Pallof Press,2,10,10,7.0
+2026-07-06T09:00:00,AS,Lower A,GHD Back Extension,1,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,GHD Back Extension,2,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,GHD Back Extension,3,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,GHD Back Extension,4,10,30,7.0
+2026-07-06T09:00:00,AS,Lower A,Hanging Straight Leg Raise,1,10,0,7.0
+2026-07-06T09:00:00,AS,Lower A,Hanging Straight Leg Raise,2,10,0,7.0
+2026-07-06T09:00:00,AS,Lower A,Hanging Straight Leg Raise,3,10,0,7.0
+2026-07-06T09:00:00,AS,Lower A,Belt Squat,1,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,Belt Squat,2,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,Belt Squat,3,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,Belt Squat,4,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,Belt Squat,5,8,80,7.0
+2026-07-06T09:00:00,AS,Lower A,Calf Raise,1,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Calf Raise,2,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Calf Raise,3,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Calf Raise,4,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Calf Raise,5,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Calf Raise,6,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Leg Curl,1,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Leg Curl,2,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Leg Curl,3,10,60,7.0
+2026-07-06T09:00:00,AS,Lower A,Leg Curl,4,10,60,7.0
+2026-07-07T09:00:00,AS,Upper A,Chin Ups,1,12,70,5.0
+2026-07-07T09:00:00,AS,Upper A,Chin Ups,2,12,70,5.0
+2026-07-07T09:00:00,AS,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,10,5,5.0
+2026-07-07T09:00:00,AS,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,10,5,5.0
+2026-07-07T09:00:00,AS,Upper A,Bench Press,1,5,60,5.0
+2026-07-07T09:00:00,AS,Upper A,Bench Press,2,5,55,5.0
+2026-07-07T09:00:00,AS,Upper A,Bench Press,3,5,55,5.0
+2026-07-07T09:00:00,AS,Upper A,Bench Press,4,5,50,5.0
+2026-07-07T09:00:00,AS,Upper A,Bench Press,5,5,50,5.0
+2026-07-07T09:00:00,AS,Upper A,Bench Press,6,5,50,5.0
+2026-07-07T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,1,60,0,5.0
+2026-07-07T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,2,60,0,5.0
+2026-07-07T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,3,60,0,5.0
+2026-07-07T09:00:00,AS,Upper A,Cable Row,1,10,60,5.0
+2026-07-07T09:00:00,AS,Upper A,Cable Row,2,10,55,5.0
+2026-07-07T09:00:00,AS,Upper A,Cable Row,3,10,55,5.0
+2026-07-07T09:00:00,AS,Upper A,Cable Row,4,10,50,5.0
+2026-07-07T09:00:00,AS,Upper A,Face Pulls,1,10,30,5.0
+2026-07-07T09:00:00,AS,Upper A,Face Pulls,2,10,30,5.0
+2026-07-07T09:00:00,AS,Upper A,Hammer Curl,1,10,24,5.0
+2026-07-07T09:00:00,AS,Upper A,Hammer Curl,2,10,24,5.0
+2026-07-09T09:00:00,AS,Lower B,Trap Bar Deadlift,1,10,90,5.0
+2026-07-09T09:00:00,AS,Lower B,Trap Bar Deadlift,2,10,90,5.0
+2026-07-09T09:00:00,AS,Lower B,Trap Bar Deadlift,3,8,90,5.0
+2026-07-09T09:00:00,AS,Lower B,Trap Bar Deadlift,4,8,90,5.0
+2026-07-09T09:00:00,AS,Lower B,Box Jump,1,10,0,5.0
+2026-07-09T09:00:00,AS,Lower B,Box Jump,2,10,0,5.0
+2026-07-09T09:00:00,AS,Lower B,Box Jump,3,10,0,5.0
+2026-07-09T09:00:00,AS,Lower B,Seated Leg Press,1,10,70,5.0
+2026-07-09T09:00:00,AS,Lower B,Seated Leg Press,2,10,70,5.0
+2026-07-09T09:00:00,AS,Lower B,Seated Leg Press,3,10,70,5.0
+2026-07-09T09:00:00,AS,Lower B,Seated Leg Press,4,10,70,5.0
+2026-07-09T09:00:00,AS,Lower B,GHD Side Hold,1,90,0,5.0
+2026-07-09T09:00:00,AS,Lower B,GHD Side Hold,2,90,0,5.0
+2026-07-09T09:00:00,AS,Lower B,GHD Side Hold,3,90,0,5.0
+2026-07-09T09:00:00,AS,Lower B,GHD Side Hold,4,90,90,5.0
+2026-07-09T09:00:00,AS,Lower B,Hip Thrust,1,5,100,5.0
+2026-07-09T09:00:00,AS,Lower B,Hip Thrust,2,5,100,5.0
+2026-07-09T09:00:00,AS,Lower B,Hip Thrust,3,5,100,5.0
+2026-07-09T09:00:00,AS,Lower B,Hip Thrust,4,5,100,5.0
+2026-07-09T09:00:00,AS,Lower B,Hip Thrust,5,5,100,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Extension,1,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Extension,2,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Extension,3,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Extension,4,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Belt Squat,1,5,80,5.0
+2026-07-09T09:00:00,AS,Lower B,Belt Squat,2,5,80,5.0
+2026-07-09T09:00:00,AS,Lower B,Belt Squat,3,5,80,5.0
+2026-07-09T09:00:00,AS,Lower B,Belt Squat,4,5,80,5.0
+2026-07-09T09:00:00,AS,Lower B,Belt Squat,5,5,80,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Curl,1,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Curl,2,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Curl,3,10,60,5.0
+2026-07-09T09:00:00,AS,Lower B,Leg Curl,4,10,60,5.0
+2026-07-10T09:00:00,AS,Upper B,Bench Pull,1,10,50,4.0
+2026-07-10T09:00:00,AS,Upper B,Bench Pull,2,10,50,4.0
+2026-07-10T09:00:00,AS,Upper B,Bench Pull,3,10,50,4.0
+2026-07-10T09:00:00,AS,Upper B,BB Shoulder Press,1,10,25,4.0
+2026-07-10T09:00:00,AS,Upper B,BB Shoulder Press,2,10,25,4.0
+2026-07-10T09:00:00,AS,Upper B,BB Shoulder Press,3,10,20,4.0
+2026-07-10T09:00:00,AS,Upper B,BB Shoulder Press,4,10,20,4.0
+2026-07-10T09:00:00,AS,Upper B,Banded Face Pulls,1,10,0,4.0
+2026-07-10T09:00:00,AS,Upper B,Banded Face Pulls,2,10,0,4.0
+2026-07-10T09:00:00,AS,Upper B,Banded Face Pulls,3,10,0,4.0
+2026-07-10T09:00:00,AS,Upper B,TRX Ab Fallout,1,10,10,4.0
+2026-07-10T09:00:00,AS,Upper B,TRX Ab Fallout,2,10,10,4.0
+2026-07-10T09:00:00,AS,Upper B,TRX Ab Fallout,3,10,10,4.0
+2026-07-10T09:00:00,AS,Upper B,Cable Row,1,10,60,4.0
+2026-07-10T09:00:00,AS,Upper B,Cable Row,2,10,60,4.0
+2026-07-10T09:00:00,AS,Upper B,Cable Row,3,10,60,4.0
+2026-07-10T09:00:00,AS,Upper B,Cable Row,4,10,60,4.0
+2026-07-10T09:00:00,AS,Upper B,Tricep Pushdown,1,10,30,4.0
+2026-07-10T09:00:00,AS,Upper B,Tricep Pushdown,2,10,30,4.0
+2026-07-13T09:00:00,AS,Lower A,DB Countermovement Jump,1,10,20,5.0
+2026-07-13T09:00:00,AS,Lower A,DB Countermovement Jump,2,10,20,5.0
+2026-07-13T09:00:00,AS,Lower A,DB Countermovement Jump,3,10,20,5.0
+2026-07-13T09:00:00,AS,Lower A,RDL,1,10,50,5.0
+2026-07-13T09:00:00,AS,Lower A,RDL,2,10,50,5.0
+2026-07-13T09:00:00,AS,Lower A,RDL,3,10,50,5.0
+2026-07-13T09:00:00,AS,Lower A,RDL,4,10,50,5.0
+2026-07-13T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),1,5,80,5.0
+2026-07-13T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),2,5,80,5.0
+2026-07-13T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),3,5,80,5.0
+2026-07-13T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),4,5,80,5.0
+2026-07-13T09:00:00,AS,Lower A,BB Back Squat (Heels Elevated),5,5,80,5.0
+2026-07-13T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,1,10,35,5.0
+2026-07-13T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,2,10,35,5.0
+2026-07-13T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,3,10,35,5.0
+2026-07-13T09:00:00,AS,Lower A,DB Rear Foot Elevated Split Squat,4,10,35,5.0
+2026-07-13T09:00:00,AS,Lower A,Chaos Pallof Press,1,10,10,5.0
+2026-07-13T09:00:00,AS,Lower A,Chaos Pallof Press,2,10,10,5.0
+2026-07-13T09:00:00,AS,Lower A,Chaos Pallof Press,3,10,10,5.0
+2026-07-13T09:00:00,AS,Lower A,Chaos Pallof Press,4,10,10,5.0
+2026-07-13T09:00:00,AS,Lower A,GHD Back Extension,1,10,40,5.0
+2026-07-13T09:00:00,AS,Lower A,GHD Back Extension,2,10,40,5.0
+2026-07-13T09:00:00,AS,Lower A,GHD Back Extension,3,10,40,5.0
+2026-07-13T09:00:00,AS,Lower A,GHD Back Extension,4,10,40,5.0
+2026-07-13T09:00:00,AS,Lower A,Hanging Straight Leg Raise,1,10,0,5.0
+2026-07-13T09:00:00,AS,Lower A,Hanging Straight Leg Raise,2,10,0,5.0
+2026-07-13T09:00:00,AS,Lower A,Hanging Straight Leg Raise,3,10,0,5.0
+2026-07-13T09:00:00,AS,Lower A,Belt Squat,1,8,80,5.0
+2026-07-13T09:00:00,AS,Lower A,Belt Squat,2,8,80,5.0
+2026-07-13T09:00:00,AS,Lower A,Belt Squat,3,8,80,5.0
+2026-07-13T09:00:00,AS,Lower A,Belt Squat,4,8,80,5.0
+2026-07-13T09:00:00,AS,Lower A,Belt Squat,5,8,80,5.0
+2026-07-13T09:00:00,AS,Lower A,Leg Curl,1,10,60,5.0
+2026-07-13T09:00:00,AS,Lower A,Leg Curl,2,10,60,5.0
+2026-07-13T09:00:00,AS,Lower A,Leg Curl,3,10,60,5.0
+2026-07-13T09:00:00,AS,Lower A,Leg Curl,4,10,60,5.0
+2026-07-14T09:00:00,AS,Upper A,Chin Ups,1,12,60,3.0
+2026-07-14T09:00:00,AS,Upper A,Chin Ups,2,10,60,3.0
+2026-07-14T09:00:00,AS,Upper A,Bench Press,1,5,60,3.0
+2026-07-14T09:00:00,AS,Upper A,Bench Press,2,5,55,3.0
+2026-07-14T09:00:00,AS,Upper A,Bench Press,3,5,55,3.0
+2026-07-14T09:00:00,AS,Upper A,Bench Press,4,5,50,3.0
+2026-07-14T09:00:00,AS,Upper A,Bench Press,5,5,50,3.0
+2026-07-14T09:00:00,AS,Upper A,Bench Press,6,5,50,3.0
+2026-07-14T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,1,60,0,3.0
+2026-07-14T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,2,60,0,3.0
+2026-07-14T09:00:00,AS,Upper A,Prone Y/T/90-90 Holds,3,60,0,3.0
+2026-07-14T09:00:00,AS,Upper A,Split Stance Cable Row,1,10,40,3.0
+2026-07-14T09:00:00,AS,Upper A,Split Stance Cable Row,2,10,40,3.0
+2026-07-14T09:00:00,AS,Upper A,Split Stance Cable Row,3,10,40,3.0
+2026-07-14T09:00:00,AS,Upper A,Split Stance Cable Row,4,10,40,3.0
+2026-07-14T09:00:00,AS,Upper A,High Plank KB Pull Through,1,10,5,3.0
+2026-07-14T09:00:00,AS,Upper A,High Plank KB Pull Through,2,10,5,3.0
+2026-07-14T09:00:00,AS,Upper A,High Plank KB Pull Through,3,10,5,3.0
+2026-07-14T09:00:00,AS,Upper A,High Plank KB Pull Through,4,10,5,3.0
+2026-07-14T09:00:00,AS,Upper A,Tricep Pushdown,1,10,30,3.0
+2026-07-14T09:00:00,AS,Upper A,Tricep Pushdown,2,10,30,3.0
+2026-07-16T09:00:00,AS,Lower B,Trap Bar Deadlift,1,10,90,5.0
+2026-07-16T09:00:00,AS,Lower B,Trap Bar Deadlift,2,10,90,5.0
+2026-07-16T09:00:00,AS,Lower B,Trap Bar Deadlift,3,8,90,5.0
+2026-07-16T09:00:00,AS,Lower B,Trap Bar Deadlift,4,8,90,5.0
+2026-07-16T09:00:00,AS,Lower B,Box Jump,1,10,10,5.0
+2026-07-16T09:00:00,AS,Lower B,Box Jump,2,10,10,5.0
+2026-07-16T09:00:00,AS,Lower B,Box Jump,3,10,10,5.0
+2026-07-16T09:00:00,AS,Lower B,Seated Leg Press,1,10,70,5.0
+2026-07-16T09:00:00,AS,Lower B,Seated Leg Press,2,10,70,5.0
+2026-07-16T09:00:00,AS,Lower B,Seated Leg Press,3,10,70,5.0
+2026-07-16T09:00:00,AS,Lower B,Seated Leg Press,4,10,70,5.0
+2026-07-16T09:00:00,AS,Lower B,GHD Side Hold,1,90,0,5.0
+2026-07-16T09:00:00,AS,Lower B,GHD Side Hold,2,90,0,5.0
+2026-07-16T09:00:00,AS,Lower B,GHD Side Hold,3,90,0,5.0
+2026-07-16T09:00:00,AS,Lower B,GHD Side Hold,4,90,0,5.0
+2026-07-16T09:00:00,AS,Lower B,Hip Thrust,1,5,100,5.0
+2026-07-16T09:00:00,AS,Lower B,Hip Thrust,2,5,100,5.0
+2026-07-16T09:00:00,AS,Lower B,Hip Thrust,3,5,100,5.0
+2026-07-16T09:00:00,AS,Lower B,Hip Thrust,4,5,100,5.0
+2026-07-16T09:00:00,AS,Lower B,Hip Thrust,5,5,100,5.0
+2026-07-16T09:00:00,AS,Lower B,Leg Extension,1,10,60,5.0
+2026-07-16T09:00:00,AS,Lower B,Leg Extension,2,10,60,5.0
+2026-07-16T09:00:00,AS,Lower B,Leg Extension,3,10,60,5.0
+2026-07-16T09:00:00,AS,Lower B,Leg Extension,4,10,60,5.0
+2026-07-16T09:00:00,AS,Lower B,Belt Squat,1,8,80,5.0
+2026-07-16T09:00:00,AS,Lower B,Belt Squat,2,8,80,5.0
+2026-07-16T09:00:00,AS,Lower B,Belt Squat,3,8,80,5.0
+2026-07-16T09:00:00,AS,Lower B,Belt Squat,4,8,80,5.0
+2026-07-16T09:00:00,AS,Lower B,Belt Squat,5,8,80,5.0
+2026-07-17T09:00:00,AS,Upper B,Bench Pull,1,10,50,4.0
+2026-07-17T09:00:00,AS,Upper B,Bench Pull,2,10,50,4.0
+2026-07-17T09:00:00,AS,Upper B,Bench Pull,3,10,50,4.0
+2026-07-17T09:00:00,AS,Upper B,BB Shoulder Press,1,10,25,4.0
+2026-07-17T09:00:00,AS,Upper B,BB Shoulder Press,2,10,20,4.0
+2026-07-17T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,1,20,20,4.0
+2026-07-17T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,2,20,20,4.0
+2026-07-17T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,3,20,20,4.0
+2026-07-17T09:00:00,AS,Upper B,DB Single Arm Farmers Walk,4,20,20,4.0
+2026-07-17T09:00:00,AS,Upper B,Banded Face Pulls,1,10,0,4.0
+2026-07-17T09:00:00,AS,Upper B,Banded Face Pulls,2,10,0,4.0
+2026-07-17T09:00:00,AS,Upper B,Banded Face Pulls,3,10,0,4.0
+2026-07-17T09:00:00,AS,Upper B,Pull Ups,1,5,10,4.0
+2026-07-17T09:00:00,AS,Upper B,Pull Ups,2,5,10,4.0
+2026-07-23T09:00:00,AF,Upper A,Chin Ups,1,8,blue band,10.0
+2026-07-23T09:00:00,AF,Upper A,Chin Ups,2,8,green band,8.0
+2026-07-23T09:00:00,AF,Upper A,Chin Ups,3,10,green band,10.0
+2026-07-23T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,1,6,,8.0
+2026-07-23T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,2,6,,8.0
+2026-07-23T09:00:00,AF,Upper A,Quadruped Adductor Stretch w/ Thread The Needle,3,6,,8.0
+2026-07-23T09:00:00,AF,Upper A,Prone Y/T/90-90 Holds,1,20,2,8.0
+2026-07-23T09:00:00,AF,Upper A,Prone Y/T/90-90 Holds,2,20,2,8.0
+2026-07-23T09:00:00,AF,Upper A,Prone Y/T/90-90 Holds,3,20,2,8.0
+2026-07-23T09:00:00,AF,Upper A,Split Stance Cable Row,1,8,55,8.0
+2026-07-23T09:00:00,AF,Upper A,Split Stance Cable Row,2,8,55,8.0
+2026-07-23T09:00:00,AF,Upper A,Split Stance Cable Row,3,8,55,8.0
+2026-07-23T09:00:00,AF,Upper A,High Plank KB Pull Through,1,10,12,8.0
+2026-07-23T09:00:00,AF,Upper A,High Plank KB Pull Through,2,10,12,8.0
+2026-07-23T09:00:00,AF,Upper A,High Plank KB Pull Through,3,10,12,8.0
+2026-07-23T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,1,8,15,8.0
+2026-07-23T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,2,8,15,8.0
+2026-07-23T09:00:00,AF,Upper A,1/2 Kneeling Plate Woodchop,3,8,15,8.0
+2026-07-23T09:00:00,AF,Upper A,Hammer Curl,1,8,10,9.0
+2026-07-23T09:00:00,AF,Upper A,Hammer Curl,2,8,10,9.0
+2026-07-23T09:00:00,AF,Upper A,Hammer Curl,3,8,10,9.0
