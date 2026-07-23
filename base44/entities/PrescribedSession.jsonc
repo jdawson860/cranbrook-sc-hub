@@ -1,0 +1,124 @@
+{
+  "name": "PrescribedSession",
+  "type": "object",
+  "properties": {
+    "weekly_plan_id": {
+      "type": "string",
+      "title": "Weekly Plan ID"
+    },
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "coach_id": {
+      "type": "string",
+      "title": "Coach ID"
+    },
+    "session_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Session Date"
+    },
+    "session_type": {
+      "type": "string",
+      "enum": [
+        "water",
+        "erg",
+        "cross_training",
+        "strength",
+        "rest"
+      ],
+      "title": "Session Type"
+    },
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "warm_up": {
+      "type": "string",
+      "title": "Warm-Up"
+    },
+    "main_set": {
+      "type": "string",
+      "title": "Main Set"
+    },
+    "cool_down": {
+      "type": "string",
+      "title": "Cool-Down"
+    },
+    "target_distance_meters": {
+      "type": "number",
+      "title": "Target Distance (m)"
+    },
+    "target_duration_minutes": {
+      "type": "number",
+      "title": "Target Duration (min)"
+    },
+    "target_split_seconds": {
+      "type": "number",
+      "title": "Target Split (sec/500m)"
+    },
+    "target_stroke_rate": {
+      "type": "number",
+      "title": "Target Stroke Rate"
+    },
+    "target_heart_rate_zone": {
+      "type": "string",
+      "enum": [
+        "z1",
+        "z2",
+        "z3",
+        "z4",
+        "z5"
+      ],
+      "title": "Target HR Zone"
+    },
+    "intensity": {
+      "type": "string",
+      "enum": [
+        "recovery",
+        "endurance",
+        "tempo",
+        "threshold",
+        "vo2_max",
+        "anaerobic",
+        "race"
+      ],
+      "title": "Intensity"
+    },
+    "boat_type": {
+      "type": "string",
+      "title": "Boat Type"
+    },
+    "equipment_notes": {
+      "type": "string",
+      "title": "Equipment Notes"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "prescribed",
+        "scheduled",
+        "completed",
+        "missed",
+        "modified"
+      ],
+      "default": "prescribed",
+      "title": "Status"
+    },
+    "completed_session_id": {
+      "type": "string",
+      "title": "Completed Session ID"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "session_date",
+    "session_type",
+    "title"
+  ]
+}

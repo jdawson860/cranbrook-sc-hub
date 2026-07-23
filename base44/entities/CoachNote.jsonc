@@ -1,0 +1,74 @@
+{
+  "name": "CoachNote",
+  "type": "object",
+  "properties": {
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "coach_id": {
+      "type": "string",
+      "title": "Coach ID"
+    },
+    "note_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Note Date"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "technique",
+        "training",
+        "attitude",
+        "injury",
+        "selection",
+        "general"
+      ],
+      "title": "Category"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "urgent"
+      ],
+      "default": "medium",
+      "title": "Priority"
+    },
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "content": {
+      "type": "string",
+      "title": "Content"
+    },
+    "session_id": {
+      "type": "string",
+      "title": "Related Session ID"
+    },
+    "is_private": {
+      "type": "boolean",
+      "default": false,
+      "title": "Private (athlete cannot view)"
+    },
+    "follow_up_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Follow-Up Date"
+    },
+    "resolved": {
+      "type": "boolean",
+      "default": false,
+      "title": "Resolved"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "note_date",
+    "content"
+  ]
+}

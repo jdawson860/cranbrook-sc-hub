@@ -1,0 +1,92 @@
+{
+  "name": "SessionLog",
+  "type": "object",
+  "properties": {
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "session_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Session Date"
+    },
+    "session_type": {
+      "type": "string",
+      "enum": [
+        "water",
+        "erg",
+        "cross_training",
+        "strength",
+        "rest"
+      ],
+      "title": "Session Type"
+    },
+    "boat_type": {
+      "type": "string",
+      "title": "Boat Type"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "title": "Duration (min)"
+    },
+    "distance_meters": {
+      "type": "number",
+      "title": "Distance (m)"
+    },
+    "avg_split_seconds": {
+      "type": "number",
+      "title": "Avg Split (sec/500m)"
+    },
+    "avg_stroke_rate": {
+      "type": "number",
+      "title": "Avg Stroke Rate"
+    },
+    "avg_heart_rate": {
+      "type": "number",
+      "title": "Avg Heart Rate"
+    },
+    "max_heart_rate": {
+      "type": "number",
+      "title": "Max Heart Rate"
+    },
+    "rpe": {
+      "type": "number",
+      "title": "RPE (1-10)",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "weather_conditions": {
+      "type": "string",
+      "title": "Weather Conditions"
+    },
+    "water_conditions": {
+      "type": "string",
+      "enum": [
+        "flat",
+        "choppy",
+        "rough",
+        "windy"
+      ],
+      "title": "Water Conditions"
+    },
+    "prescribed_session_id": {
+      "type": "string",
+      "title": "Prescribed Session ID"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false,
+      "title": "Completed"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "session_date",
+    "session_type"
+  ]
+}

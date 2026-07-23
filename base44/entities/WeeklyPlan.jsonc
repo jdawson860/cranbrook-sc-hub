@@ -1,0 +1,78 @@
+{
+  "name": "WeeklyPlan",
+  "type": "object",
+  "properties": {
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "coach_id": {
+      "type": "string",
+      "title": "Coach ID"
+    },
+    "week_start_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Week Start Date"
+    },
+    "week_end_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Week End Date"
+    },
+    "season_phase": {
+      "type": "string",
+      "enum": [
+        "base",
+        "build",
+        "peak",
+        "race",
+        "transition",
+        "recovery"
+      ],
+      "title": "Season Phase"
+    },
+    "weekly_volume_minutes": {
+      "type": "number",
+      "title": "Weekly Volume (min)"
+    },
+    "weekly_volume_km": {
+      "type": "number",
+      "title": "Weekly Volume (km)"
+    },
+    "intensity_target": {
+      "type": "string",
+      "title": "Intensity Target"
+    },
+    "focus_areas": {
+      "type": "array",
+      "title": "Focus Areas",
+      "items": {
+        "type": "string"
+      }
+    },
+    "goals": {
+      "type": "string",
+      "title": "Goals"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "published",
+        "in_progress",
+        "completed"
+      ],
+      "default": "draft",
+      "title": "Status"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "week_start_date"
+  ]
+}

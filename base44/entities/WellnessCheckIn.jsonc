@@ -1,0 +1,98 @@
+{
+  "name": "WellnessCheckIn",
+  "type": "object",
+  "properties": {
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "check_in_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Check-In Date"
+    },
+    "sleep_hours": {
+      "type": "number",
+      "title": "Sleep Hours",
+      "minimum": 0,
+      "maximum": 24
+    },
+    "sleep_quality": {
+      "type": "number",
+      "title": "Sleep Quality (1-5)",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "soreness_level": {
+      "type": "number",
+      "title": "Soreness (1-5)",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "fatigue_level": {
+      "type": "number",
+      "title": "Fatigue (1-5)",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "stress_level": {
+      "type": "number",
+      "title": "Stress (1-5)",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "mood": {
+      "type": "number",
+      "title": "Mood (1-5)",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "energy_level": {
+      "type": "number",
+      "title": "Energy (1-5)",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "resting_heart_rate": {
+      "type": "number",
+      "title": "Resting HR"
+    },
+    "body_weight_kg": {
+      "type": "number",
+      "title": "Body Weight (kg)"
+    },
+    "hydration_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "moderate",
+        "good",
+        "excellent"
+      ],
+      "title": "Hydration Level"
+    },
+    "illness_symptoms": {
+      "type": "string",
+      "title": "Illness Symptoms"
+    },
+    "injury_status": {
+      "type": "string",
+      "enum": [
+        "healthy",
+        "niggling",
+        "injured",
+        "recovering"
+      ],
+      "default": "healthy",
+      "title": "Injury Status"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "check_in_date"
+  ]
+}

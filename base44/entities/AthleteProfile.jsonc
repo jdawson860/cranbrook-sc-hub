@@ -1,0 +1,96 @@
+{
+  "name": "AthleteProfile",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "title": "Date of Birth"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "male",
+        "female",
+        "other"
+      ],
+      "title": "Gender"
+    },
+    "height_cm": {
+      "type": "number",
+      "title": "Height (cm)"
+    },
+    "weight_kg": {
+      "type": "number",
+      "title": "Weight (kg)"
+    },
+    "sweep_side": {
+      "type": "string",
+      "enum": [
+        "port",
+        "starboard",
+        "both",
+        "scull"
+      ],
+      "title": "Sweep Side"
+    },
+    "boat_class": {
+      "type": "string",
+      "title": "Boat Class"
+    },
+    "club": {
+      "type": "string",
+      "title": "Club"
+    },
+    "coach_id": {
+      "type": "string",
+      "title": "Coach ID"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "junior",
+        "u23",
+        "senior",
+        "master",
+        "veteran"
+      ],
+      "title": "Category"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "injured",
+        "resting",
+        "inactive"
+      ],
+      "default": "active",
+      "title": "Status"
+    },
+    "target_2k_watt": {
+      "type": "number",
+      "title": "Target 2k Watt"
+    },
+    "profile_image_url": {
+      "type": "string",
+      "title": "Profile Image URL"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "full_name"
+  ]
+}

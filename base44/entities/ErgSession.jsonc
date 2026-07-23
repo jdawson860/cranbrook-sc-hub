@@ -1,0 +1,91 @@
+{
+  "name": "ErgSession",
+  "type": "object",
+  "properties": {
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "session_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Session Date"
+    },
+    "workout_type": {
+      "type": "string",
+      "enum": [
+        "2k_test",
+        "5k_test",
+        "6k_test",
+        "30r20",
+        "steady_state",
+        "intervals",
+        "pyramid",
+        "race_piece",
+        "other"
+      ],
+      "title": "Workout Type"
+    },
+    "total_distance_meters": {
+      "type": "number",
+      "title": "Total Distance (m)"
+    },
+    "total_time_seconds": {
+      "type": "number",
+      "title": "Total Time (sec)"
+    },
+    "avg_split_seconds": {
+      "type": "number",
+      "title": "Avg Split (sec/500m)"
+    },
+    "avg_stroke_rate": {
+      "type": "number",
+      "title": "Avg Stroke Rate"
+    },
+    "avg_watts": {
+      "type": "number",
+      "title": "Avg Watts"
+    },
+    "max_watts": {
+      "type": "number",
+      "title": "Max Watts"
+    },
+    "avg_heart_rate": {
+      "type": "number",
+      "title": "Avg Heart Rate"
+    },
+    "drag_factor": {
+      "type": "number",
+      "title": "Drag Factor"
+    },
+    "sets_data": {
+      "type": "array",
+      "title": "Sets Data",
+      "items": {
+        "type": "object"
+      }
+    },
+    "erg_image_url": {
+      "type": "string",
+      "title": "Erg Image URL"
+    },
+    "prescribed_session_id": {
+      "type": "string",
+      "title": "Prescribed Session ID"
+    },
+    "is_personal_best": {
+      "type": "boolean",
+      "default": false,
+      "title": "Is Personal Best"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "session_date",
+    "workout_type"
+  ]
+}

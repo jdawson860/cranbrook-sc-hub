@@ -1,0 +1,77 @@
+{
+  "name": "TestingResult",
+  "type": "object",
+  "properties": {
+    "athlete_id": {
+      "type": "string",
+      "title": "Athlete ID"
+    },
+    "test_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Test Date"
+    },
+    "test_type": {
+      "type": "string",
+      "enum": [
+        "2k_erg",
+        "5k_erg",
+        "6k_erg",
+        "30r20",
+        "vo2_max",
+        "wingate",
+        "strength_max",
+        "body_composition",
+        "step_test",
+        "other"
+      ],
+      "title": "Test Type"
+    },
+    "result_value": {
+      "type": "number",
+      "title": "Result Value"
+    },
+    "result_unit": {
+      "type": "string",
+      "title": "Result Unit"
+    },
+    "split_seconds": {
+      "type": "number",
+      "title": "Split (sec/500m)"
+    },
+    "watts": {
+      "type": "number",
+      "title": "Watts"
+    },
+    "watts_per_kg": {
+      "type": "number",
+      "title": "Watts/kg"
+    },
+    "heart_rate_avg": {
+      "type": "number",
+      "title": "Avg Heart Rate"
+    },
+    "heart_rate_max": {
+      "type": "number",
+      "title": "Max Heart Rate"
+    },
+    "weight_kg": {
+      "type": "number",
+      "title": "Weight at Test (kg)"
+    },
+    "is_baseline": {
+      "type": "boolean",
+      "default": false,
+      "title": "Is Baseline"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "athlete_id",
+    "test_date",
+    "test_type"
+  ]
+}
