@@ -2,36 +2,28 @@
   "type": "object",
   "properties": {
     "timestamp": {
-      "type": "string",
-      "title": "Timestamp"
+      "type": "string"
     },
     "athlete": {
-      "type": "string",
-      "title": "Athlete"
+      "type": "string"
     },
     "session_type": {
-      "type": "string",
-      "title": "Session Type"
+      "type": "string"
     },
     "exercise": {
-      "type": "string",
-      "title": "Exercise"
+      "type": "string"
     },
     "set_number": {
-      "type": "number",
-      "title": "Set Number"
+      "type": "number"
     },
     "reps": {
-      "type": "string",
-      "title": "Reps"
+      "type": "string"
     },
     "load": {
-      "type": "string",
-      "title": "Load"
+      "type": "string"
     },
     "rpe": {
-      "type": "number",
-      "title": "RPE"
+      "type": "number"
     }
   },
   "required": [],
