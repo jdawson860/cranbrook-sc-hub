@@ -2,34 +2,36 @@
   "type": "object",
   "properties": {
     "timestamp": {
-      "type": "string"
+      "type": "string",
+      "title": "Timestamp"
     },
     "athlete": {
-      "type": "string"
+      "type": "string",
+      "title": "Athlete"
     },
     "session_type": {
       "type": "string",
-      "enum": [
-        "Lower A",
-        "Lower B",
-        "Upper A",
-        "Upper B"
-      ]
+      "title": "Session Type"
     },
     "exercise": {
-      "type": "string"
+      "type": "string",
+      "title": "Exercise"
     },
     "set_number": {
-      "type": "number"
+      "type": "number",
+      "title": "Set Number"
     },
     "reps": {
-      "type": "number"
+      "type": "string",
+      "title": "Reps"
     },
     "load": {
-      "type": "string"
+      "type": "string",
+      "title": "Load"
     },
     "rpe": {
-      "type": "number"
+      "type": "number",
+      "title": "RPE"
     }
   },
   "required": [],
