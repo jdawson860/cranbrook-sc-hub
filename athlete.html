@@ -817,41 +817,39 @@ function toggleSL(ei) { exercises[ei].sl = !exercises[ei].sl; saveSession(); ren
 async function fetchAthleteHistory(ath) {
   try {
     const data = await api('getDashboardData', { athlete: ath });
-    const logs = data.logs || [];
-    // Build pbMap: best (highest) load per exercise, and corresponding reps
-    const best = {};
-    for (const r of logs) {
-      const ex = r.exercise;
-      if (!ex) continue;
-      const load = parseFloat(r.load);
-      const reps = parseFloat(r.reps);
-      if (!best[ex]) best[ex] = { load: null, reps: null };
-      if (!isNaN(load) && load > 0 && (best[ex].load === null || load > best[ex].load)) {
-        best[ex].load = load;
-        best[ex].reps = isNaN(reps) ? null : reps;
-      }
-      // If no load, track best reps
-      if ((isNaN(load) || load === 0) && !isNaN(reps) && reps > 0) {
-        if (best[ex].reps === null || reps > best[ex].reps) {
-          best[ex].reps = reps;
+    // v7: server now returns a pre-built pbMap — use it directly if available
+    let best = data.pbMap || data.individual?.pbMap || null;
+    if (!best) {
+      // Fallback: build pbMap from raw logs for backwards compat
+      const logs = data.logs || [];
+      best = {};
+      for (const r of logs) {
+        const ex = r.exercise;
+        if (!ex) continue;
+        const load = parseFloat(r.load);
+        const reps = parseFloat(r.reps);
+        if (!best[ex]) best[ex] = { load: null, reps: null };
+        if (!isNaN(load) && load > 0 && (best[ex].load === null || load > best[ex].load)) {
+          best[ex].load = load;
+          best[ex].reps = isNaN(reps) ? null : reps;
+        }
+        if ((isNaN(load) || load === 0) && !isNaN(reps) && reps > 0) {
+          if (best[ex].reps === null || reps > best[ex].reps) best[ex].reps = reps;
         }
       }
     }
-    pbMap = best;
-    // Also index by SL name so toggling instantly shows the right PB
+    // Cross-index SL/DL variants so toggling shows correct PB
     for (const entry of SL_MAP) {
       const dlKey = Object.keys(best).find(k => k.toLowerCase().includes(entry.match.toLowerCase()) && !k.toLowerCase().startsWith('single leg'));
       const slKey = Object.keys(best).find(k => k.toLowerCase().startsWith('single leg') && k.toLowerCase().includes(entry.match.toLowerCase()));
-      // Cross-pollinate: if only one variant exists, show its PB for both
       if (dlKey && !slKey) best[entry.sl] = best[dlKey];
       if (slKey && !dlKey && entry.dl) best[entry.dl] = best[slKey];
     }
     pbMap = best;
-    // Cache to localStorage so it survives refresh
     try { localStorage.setItem('cranbrook_pb_' + ath, JSON.stringify(pbMap)); } catch(e) {}
-    renderExercises(); // re-render with PBs
+    renderExercises();
   } catch (e) {
-    // silently ignore — placeholders just stay as default
+    // silently ignore — placeholders stay as default
   }
 }
 
