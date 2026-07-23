@@ -650,7 +650,7 @@ async function buildAthGrid() {
   try {
     const res = await api('athleteProfile', { action: 'list' });
     if (res && Array.isArray(res.athletes)) {
-      const profileIds = res.athletes.map(a => a.athlete_id);
+      const profileIds = res.athletes.map(a => a.athlete_id).filter(Boolean);
       // Merge: start with fallback, add any new ones from profiles
       const merged = [...new Set([...ATHLETES_FALLBACK, ...profileIds])];
       ATHLETES = merged.sort();
