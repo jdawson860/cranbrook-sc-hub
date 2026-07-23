@@ -25,3 +25,22 @@ Progress: 2300/2793 | Created: 0 | Errors: 2300 | ETA: 309s
 Progress: 2400/2793 | Created: 0 | Errors: 2400 | ETA: 246s
 Progress: 2500/2793 | Created: 0 | Errors: 2500 | ETA: 184s
 Progress: 2600/2793 | Created: 0 | Errors: 2600 | ETA: 121s
+Progress: 2700/2793 | Created: 0 | Errors: 2700 | ETA: 58s
+
+✅ DONE: 0 created, 2793 errors out of 2793 total
+First error: HTTP 404: 
+  <!DOCTYPE html>
+<!--
+    
+
+            
+
+  
+  
+      
+-->
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" c
