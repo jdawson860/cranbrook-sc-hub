@@ -76,8 +76,8 @@ function fmt(s){s=Math.max(0,s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60)
   var mm=(m<10?"0":"")+m,ss=(x<10?"0":"")+x;return h?h+":"+mm+":"+ss:mm+":"+ss}
 function short(s){var m=Math.floor(s/60),x=s%60;return m+":"+(x<10?"0":"")+x}
 function elapsed(){return S.acc+(S.run?Date.now()-S.t0:0)}
-function beep(f,d){if(!S.sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
-  var o=ac.createOscillator(),g=ac.createGain();o.type="square";o.frequency.value=f;g.gain.value=.18;o.connect(g);g.connect(ac.destination);
+function beep(f,d,v,w){if(!S.sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  var o=ac.createOscillator(),g=ac.createGain();o.type=w||"square";o.frequency.value=f;g.gain.value=v||.18;o.connect(g);g.connect(ac.destination);
   o.start();o.stop(ac.currentTime+d)}catch(e){}}
 function draw(){
   var e=elapsed(),red=false,shown,status,race=false,es=Math.floor(e/1000);
@@ -100,7 +100,7 @@ function draw(){
   $("now").textContent=now;$("next").textContent=next;
   document.querySelector("#bar b").style.width=(pct*100)+"%";
   if(S.run&&shown!==lastShown&&S.mode==="down"){
-    if(!race&&shown<=3&&shown>=1)beep(660,.15);
+    if(!race&&shown<=10&&shown>=1)beep(660,.15);else if(!race&&shown<=60&&shown>10)beep(880,.06,.06,"sine");
     if(race&&shown===0&&lastShown!==null)beep(990,.9)}
   lastShown=shown;
   $("go").textContent=S.run?"PAUSE":(e?"RESUME":"START");
