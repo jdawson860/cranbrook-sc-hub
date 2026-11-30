@@ -78,7 +78,7 @@ function fmt(s){s=Math.max(0,s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60)
 function short(s){var m=Math.floor(s/60),x=s%60;return m+":"+(x<10?"0":"")+x}
 function elapsed(){return S.acc+(S.run?Date.now()-S.t0:0)}
 function beep(f,d,v,w){if(!S.sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
-  var o=ac.createOscillator(),g=ac.createGain();o.type=w||"square";o.frequency.value=f;g.gain.value=(v||.18)*.4;o.connect(g);g.connect(ac.destination);
+  var o=ac.createOscillator(),g=ac.createGain();o.type=w||"square";o.frequency.value=f;g.gain.value=(v||.18)*.04;o.connect(g);g.connect(ac.destination);
   o.start();o.stop(ac.currentTime+d)}catch(e){}}
 function draw(){
   var e=elapsed(),red=false,shown,status,race=false,es=Math.floor(e/1000);
