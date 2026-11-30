@@ -15,7 +15,7 @@ body{background:var(--deep);color:var(--white);font-family:"Barlow Condensed","A
   display:grid;grid-template-rows:auto 1fr auto;user-select:none;-webkit-user-select:none;
   background-image:radial-gradient(ellipse at 50% 45%,#06223f 0%,var(--deep) 70%)}
 body.red{background-image:radial-gradient(ellipse at 50% 45%,#3a0509 0%,#0a0204 72%)}
-header{display:flex;justify-content:space-between;align-items:center;padding:2.2vh 3vw;border-bottom:1px solid var(--line);letter-spacing:.22em;font-weight:700;font-size:clamp(12px,1.5vw,22px)}
+header{display:flex;justify-content:space-between;align-items:center;padding:2.2vh 3vw;border-bottom:1px solid var(--line);letter-spacing:.22em;font-weight:700;font-size:clamp(12px,1.5vw,22px);transition:opacity .8s ease}
 header .l{display:flex;align-items:center;gap:1vw}
 header .l i{display:block;width:3vw;height:.7vh;min-height:4px;background:var(--red)}
 header .r{color:var(--dim)}
@@ -28,8 +28,9 @@ body.red #status{color:var(--red)}
 #now{font-weight:800;font-size:clamp(20px,5.2vh,64px);letter-spacing:.06em;text-transform:uppercase}
 #next{font-weight:500;font-size:clamp(14px,2.8vh,32px);letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-top:.4vh}
 #bar{height:.9vh;min-height:5px;background:var(--line)}#bar b{display:block;height:100%;width:0;background:var(--red)}
-footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:1.6vh 2vw 2vh;transition:opacity .4s}
-body.run.idle footer{opacity:.12}
+footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:1.6vh 2vw 2vh;transition:opacity .8s ease}
+body.idle header,body.idle footer{opacity:0;pointer-events:none}
+body.idle{cursor:none}
 button,input{font:inherit;font-weight:700;letter-spacing:.14em;font-size:clamp(13px,1.9vh,20px);text-transform:uppercase;color:var(--white);background:transparent;border:1px solid #2b4a6b;padding:.55em 1em;cursor:pointer;border-radius:0}
 button:hover{border-color:var(--white)}
 button.on{background:var(--white);color:var(--deep);border-color:var(--white)}
@@ -118,20 +119,21 @@ function parse(v){v=String(v).trim();if(!v)return 0;var a=v.split(/[:.\s]+/).map
   if(a.length===1)return a[0]*60;if(a.length===2)return a[0]*60+a[1];return a[0]*3600+a[1]*60+a[2]}
 function setCustom(){var s=parse($("custom").value);if(s>0){preset(s);$("custom").blur()}}
 function nudge(ms){var e=elapsed()+ms;if(e<0)e=0;S.acc=e;S.t0=Date.now()}
-function poke(){document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(function(){document.body.classList.add("idle")},4000)}
+function poke(){document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(function(){if(document.activeElement===$("custom")){poke();return}document.body.classList.add("idle")},10000)}
 $("go").onclick=function(){S.run?pause():start()};
 $("reset").onclick=reset;
 var ps=document.querySelectorAll(".p");for(var i=0;i<ps.length;i++)ps[i].onclick=function(){preset(this.getAttribute("data-p"))};
-$("set").onclick=setCustom;$("custom").onkeydown=function(ev){ev.stopPropagation();if(ev.key==="Enter")setCustom()};
+$("set").onclick=setCustom;$("custom").onkeydown=function(ev){poke();ev.stopPropagation();if(ev.key==="Enter")setCustom()};
 $("m10").onclick=function(){nudge(10000)};$("p10").onclick=function(){nudge(-10000)};
 $("snd").onclick=function(){S.sound=!S.sound;this.classList.toggle("on",S.sound)};
 $("fs").onclick=function(){var d=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(d.requestFullscreen)d.requestFullscreen();else if(d.webkitRequestFullscreen)d.webkitRequestFullscreen()};
-document.onkeydown=function(ev){if(ev.code==="Space"){ev.preventDefault();S.run?pause():start()}else if(ev.key==="r"||ev.key==="R")reset();else if(ev.key==="f"||ev.key==="F")$("fs").onclick()};
-document.onmousemove=document.ontouchstart=poke;
+document.onkeydown=function(ev){poke();if(ev.code==="Space"){ev.preventDefault();S.run?pause():start()}else if(ev.key==="r"||ev.key==="R")reset();else if(ev.key==="f"||ev.key==="F")$("fs").onclick()};
+document.onmousemove=document.onmousedown=document.ontouchstart=poke;
 document.addEventListener("visibilitychange",function(){if(!document.hidden&&S.run&&navigator.wakeLock)navigator.wakeLock.request("screen").then(function(w){wake=w})["catch"](function(){})});
 var q=new URLSearchParams(location.search);
 if(q.get("t"))preset(parse(q.get("t")));
 if(q.get("at")){S.acc=(+q.get("at"))*1000}
+poke();
 loop();
 })();
 </script>
