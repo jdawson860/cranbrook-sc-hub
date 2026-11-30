@@ -25,6 +25,10 @@ main{display:flex;flex-direction:column;align-items:center;justify-content:flex-
 #clock{font-weight:800;line-height:.74;font-size:min(34vw,60vh);font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin:0;transition:color .12s}
 body.red #clock{color:var(--red);text-shadow:0 0 6vw rgba(224,32,46,.45)}
 body.red #status{color:var(--red)}
+body.green{background-image:radial-gradient(ellipse at 50% 45%,#0c6b30 0%,#03200f 75%)}
+body.green #clock{color:#35f27a;text-shadow:0 0 6vw rgba(53,242,122,.5)}
+body.green #status,body.green #now,body.green #next{color:#35f27a}
+body.green #bar b{background:#35f27a}
 #step{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;white-space:nowrap;padding:.5vh 0 1.5vh}
 #step div:empty{display:none}
 #now{font-weight:800;font-size:min(19.8vh,11vw);line-height:.9;letter-spacing:.03em;text-transform:uppercase}
@@ -89,13 +93,13 @@ function beep(f,d,v,w){if(!S.sound)return;try{ac=ac||new (window.AudioContext||w
   var o=ac.createOscillator(),g=ac.createGain();o.type=w||"square";o.frequency.value=f;g.gain.value=(v||.18)*.04;o.connect(g);g.connect(ac.destination);
   o.start();o.stop(ac.currentTime+d)}catch(e){}}
 function draw(){
-  var e=elapsed(),red=false,shown,status,race=false,es=Math.floor(e/1000);
+  var e=elapsed(),green=false,red=false,shown,status,race=false,es=Math.floor(e/1000);
   if(S.mode==="up"){shown=es;status=S.run||e?"ELAPSED":"READY";red=shown>0&&shown%60<3}
   else{var left=S.total*1000-e;
     if(left>0){shown=Math.ceil(left/1000);status="TO START";var r=shown%60;red=shown<=300||(shown<S.total&&(r===0||r>=58))}
-    else{race=true;shown=Math.floor(-left/1000);status=shown<3?"GO":"RACE CLOCK";red=shown%60<3}}
+    else{race=true;shown=Math.floor(-left/1000);green=shown<5;status=green?"GO":"RACE CLOCK";red=!green&&shown%60<3}}
   $("clock").textContent=fmt(shown);$("status").textContent=status;
-  document.body.classList.toggle("red",red);
+  document.body.classList.toggle("red",red);document.body.classList.toggle("green",green);
   $("clock").style.fontSize=shown>=3600?"min(25vw,60vh)":"";
   var now="",rate="",next="",pct=0;
   if(S.mode==="down"){pct=Math.min(1,e/(S.total*1000));
