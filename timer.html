@@ -25,10 +25,11 @@ main{display:flex;flex-direction:column;align-items:center;justify-content:flex-
 #clock{font-weight:800;line-height:.74;font-size:min(34vw,60vh);font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin:0;transition:color .12s}
 body.red #clock{color:var(--red);text-shadow:0 0 6vw rgba(224,32,46,.45)}
 body.red #status{color:var(--red)}
-#step{text-align:center;white-space:nowrap;margin-top:.8vh}
+#step{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;white-space:nowrap;padding:.5vh 0 1.5vh}
+#step div:empty{display:none}
 #now{font-weight:800;font-size:min(19.8vh,11vw);line-height:.9;letter-spacing:.03em;text-transform:uppercase}
 #rate{font-weight:800;font-size:min(19.8vh,11vw);line-height:.9;letter-spacing:.03em;text-transform:uppercase;color:#8bb9d9}
-#next{font-weight:800;font-size:min(12vh,6.7vw);line-height:1;letter-spacing:.02em;color:#fff;text-transform:uppercase;margin-top:1.2vh}
+#next{font-weight:800;font-size:min(12vh,6.7vw);line-height:.9;letter-spacing:.02em;color:#fff;text-transform:uppercase}
 #bar{height:.9vh;min-height:5px;background:var(--line)}#bar b{display:block;height:100%;width:0;background:var(--red)}
 footer{position:fixed;left:0;right:0;bottom:max(.9vh,5px);background:rgba(2,11,22,.94);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:1.6vh 2vw 2vh;transition:opacity .8s ease}
 body.idle header .l,body.idle header .r,body.idle footer{opacity:0;pointer-events:none}
@@ -72,7 +73,14 @@ var WARM=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[300,
  [720,"Light","Rate 20"],[810,"Off the erg · prep",""],[990,"Set screens",""]];
 var $=function(id){return document.getElementById(id)};
 var S={mode:"down",total:1110,steps:WARM,acc:0,t0:0,run:false,sound:true};
-var lastShown=null,lastStep=-1,ac=null,wake=null,idleT=null;
+var lastShown=null,lastStep=-1,ac=null,wake=null,idleT=null,fitKey=null;
+function fit(){var st=$("step"),cs=getComputedStyle(st),H=st.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),W=st.clientWidth*.93,m=[],n=$("next"),ml=1e9,nl=0;
+  ["now","rate"].forEach(function(id){var e=$(id);if(e.textContent){e.style.fontSize="100px";ml=Math.min(ml,100*W/e.getBoundingClientRect().width);m.push(e)}else e.style.fontSize=""});
+  if(n.textContent){n.style.fontSize="100px";nl=100*W/n.getBoundingClientRect().width}else n.style.fontSize="";
+  if(H<=0||(!m.length&&!nl))return;
+  var gap=m.length+(nl?1:0)>2?.9:.8,budget=H*gap/.9,sw=m.length+(nl?.66:0),base=budget/sw,ms=m.length?Math.min(base,ml):0,ns=nl?Math.min(.66*base,nl):0,left=budget-ms*m.length-ns;
+  if(left>1){if(m.length&&ms<ml){var a=Math.min(ms+left/m.length,ml);left-=(a-ms)*m.length;ms=a}if(nl&&left>1)ns=Math.min(ns+left,nl,m.length?ms*.8:1e9)}
+  m.forEach(function(e){e.style.fontSize=ms+"px"});if(nl)n.style.fontSize=ns+"px"}
 function fmt(s){s=Math.max(0,s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
   var mm=(m<10?"0":"")+m,ss=(x<10?"0":"")+x;return h?h+":"+mm+":"+ss:mm+":"+ss}
 function short(s){var m=Math.floor(s/60),x=s%60;return m+":"+(x<10?"0":"")+x}
@@ -99,6 +107,7 @@ function draw(){
     else if(race){now="2000 m";next="Race in progress"}
   }else{pct=(e/1000%60)/60}
   $("now").textContent=now;$("rate").textContent=rate;$("next").textContent=next;
+  var fk=now+"|"+rate+"|"+next.replace(/[0-9]+:[0-9]+$/,"")+"|"+innerWidth+"x"+innerHeight;if(fk!==fitKey){fitKey=fk;fit()}
   document.querySelector("#bar b").style.width=(pct*100)+"%";
   if(S.run&&shown!==lastShown&&S.mode==="down"){
     if(!race&&shown<=10&&shown>=1)beep(660,.15);else if(!race&&shown<=60&&shown>10)beep(880,.06,.06,"sine");
@@ -135,6 +144,8 @@ var q=new URLSearchParams(location.search);
 if(q.get("t"))preset(parse(q.get("t")));
 if(q.get("at")){S.acc=(+q.get("at"))*1000}
 poke();
+if(document.fonts){if(document.fonts.ready)document.fonts.ready.then(function(){fitKey=null});if(document.fonts.addEventListener)document.fonts.addEventListener("loadingdone",function(){fitKey=null})}
+setInterval(function(){fitKey=null},2000);
 loop();
 })();
 </script>
