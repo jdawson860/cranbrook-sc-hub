@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020b16">
+<title>Cranbrook Rowing · Time Trial Clock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#031a31;--deep:#020b16;--red:#e0202e;--white:#fff;--dim:#7f93a8;--line:#16314d}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--deep);color:var(--white);font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;overflow:hidden;
+  display:grid;grid-template-rows:auto 1fr auto;user-select:none;-webkit-user-select:none;
+  background-image:radial-gradient(ellipse at 50% 45%,#06223f 0%,var(--deep) 70%)}
+body.red{background-image:radial-gradient(ellipse at 50% 45%,#3a0509 0%,#0a0204 72%)}
+header{display:flex;justify-content:space-between;align-items:center;padding:2.2vh 3vw;border-bottom:1px solid var(--line);letter-spacing:.22em;font-weight:700;font-size:clamp(12px,1.5vw,22px)}
+header .l{display:flex;align-items:center;gap:1vw}
+header .l i{display:block;width:3vw;height:.7vh;min-height:4px;background:var(--red)}
+header .r{color:var(--dim)}
+main{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding:0 2vw}
+#status{font-weight:800;letter-spacing:.35em;font-size:clamp(16px,3.2vh,40px);color:var(--dim);margin-right:-.35em}
+#clock{font-weight:800;line-height:.86;font-size:min(34vw,60vh);font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin:1vh 0 1.5vh;transition:color .12s}
+body.red #clock{color:var(--red);text-shadow:0 0 6vw rgba(224,32,46,.45)}
+body.red #status{color:var(--red)}
+#step{text-align:center;min-height:9vh}
+#now{font-weight:800;font-size:clamp(20px,5.2vh,64px);letter-spacing:.06em;text-transform:uppercase}
+#next{font-weight:500;font-size:clamp(14px,2.8vh,32px);letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-top:.4vh}
+#bar{height:.9vh;min-height:5px;background:var(--line)}#bar b{display:block;height:100%;width:0;background:var(--red)}
+footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:1.6vh 2vw 2vh;transition:opacity .4s}
+body.run.idle footer{opacity:.12}
+button,input{font:inherit;font-weight:700;letter-spacing:.14em;font-size:clamp(13px,1.9vh,20px);text-transform:uppercase;color:var(--white);background:transparent;border:1px solid #2b4a6b;padding:.55em 1em;cursor:pointer;border-radius:0}
+button:hover{border-color:var(--white)}
+button.on{background:var(--white);color:var(--deep);border-color:var(--white)}
+#go{background:var(--red);border-color:var(--red);min-width:8.5em}
+input{width:6.2em;text-align:center;cursor:text}
+input::placeholder{color:var(--dim)}
+.sep{width:1px;height:2em;background:var(--line);margin:0 6px}
+</style>
+</head>
+<body>
+<header><div class="l"><i></i>CRANBROOK ROWING</div><div class="r" id="title">2KM TIME TRIAL</div></header>
+<main>
+  <div id="status">TO START</div>
+  <div id="clock">18:30</div>
+  <div id="step"><div id="now"></div><div id="next"></div></div>
+</main>
+<div>
+<div id="bar"><b></b></div>
+<footer>
+  <button id="go">START</button>
+  <button id="reset">RESET</button>
+  <span class="sep"></span>
+  <button class="p on" data-p="2k">2K WARM-UP 18:30</button>
+  <button class="p" data-p="300">5:00</button>
+  <button class="p" data-p="up">STOPWATCH</button>
+  <input id="custom" placeholder="MM:SS" inputmode="numeric" aria-label="Custom countdown, minutes and seconds">
+  <button id="set">SET</button>
+  <span class="sep"></span>
+  <button id="m10">-10s</button><button id="p10">+10s</button>
+  <button id="snd" class="on">SOUND</button>
+  <button id="fs">FULL SCREEN</button>
+</footer>
+</div>
+<script>
+(function(){
+var WARM=[[0,"Steady state","R18"],[180,"80% power strokes","R20"],[300,"Light","R20"],[360,"Target split","Open rate"],
+ [420,"Steady state","R20"],[540,"12 sec sprint, then paddle","Open rate"],[570,"Steady state","R20"],[660,"Target split","Open rate"],
+ [720,"Light","R20"],[810,"Off the erg · prep",""],[990,"Set screens",""]];
+var $=function(id){return document.getElementById(id)};
+var S={mode:"down",total:1110,steps:WARM,acc:0,t0:0,run:false,sound:true};
+var lastShown=null,lastStep=-1,ac=null,wake=null,idleT=null;
+function fmt(s){s=Math.max(0,s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+  var mm=(m<10?"0":"")+m,ss=(x<10?"0":"")+x;return h?h+":"+mm+":"+ss:mm+":"+ss}
+function short(s){var m=Math.floor(s/60),x=s%60;return m+":"+(x<10?"0":"")+x}
+function elapsed(){return S.acc+(S.run?Date.now()-S.t0:0)}
+function beep(f,d){if(!S.sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  var o=ac.createOscillator(),g=ac.createGain();o.type="square";o.frequency.value=f;g.gain.value=.18;o.connect(g);g.connect(ac.destination);
+  o.start();o.stop(ac.currentTime+d)}catch(e){}}
+function draw(){
+  var e=elapsed(),red=false,shown,status,race=false,es=Math.floor(e/1000);
+  if(S.mode==="up"){shown=es;status=S.run||e?"ELAPSED":"READY";red=shown>0&&shown%60<3}
+  else{var left=S.total*1000-e;
+    if(left>0){shown=Math.ceil(left/1000);status="TO START";var r=shown%60;red=shown<=300||(shown<S.total&&(r===0||r>=58))}
+    else{race=true;shown=Math.floor(-left/1000);status=shown<3?"GO":"RACE CLOCK";red=shown%60<3}}
+  $("clock").textContent=fmt(shown);$("status").textContent=status;
+  document.body.classList.toggle("red",red);
+  $("clock").style.fontSize=shown>=3600?"min(25vw,60vh)":"";
+  var now="",next="",pct=0;
+  if(S.mode==="down"){pct=Math.min(1,e/(S.total*1000));
+    if(S.steps&&!race){var i=0;for(var k=0;k<S.steps.length;k++)if(es>=S.steps[k][0])i=k;
+      var st=S.steps[i],end=i+1<S.steps.length?S.steps[i+1][0]:S.total;
+      now=st[1]+(st[2]?"  ·  "+st[2]:"");
+      next=(i+1<S.steps.length?"Next: "+S.steps[i+1][1]:"Next: START")+"  in  "+short(Math.max(0,end-es));
+      if(S.run&&i!==lastStep&&lastStep!==-1)beep(440,.25);lastStep=i}
+    else if(race){now="2000 m";next="Race in progress"}
+  }else{pct=(e/1000%60)/60}
+  $("now").textContent=now;$("next").textContent=next;
+  document.querySelector("#bar b").style.width=(pct*100)+"%";
+  if(S.run&&shown!==lastShown&&S.mode==="down"){
+    if(!race&&shown<=3&&shown>=1)beep(660,.15);
+    if(race&&shown===0&&lastShown!==null)beep(990,.9)}
+  lastShown=shown;
+  $("go").textContent=S.run?"PAUSE":(e?"RESUME":"START");
+}
+function loop(){draw();requestAnimationFrame(loop)}
+function start(){if(S.run)return;S.t0=Date.now();S.run=true;document.body.classList.add("run");poke();
+  try{if(navigator.wakeLock)navigator.wakeLock.request("screen").then(function(w){wake=w})["catch"](function(){})}catch(e){}
+  if(S.sound){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}}}
+function pause(){if(!S.run)return;S.acc=elapsed();S.run=false;document.body.classList.remove("run");if(wake){try{wake.release()}catch(e){}wake=null}}
+function reset(){pause();S.acc=0;lastShown=null;lastStep=-1}
+function preset(p){reset();var bs=document.querySelectorAll(".p");for(var i=0;i<bs.length;i++)bs[i].classList.toggle("on",bs[i].getAttribute("data-p")===String(p));
+  if(p==="2k"){S.mode="down";S.total=1110;S.steps=WARM;$("title").textContent="2KM TIME TRIAL"}
+  else if(p==="up"){S.mode="up";S.steps=null;$("title").textContent="STOPWATCH"}
+  else{S.mode="down";S.total=+p;S.steps=null;$("title").textContent="COUNTDOWN "+fmt(+p)}}
+function parse(v){v=String(v).trim();if(!v)return 0;var a=v.split(/[:.\s]+/).map(Number);if(a.some(isNaN))return 0;
+  if(a.length===1)return a[0]*60;if(a.length===2)return a[0]*60+a[1];return a[0]*3600+a[1]*60+a[2]}
+function setCustom(){var s=parse($("custom").value);if(s>0){preset(s);$("custom").blur()}}
+function nudge(ms){var e=elapsed()+ms;if(e<0)e=0;S.acc=e;S.t0=Date.now()}
+function poke(){document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(function(){document.body.classList.add("idle")},4000)}
+$("go").onclick=function(){S.run?pause():start()};
+$("reset").onclick=reset;
+var ps=document.querySelectorAll(".p");for(var i=0;i<ps.length;i++)ps[i].onclick=function(){preset(this.getAttribute("data-p"))};
+$("set").onclick=setCustom;$("custom").onkeydown=function(ev){ev.stopPropagation();if(ev.key==="Enter")setCustom()};
+$("m10").onclick=function(){nudge(10000)};$("p10").onclick=function(){nudge(-10000)};
+$("snd").onclick=function(){S.sound=!S.sound;this.classList.toggle("on",S.sound)};
+$("fs").onclick=function(){var d=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(d.requestFullscreen)d.requestFullscreen();else if(d.webkitRequestFullscreen)d.webkitRequestFullscreen()};
+document.onkeydown=function(ev){if(ev.code==="Space"){ev.preventDefault();S.run?pause():start()}else if(ev.key==="r"||ev.key==="R")reset();else if(ev.key==="f"||ev.key==="F")$("fs").onclick()};
+document.onmousemove=document.ontouchstart=poke;
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&S.run&&navigator.wakeLock)navigator.wakeLock.request("screen").then(function(w){wake=w})["catch"](function(){})});
+var q=new URLSearchParams(location.search);
+if(q.get("t"))preset(parse(q.get("t")));
+if(q.get("at")){S.acc=(+q.get("at"))*1000}
+loop();
+})();
+</script>
+</body>
+</html>
