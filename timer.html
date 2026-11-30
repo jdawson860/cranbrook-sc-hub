@@ -15,21 +15,23 @@ body{background:var(--deep);color:var(--white);font-family:"Barlow Condensed","A
   display:grid;grid-template-rows:auto 1fr auto;user-select:none;-webkit-user-select:none;
   background-image:radial-gradient(ellipse at 50% 45%,#06223f 0%,var(--deep) 70%)}
 body.red{background-image:radial-gradient(ellipse at 50% 45%,#3a0509 0%,#0a0204 72%)}
-header{display:flex;justify-content:space-between;align-items:center;padding:2.2vh 3vw;border-bottom:1px solid var(--line);letter-spacing:.22em;font-weight:700;font-size:clamp(12px,1.5vw,22px);transition:opacity .8s ease}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:1.4vh 3vw 0;letter-spacing:.22em;font-weight:700;font-size:clamp(12px,1.5vw,22px)}
+header .l,header .r{transition:opacity .8s ease}
 header .l{display:flex;align-items:center;gap:1vw}
 header .l i{display:block;width:3vw;height:.7vh;min-height:4px;background:var(--red)}
-header .r{color:var(--dim)}
-main{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding:0 2vw}
-#status{font-weight:800;letter-spacing:.35em;font-size:clamp(16px,3.2vh,40px);color:var(--dim);margin-right:-.35em}
-#clock{font-weight:800;line-height:.86;font-size:min(34vw,60vh);font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin:1vh 0 1.5vh;transition:color .12s}
+header .r{color:var(--dim);text-align:right}
+main{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:0;padding:0 2vw}
+#status{font-weight:800;letter-spacing:.35em;font-size:clamp(16px,3.2vh,40px);color:var(--dim);margin-right:-.35em;text-align:center}
+#clock{font-weight:800;line-height:.86;font-size:min(34vw,60vh);font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin:.6vh 0 0;transition:color .12s}
 body.red #clock{color:var(--red);text-shadow:0 0 6vw rgba(224,32,46,.45)}
 body.red #status{color:var(--red)}
-#step{text-align:center;min-height:9vh}
-#now{font-weight:800;font-size:clamp(20px,5.2vh,64px);letter-spacing:.06em;text-transform:uppercase}
-#next{font-weight:500;font-size:clamp(14px,2.8vh,32px);letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-top:.4vh}
+#step{text-align:center;white-space:nowrap}
+#now{font-weight:800;font-size:min(14vh,8vw);line-height:1;letter-spacing:.03em;text-transform:uppercase}
+#rate{font-weight:800;font-size:min(14vh,8vw);line-height:1.05;letter-spacing:.03em;text-transform:uppercase;color:#8bb9d9}
+#next{font-weight:700;font-size:min(7.5vh,4.2vw);line-height:1.1;letter-spacing:.05em;color:#c9d6e3;text-transform:uppercase;margin-top:1.2vh}
 #bar{height:.9vh;min-height:5px;background:var(--line)}#bar b{display:block;height:100%;width:0;background:var(--red)}
-footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:1.6vh 2vw 2vh;transition:opacity .8s ease}
-body.idle header,body.idle footer{opacity:0;pointer-events:none}
+footer{position:fixed;left:0;right:0;bottom:max(.9vh,5px);background:rgba(2,11,22,.94);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:1.6vh 2vw 2vh;transition:opacity .8s ease}
+body.idle header .l,body.idle header .r,body.idle footer{opacity:0;pointer-events:none}
 body.idle{cursor:none}
 button,input{font:inherit;font-weight:700;letter-spacing:.14em;font-size:clamp(13px,1.9vh,20px);text-transform:uppercase;color:var(--white);background:transparent;border:1px solid #2b4a6b;padding:.55em 1em;cursor:pointer;border-radius:0}
 button:hover{border-color:var(--white)}
@@ -41,11 +43,10 @@ input::placeholder{color:var(--dim)}
 </style>
 </head>
 <body>
-<header><div class="l"><i></i>CRANBROOK ROWING</div><div class="r" id="title">2KM TIME TRIAL</div></header>
+<header><div class="l"><i></i>CRANBROOK ROWING</div><div id="status">TO START</div><div class="r" id="title">2KM TIME TRIAL</div></header>
 <main>
-  <div id="status">TO START</div>
   <div id="clock">18:30</div>
-  <div id="step"><div id="now"></div><div id="next"></div></div>
+  <div id="step"><div id="now"></div><div id="rate"></div><div id="next"></div></div>
 </main>
 <div>
 <div id="bar"><b></b></div>
@@ -66,9 +67,9 @@ input::placeholder{color:var(--dim)}
 </div>
 <script>
 (function(){
-var WARM=[[0,"Steady state","R18"],[180,"80% power strokes","R20"],[300,"Light","R20"],[360,"Target split","Open rate"],
- [420,"Steady state","R20"],[540,"12 sec sprint, then paddle","Open rate"],[570,"Steady state","R20"],[660,"Target split","Open rate"],
- [720,"Light","R20"],[810,"Off the erg · prep",""],[990,"Set screens",""]];
+var WARM=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[300,"Light","Rate 20"],[360,"Target split","Open rate"],
+ [420,"Steady state","Rate 20"],[540,"12 sec sprint","Open rate, then paddle"],[570,"Steady state","Rate 20"],[660,"Target split","Open rate"],
+ [720,"Light","Rate 20"],[810,"Off the erg · prep",""],[990,"Set screens",""]];
 var $=function(id){return document.getElementById(id)};
 var S={mode:"down",total:1110,steps:WARM,acc:0,t0:0,run:false,sound:true};
 var lastShown=null,lastStep=-1,ac=null,wake=null,idleT=null;
@@ -88,16 +89,16 @@ function draw(){
   $("clock").textContent=fmt(shown);$("status").textContent=status;
   document.body.classList.toggle("red",red);
   $("clock").style.fontSize=shown>=3600?"min(25vw,60vh)":"";
-  var now="",next="",pct=0;
+  var now="",rate="",next="",pct=0;
   if(S.mode==="down"){pct=Math.min(1,e/(S.total*1000));
     if(S.steps&&!race){var i=0;for(var k=0;k<S.steps.length;k++)if(es>=S.steps[k][0])i=k;
       var st=S.steps[i],end=i+1<S.steps.length?S.steps[i+1][0]:S.total;
-      now=st[1]+(st[2]?"  ·  "+st[2]:"");
+      now=st[1];rate=st[2];
       next=(i+1<S.steps.length?"Next: "+S.steps[i+1][1]:"Next: START")+"  in  "+short(Math.max(0,end-es));
       if(S.run&&i!==lastStep&&lastStep!==-1)beep(440,.25);lastStep=i}
     else if(race){now="2000 m";next="Race in progress"}
   }else{pct=(e/1000%60)/60}
-  $("now").textContent=now;$("next").textContent=next;
+  $("now").textContent=now;$("rate").textContent=rate;$("next").textContent=next;
   document.querySelector("#bar b").style.width=(pct*100)+"%";
   if(S.run&&shown!==lastShown&&S.mode==="down"){
     if(!race&&shown<=10&&shown>=1)beep(660,.15);else if(!race&&shown<=60&&shown>10)beep(880,.06,.06,"sine");
