@@ -34,14 +34,15 @@ th,td{padding:10px 9px;text-align:right;white-space:nowrap;border-bottom:1px sol
 tr:last-child td{border-bottom:0}
 th{font-size:11.5px;font-weight:600;color:var(--mute);background:#f8fafc;vertical-align:bottom;line-height:1.2}
 th.s{cursor:pointer}th.on{color:#1a56db}
-th small{display:block;font-weight:500;font-size:10.5px;color:#8a9bb2}
+th small{display:block;white-space:normal;max-width:64px;margin-left:auto;font-weight:500;font-size:10.5px;color:#8a9bb2}
 th .ar{display:inline-block;width:9px;margin-left:2px}
 th:first-child,td:first-child{position:sticky;left:0;z-index:1;text-align:left;background:inherit;box-shadow:1px 0 0 var(--line)}
 th:first-child{background:#f8fafc;z-index:2}
 tbody tr{background:#fff}
 td.who{min-width:128px;max-width:170px;white-space:normal}
 .rk{display:inline-block;width:22px;color:#8a9bb2;font-size:12px;font-weight:600}
-.nm{font-weight:600}
+.nm{font-weight:600;display:block;margin:-17px 0 0 22px}
+.rk{vertical-align:top}
 .cr{display:block;font-size:12px;color:var(--mute);margin-left:22px}
 td.k{font-weight:700}
 .pred{color:var(--orange);font-weight:700}
@@ -70,7 +71,7 @@ function n(x,d){return x==null?dash():x.toFixed(d)}
 function cols(t){
   var c=[['t',t.id==='sq'?'2 km':'Time',t.id==='sq'?'actual or predicted':'',1]];
   if(t.onek)c.push(['p2','Pred. 2 km','1 km doubled',1]);
-  c=c.concat([['wkg','W/kg','',-1],['sd','Consistency','SD of 250 m splits',1],['w','Watts','',-1],['p','/500m','',1],['kg','kg','',-1]]);
+  c=c.concat([['wkg','W/kg','',-1],['sd','Consistency','SD of splits',1],['w','Watts','',-1],['p','/500m','',1],['kg','kg','',-1]]);
   return c}
 function recs(t){
   if(t.id==='sq')return D.squad.map(function(r){return {name:r[0],crew:r[1]||'',grp:r[9],t:r[2],p:r[3],w:r[4],kg:r[5],wkg:r[6],sd:r[7],pred:!!r[8]}});
