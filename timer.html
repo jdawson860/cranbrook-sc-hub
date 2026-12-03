@@ -60,6 +60,7 @@ input::placeholder{color:var(--dim)}
   <button id="reset">RESET</button>
   <span class="sep"></span>
   <button class="p on" data-p="2k">2K WARM-UP 18:30</button>
+  <button class="p" data-p="1k">1K WARM-UP 16:42</button>
   <button class="p" data-p="300">5:00</button>
   <button class="p" data-p="up">STOPWATCH</button>
   <input id="custom" placeholder="MM:SS" inputmode="numeric" aria-label="Custom countdown, minutes and seconds">
@@ -75,8 +76,11 @@ input::placeholder{color:var(--dim)}
 var WARM=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[300,"Light","Rate 20"],[360,"Target split","Open rate"],
  [420,"Steady state","Rate 20"],[540,"12 sec sprint","Open, then paddle"],[570,"Steady state","Rate 20"],[660,"Target split","Open rate"],
  [720,"Light","Rate 20"],[810,"Off the erg · prep",""],[990,"Set screens",""]];
+var WARM1K=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[240,"Light","Rate 20"],[300,"Target split","Open rate"],
+ [345,"Steady state","Rate 20"],[465,"12 sec sprint","Open, then paddle"],[477,"Steady state","Rate 20"],[567,"Target split","Open rate"],
+ [612,"Light","Rate 20"],[702,"Off the erg · prep",""],[882,"Set screens",""]];
 var $=function(id){return document.getElementById(id)};
-var S={mode:"down",total:1110,steps:WARM,acc:0,t0:0,run:false,sound:true};
+var S={mode:"down",total:1110,steps:WARM,dist:2000,acc:0,t0:0,run:false,sound:true};
 var lastShown=null,lastStep=-1,ac=null,wake=null,idleT=null,fitKey=null;
 function fit(){var st=$("step"),cs=getComputedStyle(st),H=st.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),W=st.clientWidth*.93,m=[],n=$("next"),ml=1e9,nl=0;
   ["now","rate"].forEach(function(id){var e=$(id);if(e.textContent){e.style.fontSize="100px";ml=Math.min(ml,100*W/e.getBoundingClientRect().width);m.push(e)}else e.style.fontSize=""});
@@ -108,7 +112,7 @@ function draw(){
       now=st[1];rate=st[2];
       next=(i+1<S.steps.length?"Next: "+S.steps[i+1][1]:"Next: START")+" in "+short(Math.max(0,end-es));
       if(S.run&&i!==lastStep&&lastStep!==-1)beep(440,.25);lastStep=i}
-    else if(race){now="2000 m";next="Race in progress"}
+    else if(race){now=S.dist+" m";next="Race in progress"}
   }else{pct=(e/1000%60)/60}
   $("now").textContent=now;$("rate").textContent=rate;$("next").textContent=next;
   var fk=now+"|"+rate+"|"+next.replace(/[0-9]+:[0-9]+$/,"")+"|"+innerWidth+"x"+innerHeight;if(fk!==fitKey){fitKey=fk;fit()}
@@ -126,9 +130,10 @@ function start(){if(S.run)return;S.t0=Date.now();S.run=true;document.body.classL
 function pause(){if(!S.run)return;S.acc=elapsed();S.run=false;document.body.classList.remove("run");if(wake){try{wake.release()}catch(e){}wake=null}}
 function reset(){pause();S.acc=0;lastShown=null;lastStep=-1}
 function preset(p){reset();var bs=document.querySelectorAll(".p");for(var i=0;i<bs.length;i++)bs[i].classList.toggle("on",bs[i].getAttribute("data-p")===String(p));
-  if(p==="2k"){S.mode="down";S.total=1110;S.steps=WARM;$("title").textContent="2KM TIME TRIAL"}
+  if(p==="2k"){S.mode="down";S.total=1110;S.steps=WARM;S.dist=2000;$("title").textContent="2KM TIME TRIAL"}
+  else if(p==="1k"){S.mode="down";S.total=1002;S.steps=WARM1K;S.dist=1000;$("title").textContent="1KM TIME TRIAL"}
   else if(p==="up"){S.mode="up";S.steps=null;$("title").textContent="STOPWATCH"}
-  else{S.mode="down";S.total=+p;S.steps=null;$("title").textContent="COUNTDOWN "+fmt(+p)}}
+  else{S.mode="down";S.total=+p;S.steps=null;S.dist=2000;$("title").textContent="COUNTDOWN "+fmt(+p)}}
 function parse(v){v=String(v).trim();if(!v)return 0;var a=v.split(/[:.\s]+/).map(Number);if(a.some(isNaN))return 0;
   if(a.length===1)return a[0]*60;if(a.length===2)return a[0]*60+a[1];return a[0]*3600+a[1]*60+a[2]}
 function setCustom(){var s=parse($("custom").value);if(s>0){preset(s);$("custom").blur()}}
