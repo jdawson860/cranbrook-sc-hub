@@ -60,7 +60,7 @@ function sortRows(rows,idx){
   if(idx==null)return rows;
   var r=rows.slice();
   r.sort(function(a,b){var x=a[idx],y=b[idx];
-    if(x==null)return 1; if(y==null)return -1;
+    if(x==null||x==='—')return 1; if(y==null||y==='—')return -1;
     if(typeof x==='string')return sortDir*x.localeCompare(y);
     return sortDir*(x-y)});
   return r}
