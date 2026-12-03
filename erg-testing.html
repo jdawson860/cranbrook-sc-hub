@@ -1,106 +1,121 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#031a31">
 <title>Cranbrook Rowing · Term 4 erg testing</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#031a31;--deep:#020b16;--red:#e0202e;--orange:#C2410C;--line:#dbe4ee;--ink:#0c1c2c}
+:root{--navy:#031a31;--ink:#0f2236;--mute:#5d7391;--line:#e3e9f1;--bg:#f4f7fb;--card:#fff;--orange:#c2410c;--ease:cubic-bezier(.23,1,.32,1);
+  --g:#e5f4ea;--gt:#1d6b3a;--a:#fdf2dc;--at:#8a5a00;--r:#fbe3e3;--rt:#a3242c}
 *{box-sizing:border-box}
-body{margin:0;background:#eef2f7;color:var(--ink);font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif}
-header{background:var(--navy);color:#fff;padding:16px 18px 14px}
-header h1{margin:0;font-size:22px;letter-spacing:.14em;text-transform:uppercase}
-header p{margin:4px 0 0;font-size:12px;letter-spacing:.1em;color:#a9bcd0;text-transform:uppercase}
-.wrap{padding:12px;max-width:1150px;margin:0 auto}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.tab{border:1px solid #c3d0de;background:#fff;color:var(--navy);font:inherit;font-size:13px;letter-spacing:.1em;
- text-transform:uppercase;padding:8px 14px;border-radius:3px;cursor:pointer}
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Inter,system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;border:0;background:none;touch-action:manipulation;user-select:none;-webkit-user-select:none;cursor:pointer}
+header{background:var(--navy);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 18px 14px}
+header h1{margin:0;font-size:19px;font-weight:700;letter-spacing:-.01em}
+header p{margin:2px 0 0;font-size:13px;color:#9fb6cf}
+.bar{position:sticky;top:0;z-index:5;background:rgba(244,247,251,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 0;scrollbar-width:none;overscroll-behavior-x:contain}
+.tabs::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mute);background:#fff;border:1px solid var(--line);transition:transform 120ms var(--ease),background 160ms,color 160ms}
+.tab:active,.chip:active{transform:scale(.96)}
 .tab.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.sub{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#5d7391;margin:0 0 8px}
-.card{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-bottom:14px}
-.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:7px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
-th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
-th{background:#e8eef6;color:var(--navy);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
- cursor:pointer;user-select:none;position:sticky;top:0;z-index:1}
-th:hover{background:#dbe6f3}
-th .c{color:var(--red);margin-left:4px;font-size:9px}
-td.n{font-variant-numeric:tabular-nums}
-tr:last-child td{border-bottom:none}
-td.pred{color:var(--orange);font-weight:700}
-tr.sq td{color:#0c1c2c}
-tr.sq.p td{color:var(--orange)}
-.sd{font-weight:700;padding:1px 6px;border-radius:3px;display:inline-block}
-.sd.g{background:#dcf5e3;color:#126b34}
-.sd.a{background:#fdf0d2;color:#8a5a00}
-.sd.r{background:#fbdcdd;color:#9c1520}
-.legend{font-size:12px;color:#5d7391;padding:8px 12px;background:#f7fafd;border-top:1px solid var(--line);line-height:1.5}
-.legend b{color:var(--navy)}
-.h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin:0;padding:10px 12px;background:#f7fafd;border-bottom:1px solid var(--line)}
-footer{font-size:11px;color:#7a8ea8;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:14px 0 26px}
-</style></head>
-<body>
-<header><h1>Cranbrook Rowing · Term 4 erg testing</h1><p>Tap any column heading to sort · tap again to reverse</p></header>
-<div class="wrap">
-<div class="tabs" id="tabs"></div>
-<p class="sub" id="sub"></p>
-<div class="card"><div class="scroll"><table id="main"></table></div>
-<div class="legend"><b>Consistency = standard deviation of the 250 m splits.</b> Lower is more even.
-<span class="sd g">under 1.0 s tight</span> <span class="sd a">1.0 to 1.8 s</span> <span class="sd r">over 1.8 s loose</span></div></div>
-<div class="card"><p class="h2">Crew averages</p><div class="scroll"><table id="crew"></table></div></div>
-<footer>Cranbrook Rowing · Term 4 2026</footer>
-</div>
+.chips{display:flex;gap:6px;align-items:center;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
+.chips span{flex:none;font-size:12px;color:var(--mute);font-weight:600;margin-right:2px}
+.chip{flex:none;padding:6px 11px;border-radius:8px;font-size:13px;font-weight:600;background:#e9eef5;color:var(--ink);transition:transform 120ms var(--ease),background 160ms}
+.chip.on{background:#1a56db;color:#fff}
+main{padding:14px 14px calc(28px + env(safe-area-inset-bottom));max-width:1000px;margin:0 auto}
+.meta{font-size:13px;color:var(--mute);margin:0 2px 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
+.card h2{margin:0;padding:12px 14px 10px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.scroll{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:max-content}
+th,td{padding:10px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font-size:11.5px;font-weight:600;color:var(--mute);background:#f8fafc;vertical-align:bottom;line-height:1.2}
+th.s{cursor:pointer}th.on{color:#1a56db}
+th small{display:block;font-weight:500;font-size:10.5px;color:#8a9bb2}
+th .ar{display:inline-block;width:9px;margin-left:2px}
+th:first-child,td:first-child{position:sticky;left:0;z-index:1;text-align:left;background:inherit;box-shadow:1px 0 0 var(--line)}
+th:first-child{background:#f8fafc;z-index:2}
+tbody tr{background:#fff}
+td.who{min-width:150px;max-width:190px;white-space:normal}
+.rk{display:inline-block;width:22px;color:#8a9bb2;font-size:12px;font-weight:600}
+.nm{font-weight:600}
+.cr{display:block;font-size:12px;color:var(--mute);margin-left:22px}
+td.k{font-weight:700}
+.pred{color:var(--orange);font-weight:700}
+.sd{display:inline-block;min-width:46px;text-align:center;padding:3px 7px;border-radius:7px;font-weight:700;font-size:13.5px}
+.sd.g{background:var(--g);color:var(--gt)}.sd.a{background:var(--a);color:var(--at)}.sd.r{background:var(--r);color:var(--rt)}
+.dash{color:#b5c2d3}
+.key{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:11px 14px;background:#f8fafc;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+.key b{color:var(--ink);font-weight:600}
+.key .sd{font-size:12px;min-width:0}
+.tag{font-size:11px;font-weight:700;padding:2px 6px;border-radius:6px;background:#fde8dc;color:var(--orange)}
+.tag.real{background:#e9eef5;color:var(--mute)}
+@media (hover:hover) and (pointer:fine){.tab:hover{background:#eef2f7}.tab.on:hover{background:var(--navy)}th.s:hover{color:#1a56db}}
+</style></head><body>
+<header><h1>Term 4 erg testing</h1><p>Cranbrook Rowing · tap a heading or a chip to sort</p></header>
+<div class="bar"><div class="tabs" id="tabs"></div><div class="chips" id="chips"></div></div>
+<main id="m"></main>
 <script>
 var D={"tabs": [{"id": "sen", "name": "Senior", "sub": "2 km \u00b7 1 December 2026 \u00b7 8 results", "onek": false, "rows": [["James Campbell", "Senior 1sts", 390.0, 97.5, 377.6, 86.7, 4.36, 0.96], ["Jack Wilkinson", "Senior 1sts", 390.8, 97.7, 375.3, 84.0, 4.47, 0.43], ["Oscar Orden", "Senior 2nds", 402.6, 100.7, 343.3, 77.0, 4.46, 1.09], ["Tate Leggett", "Senior 2nds", 409.7, 102.4, 325.7, 84.5, 3.85, 0.38], ["Maximilian Allchin", "Senior 2nds", 410.0, 102.5, 325.0, 79.2, 4.1, 1.42], ["Alex Sillato", "Senior 3rds", 412.0, 103.0, 320.3, 75.3, 4.25, 0.83], ["Raffie Reid", "", 460.3, 115.1, 229.7, null, null, 0.83], ["Amelie Fletcher", "", 518.9, 129.7, 160.3, null, null, 1.39]], "crews": [["Senior 1sts", 2, 390.4, 376.45000000000005, 4.415, 2], ["Senior 2nds", 3, 407.43333333333334, 331.3333333333333, 4.136666666666667, 3], ["Senior 3rds", 1, 412.0, 320.3, 4.25, 1]]}, {"id": "y10", "name": "Year 10", "sub": "2 km \u00b7 2 December 2026 \u00b7 10 results", "onek": false, "rows": [["Oscar Dery", "Year 10 1sts", 418.4, 104.6, 305.8, 78.9, 3.88, 0.53], ["Carter Mollison", "Year 10 1sts", 421.1, 105.3, 300.0, 86.6, 3.46, 1.61], ["Gus Pulsford", "Year 10 1sts", 421.6, 105.4, 298.9, 75.4, 3.96, 0.93], ["Julius Liver", "Year 10 1sts", 427.6, 106.9, 286.5, 68.5, 4.18, 0.93], ["Kian Austin", "Year 10 2nds", 437.0, 109.2, 268.4, 72.6, 3.7, 1.95], ["Jack Meyer", "Year 10 2nds", 438.7, 109.7, 265.3, 77.2, 3.44, 1.32], ["Archer Tremain", "", 454.4, 113.6, 238.7, 66.4, 3.6, 2.06], ["Harrison Richards", "Year 10 3rds", 458.1, 114.5, 233.0, 64.4, 3.62, 1.36], ["Lachlan Randall-White", "Year 10 3rds", 461.4, 115.3, 228.0, 64.7, 3.52, 2.07], ["Alexander Kitto", "", 464.0, 116.0, 224.2, 68.4, 3.28, 1.73]], "crews": [["Year 10 1sts", 4, 422.17499999999995, 297.79999999999995, 3.87, 4], ["Year 10 2nds", 2, 437.85, 266.85, 3.5700000000000003, 2], ["Year 10 3rds", 2, 459.75, 230.5, 3.5700000000000003, 2]]}, {"id": "y9", "name": "Year 9", "sub": "1 km at r24 \u00b7 3 December 2026 \u00b7 10 results", "onek": true, "rows": [["Tom Richardson", "Year 9 1sts", 215.2, 107.6, 281.0, 69.1, 4.07, 0.62], ["William Holt", "Year 9 1sts", 215.3, 107.7, 280.6, 65.6, 4.28, 0.77], ["Charles Hourigan", "Year 9 1sts", 221.1, 110.5, 259.1, 63.8, 4.06, 0.5], ["Peter Damianos", "Year 9 3rds", 229.8, 114.9, 230.7, 57.7, 4.0, 0.61], ["Jiayi Zhang", "Year 9 3rds", 230.1, 115.0, 229.8, 68.2, 3.37, 0.58], ["Hugo Lane", "Year 9 1sts", 230.8, 115.4, 227.7, 50.1, 4.55, 0.66], ["Jackson Barclay", "Year 9 2nds", 235.3, 117.7, 214.9, 50.1, 4.29, 0.4], ["Ted England", "Year 9 2nds", 235.3, 117.7, 214.9, 56.7, 3.79, 0.15], ["Ralph Symons", "Year 9 2nds", 239.8, 119.9, 203.1, 54.8, 3.71, 0.29], ["Joshua McLeish", "Year 9 3rds", 242.2, 121.1, 197.1, 52.9, 3.73, 0.67]], "crews": [["Year 9 1sts", 4, 220.60000000000002, 262.1, 4.24, 4], ["Year 9 3rds", 3, 234.0333333333333, 219.20000000000002, 3.6999999999999997, 3], ["Year 9 2nds", 3, 236.80000000000004, 210.96666666666667, 3.9299999999999997, 3]]}, {"id": "y8", "name": "Year 8", "sub": "1 km at r24 \u00b7 30 November 2026 \u00b7 18 results", "onek": true, "rows": [["Lucas Orphanides", "Year 8 2nds", 232.6, 116.3, 222.5, null, null, 1.25], ["Frederick Henderson", "Year 8 1sts", 232.8, 116.4, 221.9, null, null, 1.76], ["Charlie Dusseldorp", "Year 8 1sts", 242.9, 121.5, 195.4, null, null, 1.13], ["Jasper Hilken", "Year 8 2nds", 245.9, 123.0, 188.3, null, null, 2.6], ["Harrison Horder", "", 252.4, 126.2, 174.1, null, null, 1.77], ["Tullius Sharpe", "Year 8 1sts", 258.2, 129.1, 162.7, null, null, 0.96], ["Alexander Ristevski", "Year 8 2nds", 268.5, 134.2, 144.7, null, null, 0.64], ["Jakob Carless", "", 275.6, 137.8, 133.8, null, null, 2.41], ["Harrison Manser", "", 282.7, 141.3, 123.9, null, null, 1.37], ["Jerry Watson", "Year 8 1sts", 286.1, 143.1, 119.6, null, null, 0.4], ["Emma Rice", "", 287.8, 143.9, 117.5, null, null, 1.72], ["Jack Lang", "Year 8 2nds", 291.4, 145.7, 113.2, null, null, 5.35], ["Vida Liver", "", 291.8, 145.9, 112.7, null, null, 2.43], ["Elisabett Duwenhorst", "Year 8 Girls", 310.3, 155.2, 93.7, null, null, 2.53], ["Penelope Kolenc", "Year 8 Girls", 316.9, 158.4, 88.0, null, null, 0.89], ["Maya Khan", "Year 8 Girls", 332.3, 166.2, 76.3, null, null, 1.51], ["Max Hutchison", "", 348.8, 174.4, 66.0, null, null, 6.83], ["Victoria Maxwell", "Year 8 Girls", 362.0, 181.0, 59.0, null, null, 2.2]], "crews": [["Year 8 1sts", 4, 255.00000000000003, 174.9, null, 0], ["Year 8 2nds", 4, 259.6, 167.175, null, 0], ["Year 8 Girls", 4, 330.375, 79.25, null, 0]]}], "squad": [["James Campbell", "Senior 1sts", 390.0, 97.5, 377.6, 86.7, 4.36, 0.96, 0, "Senior"], ["Jack Wilkinson", "Senior 1sts", 390.8, 97.7, 375.3, 84.0, 4.47, 0.43, 0, "Senior"], ["Oscar Orden", "Senior 2nds", 402.6, 100.7, 343.3, 77.0, 4.46, 1.09, 0, "Senior"], ["Tate Leggett", "Senior 2nds", 409.7, 102.4, 325.7, 84.5, 3.85, 0.38, 0, "Senior"], ["Maximilian Allchin", "Senior 2nds", 410.0, 102.5, 325.0, 79.2, 4.1, 1.42, 0, "Senior"], ["Alex Sillato", "Senior 3rds", 412.0, 103.0, 320.3, 75.3, 4.25, 0.83, 0, "Senior"], ["Oscar Dery", "Year 10 1sts", 418.4, 104.6, 305.8, 78.9, 3.88, 0.53, 0, "Year 10"], ["Carter Mollison", "Year 10 1sts", 421.1, 105.3, 300.0, 86.6, 3.46, 1.61, 0, "Year 10"], ["Gus Pulsford", "Year 10 1sts", 421.6, 105.4, 298.9, 75.4, 3.96, 0.93, 0, "Year 10"], ["Julius Liver", "Year 10 1sts", 427.6, 106.9, 286.5, 68.5, 4.18, 0.93, 0, "Year 10"], ["Tom Richardson", "Year 9 1sts", 430.4, 107.6, 281.0, 69.1, 4.07, 0.62, 1, "Year 9"], ["William Holt", "Year 9 1sts", 430.6, 107.7, 280.6, 65.6, 4.28, 0.77, 1, "Year 9"], ["Kian Austin", "Year 10 2nds", 437.0, 109.2, 268.4, 72.6, 3.7, 1.95, 0, "Year 10"], ["Jack Meyer", "Year 10 2nds", 438.7, 109.7, 265.3, 77.2, 3.44, 1.32, 0, "Year 10"], ["Charles Hourigan", "Year 9 1sts", 442.2, 110.5, 259.1, 63.8, 4.06, 0.5, 1, "Year 9"], ["Archer Tremain", "", 454.4, 113.6, 238.7, 66.4, 3.6, 2.06, 0, "Year 10"], ["Harrison Richards", "Year 10 3rds", 458.1, 114.5, 233.0, 64.4, 3.62, 1.36, 0, "Year 10"], ["Peter Damianos", "Year 9 3rds", 459.6, 114.9, 230.7, 57.7, 4.0, 0.61, 1, "Year 9"], ["Jiayi Zhang", "Year 9 3rds", 460.2, 115.0, 229.8, 68.2, 3.37, 0.58, 1, "Year 9"], ["Raffie Reid", "", 460.3, 115.1, 229.7, null, null, 0.83, 0, "Senior"], ["Lachlan Randall-White", "Year 10 3rds", 461.4, 115.3, 228.0, 64.7, 3.52, 2.07, 0, "Year 10"], ["Hugo Lane", "Year 9 1sts", 461.6, 115.4, 227.7, 50.1, 4.55, 0.66, 1, "Year 9"], ["Alexander Kitto", "", 464.0, 116.0, 224.2, 68.4, 3.28, 1.73, 0, "Year 10"], ["Lucas Orphanides", "Year 8 2nds", 465.2, 116.3, 222.5, null, null, 1.25, 1, "Year 8"], ["Frederick Henderson", "Year 8 1sts", 465.6, 116.4, 221.9, null, null, 1.76, 1, "Year 8"], ["Jackson Barclay", "Year 9 2nds", 470.6, 117.7, 214.9, 50.1, 4.29, 0.4, 1, "Year 9"], ["Ted England", "Year 9 2nds", 470.6, 117.7, 214.9, 56.7, 3.79, 0.15, 1, "Year 9"], ["Ralph Symons", "Year 9 2nds", 479.6, 119.9, 203.1, 54.8, 3.71, 0.29, 1, "Year 9"], ["Joshua McLeish", "Year 9 3rds", 484.4, 121.1, 197.1, 52.9, 3.73, 0.67, 1, "Year 9"], ["Charlie Dusseldorp", "Year 8 1sts", 485.8, 121.5, 195.4, null, null, 1.13, 1, "Year 8"], ["Jasper Hilken", "Year 8 2nds", 491.8, 123.0, 188.3, null, null, 2.6, 1, "Year 8"], ["Harrison Horder", "", 504.8, 126.2, 174.1, null, null, 1.77, 1, "Year 8"], ["Tullius Sharpe", "Year 8 1sts", 516.4, 129.1, 162.7, null, null, 0.96, 1, "Year 8"], ["Amelie Fletcher", "", 518.9, 129.7, 160.3, null, null, 1.39, 0, "Senior"], ["Alexander Ristevski", "Year 8 2nds", 537.0, 134.2, 144.7, null, null, 0.64, 1, "Year 8"], ["Jakob Carless", "", 551.2, 137.8, 133.8, null, null, 2.41, 1, "Year 8"], ["Harrison Manser", "", 565.4, 141.3, 123.9, null, null, 1.37, 1, "Year 8"], ["Jerry Watson", "Year 8 1sts", 572.2, 143.1, 119.6, null, null, 0.4, 1, "Year 8"], ["Emma Rice", "", 575.6, 143.9, 117.5, null, null, 1.72, 1, "Year 8"], ["Jack Lang", "Year 8 2nds", 582.8, 145.7, 113.2, null, null, 5.35, 1, "Year 8"], ["Vida Liver", "", 583.6, 145.9, 112.7, null, null, 2.43, 1, "Year 8"], ["Elisabett Duwenhorst", "Year 8 Girls", 620.6, 155.2, 93.7, null, null, 2.53, 1, "Year 8"], ["Penelope Kolenc", "Year 8 Girls", 633.8, 158.4, 88.0, null, null, 0.89, 1, "Year 8"], ["Maya Khan", "Year 8 Girls", 664.6, 166.2, 76.3, null, null, 1.51, 1, "Year 8"], ["Max Hutchison", "", 697.6, 174.4, 66.0, null, null, 6.83, 1, "Year 8"], ["Victoria Maxwell", "Year 8 Girls", 724.0, 181.0, 59.0, null, null, 2.2, 1, "Year 8"]]};
-var TABS=D.tabs.concat([{id:'sq',name:'Whole squad',sub:'46 athletes ranked on 2 km · 1 km times doubled as predicted, shown in orange'}]);
-var cur=0,sortKey=null,sortDir=1;
+var TABS=D.tabs.concat([{id:'sq',name:'Whole squad'}]);
+var cur=0,S={k:'t',d:1},C={k:'t',d:1};
 function fm(t){var m=Math.floor(t/60),s=t-m*60;return m+':'+(s<10?'0':'')+s.toFixed(1)}
-function sd(x){return x==null?'—':'<span class="sd '+(x<1?'g':x<1.8?'a':'r')+'">'+x.toFixed(2)+'</span>'}
-function num(x,d){return x==null?'—':x.toFixed(d==null?0:d)}
-function sortRows(rows,idx){
-  if(idx==null)return rows;
-  var r=rows.slice();
-  r.sort(function(a,b){var x=a[idx],y=b[idx];
-    if(x==null||x==='—')return 1; if(y==null||y==='—')return -1;
-    if(typeof x==='string')return sortDir*x.localeCompare(y);
-    return sortDir*(x-y)});
-  return r}
+function dash(){return '<span class="dash">—</span>'}
+function sd(x){return x==null?dash():'<span class="sd '+(x<1?'g':x<1.8?'a':'r')+'">'+x.toFixed(2)+'</span>'}
+function n(x,d){return x==null?dash():x.toFixed(d)}
+// columns: key, label, sub, default direction (1 = low first), render
+function cols(t){
+  var c=[['t',t.id==='sq'?'2 km':'Time',t.id==='sq'?'actual or predicted':'',1],['p','/500m','',1],['w','Watts','',-1],['kg','kg','',-1],
+         ['wkg','W/kg','',-1],['sd','Consistency','SD of 250 m splits',1]];
+  if(t.onek)c.push(['p2','Pred. 2 km','1 km doubled',1]);
+  return c}
+function recs(t){
+  if(t.id==='sq')return D.squad.map(function(r){return {name:r[0],crew:r[1]||'',grp:r[9],t:r[2],p:r[3],w:r[4],kg:r[5],wkg:r[6],sd:r[7],pred:!!r[8]}});
+  return t.rows.map(function(r){return {name:r[0],crew:r[1]||'',t:r[2],p:r[3],w:r[4],kg:r[5],wkg:r[6],sd:r[7],p2:t.onek?2*r[2]:null}})}
+function by(arr,k,d){return arr.slice().sort(function(a,b){var x=a[k],y=b[k];
+  if(x==null&&y==null)return a.t-b.t;if(x==null)return 1;if(y==null)return -1;
+  return typeof x==='string'?d*x.localeCompare(y):(d*(x-y)||a.t-b.t)})}
+function setSort(st,k,def){if(st.k===k)st.d=-st.d;else{st.k=k;st.d=def}draw()}
+function arrow(st,k){return st.k===k?(st.d>0?'↑':'↓'):''}
 function draw(){
-  var t=TABS[cur];document.getElementById('sub').textContent=t.sub;
-  var tabs=document.getElementById('tabs');tabs.innerHTML='';
-  TABS.forEach(function(x,i){var b=document.createElement('button');b.className='tab'+(i===cur?' on':'');
-    b.textContent=x.name;b.onclick=function(){cur=i;sortKey=null;sortDir=1;draw()};tabs.appendChild(b)});
-  var head,rows;
-  if(t.id==='sq'){
-    head=[['#',-1],['Rower',0],['Group',9],['Crew',1],['2 km',2],['/500m',3],['Watts',4],['kg',5],['W/kg',6],['Consistency (SD)',7],['Source',8]];
-    rows=D.squad.map(function(r,i){return [i+1,r[0],r[9],r[1],fm(r[2]),fm(r[3]),Math.round(r[4]),num(r[5],1),num(r[6],2),sd(r[7]),r[8]?'predicted':'2k']});
-  } else {
-    head=[['#',-1],['Rower',0],['Crew',1],['Time',2],['/500m',3],['Watts',4],['kg',5],['W/kg',6],['Consistency (SD)',7]];
-    if(t.onek)head.push(['Predicted 2k',8]);
-    rows=t.rows.map(function(r,i){var o=[i+1,r[0],r[1]||'—',fm(r[2]),fm(r[3]),Math.round(r[4]),num(r[5],1),num(r[6],2),sd(r[7])];
-      if(t.onek)o.push(fm(2*r[2]));return o});
-  }
-  if(sortKey!==null)rows=sortRows(rows,sortKey);
-  var h='<tr>';
-  head.forEach(function(x,i){var k=x[1];var c=(sortKey===k)?(sortDir>0?' ▲':' ▼'):'';
-    h+='<th data-k="'+k+'">'+x[0]+'<span class="c">'+c+'</span></th>'});
-  h+='</tr>';
-  rows.forEach(function(r,i){h+='<tr'+(t.id==='sq'&&r[10]==='predicted'?' class="sq p"':'')+'>';
-    r.forEach(function(c,j){var cls=(j>=3?'n':'')+(t.onek&&j===9?' pred':'');h+='<td class="'+cls+'">'+c+'</td>'});
+  var t=TABS[cur],cs=cols(t),m=document.getElementById('m');
+  document.getElementById('tabs').innerHTML=TABS.map(function(x,i){return '<button class="tab'+(i===cur?' on':'')+'" data-i="'+i+'">'+x.name+'</button>'}).join('');
+  document.getElementById('chips').innerHTML='<span>Sort</span>'+cs.map(function(c){return '<button class="chip'+(S.k===c[0]?' on':'')+'" data-k="'+c[0]+'" data-d="'+c[3]+'">'+c[1]+' '+arrow(S,c[0])+'</button>'}).join('');
+  var R=by(recs(t),S.k,S.d);
+  var h='<p class="meta">'+(t.id==='sq'?'46 athletes on 2 km. Year 9 and Year 8 times are 1 km doubled, shown in <b class="pred">orange</b>.':t.sub)+'</p>';
+  h+='<div class="card"><div class="scroll"><table><thead><tr><th class="s'+(S.k==='name'?' on':'')+'" data-k="name" data-d="1">Rower <span class="ar">'+arrow(S,'name')+'</span></th>';
+  cs.forEach(function(c){h+='<th class="s'+(S.k===c[0]?' on':'')+'" data-k="'+c[0]+'" data-d="'+c[3]+'">'+c[1]+'<span class="ar">'+arrow(S,c[0])+'</span>'+(c[2]?'<small>'+c[2]+'</small>':'')+'</th>'});
+  if(t.id==='sq')h+='<th>Source</th>';
+  h+='</tr></thead><tbody>';
+  R.forEach(function(r,i){
+    var sub=t.id==='sq'?(r.grp+(r.crew?' · '+r.crew:'')):(r.crew||'No All Schools crew');
+    h+='<tr><td class="who"><span class="rk">'+(i+1)+'</span><span class="nm">'+r.name+'</span><span class="cr">'+sub+'</span></td>';
+    h+='<td class="'+(S.k==='t'?'k ':'')+(r.pred?'pred':'')+'">'+fm(r.t)+'</td><td>'+fm(r.p)+'</td><td>'+Math.round(r.w)+'</td><td>'+n(r.kg,1)+'</td><td class="'+(S.k==='wkg'?'k':'')+'">'+n(r.wkg,2)+'</td><td>'+sd(r.sd)+'</td>';
+    if(t.onek)h+='<td class="pred">'+fm(r.p2)+'</td>';
+    if(t.id==='sq')h+='<td><span class="tag'+(r.pred?'':' real')+'">'+(r.pred?'predicted':'2 km')+'</span></td>';
     h+='</tr>'});
-  var m=document.getElementById('main');m.innerHTML=h;
-  m.querySelectorAll('th').forEach(function(th){th.onclick=function(){
-    var k=+th.getAttribute('data-k');if(k<0)return;
-    if(sortKey===k)sortDir=-sortDir;else{sortKey=k;sortDir=1}draw()}});
-  var cr=t.id==='sq'?crewAll():t.crews;
-  var ch='<tr><th>Crew</th><th>Tested</th><th>Average time</th><th>Avg watts</th><th>Avg W/kg</th><th>Weights</th></tr>';
-  cr.forEach(function(r){ch+='<tr><td>'+r[0]+'</td><td class="n">'+r[1]+'</td><td class="n">'+fm(r[2])+'</td><td class="n">'+Math.round(r[3])+'</td><td class="n">'+(r[4]?r[4].toFixed(2):'—')+'</td><td class="n">'+r[5]+'</td></tr>'});
-  document.getElementById('crew').innerHTML=ch;
+  h+='</tbody></table></div><div class="key"><b>Consistency</b> is the standard deviation of each rower\'s 250 m splits. Lower means steadier pacing: <span class="sd g">under 1.0</span><span class="sd a">1.0 to 1.8</span><span class="sd r">over 1.8</span></div></div>';
+  // crews
+  var cr=(t.id==='sq'?crewAll():t.crews).map(function(r){return {name:r[0],n:r[1],t:r[2],w:r[3],wkg:r[4],nk:r[5],pred:t.id==='sq'&&/Year (9|8)/.test(r[0])}});
+  cr=by(cr,C.k,C.d);
+  var cc=[['n','Tested',-1],['t',t.id==='sq'?'Avg 2 km':'Avg time',1],['w','Avg watts',-1],['wkg','Avg W/kg',-1]];
+  h+='<div class="card"><h2>'+(t.id==='sq'?'All crews ranked':'Crew averages')+'</h2><div class="scroll"><table class="crew"><thead><tr><th class="c s'+(C.k==='name'?' on':'')+'" data-c="name" data-d="1">Crew <span class="ar">'+arrow(C,'name')+'</span></th>';
+  cc.forEach(function(c){h+='<th class="c s'+(C.k===c[0]?' on':'')+'" data-c="'+c[0]+'" data-d="'+c[2]+'">'+c[1]+'<span class="ar">'+arrow(C,c[0])+'</span></th>'});
+  h+='</tr></thead><tbody>';
+  cr.forEach(function(r,i){h+='<tr><td class="who"><span class="rk">'+(i+1)+'</span><span class="nm">'+r.name+'</span></td><td>'+r.n+'</td><td class="k'+(r.pred?' pred':'')+'">'+fm(r.t)+'</td><td>'+Math.round(r.w)+'</td><td>'+(r.wkg?r.wkg.toFixed(2)+' <small style="color:#8a9bb2">('+r.nk+')</small>':dash())+'</td></tr>'});
+  h+='</tbody></table></div><div class="key">Mean of the rowers in each All Schools crew who tested. Coxes excluded. W/kg uses only rowers with a weight (count in brackets).</div></div>';
+  m.innerHTML=h;
+  document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){cur=+b.dataset.i;S={k:'t',d:1};C={k:'t',d:1};draw();window.scrollTo({top:0})}});
+  document.querySelectorAll('.chip,th[data-k]').forEach(function(b){b.onclick=function(){setSort(S,b.dataset.k,+b.dataset.d)}});
+  document.querySelectorAll('th[data-c]').forEach(function(b){b.onclick=function(){setSort(C,b.dataset.c,+b.dataset.d)}});
 }
 function crewAll(){
-  var g={};D.squad.forEach(function(r){var k=r[1]||'—';(g[k]=g[k]||[]).push(r)});
-  var o=[];Object.keys(g).forEach(function(k){var v=g[k],ws=v.filter(function(x){return x[6]}).map(function(x){return x[6]});
-    o.push([k,v.length,v.reduce(function(a,b){return a+b[2]},0)/v.length,v.reduce(function(a,b){return a+b[4]},0)/v.length,
-      ws.length?ws.reduce(function(a,b){return a+b},0)/ws.length:null,ws.length])});
-  return o.sort(function(a,b){return a[2]-b[2]})}
+  var g={};D.squad.forEach(function(r){if(!r[1])return;(g[r[1]]=g[r[1]]||[]).push(r)});
+  return Object.keys(g).map(function(k){var v=g[k],ws=v.filter(function(x){return x[6]}).map(function(x){return x[6]});
+    return [k,v.length,v.reduce(function(a,b){return a+b[2]},0)/v.length,v.reduce(function(a,b){return a+b[4]},0)/v.length,
+      ws.length?ws.reduce(function(a,b){return a+b},0)/ws.length:null,ws.length]})}
 draw();
 </script></body></html>
