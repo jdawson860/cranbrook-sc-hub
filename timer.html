@@ -60,7 +60,7 @@ input::placeholder{color:var(--dim)}
   <button id="reset">RESET</button>
   <span class="sep"></span>
   <button class="p on" data-p="2k">2K WARM-UP 18:30</button>
-  <button class="p" data-p="1k">1K WARM-UP 16:42</button>
+  <button class="p" data-p="1k">1K WARM-UP 17:00</button>
   <button class="p" data-p="300">5:00</button>
   <button class="p" data-p="up">STOPWATCH</button>
   <input id="custom" placeholder="MM:SS" inputmode="numeric" aria-label="Custom countdown, minutes and seconds">
@@ -76,9 +76,7 @@ input::placeholder{color:var(--dim)}
 var WARM=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[300,"Light","Rate 20"],[360,"Target split","Open rate"],
  [420,"Steady state","Rate 20"],[540,"12 sec sprint","Open, then paddle"],[570,"Steady state","Rate 20"],[660,"Target split","Open rate"],
  [720,"Light","Rate 20"],[810,"Off the erg · prep",""],[990,"Set screens",""]];
-var WARM1K=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[240,"Light","Rate 20"],[300,"Target split","Open rate"],
- [345,"Steady state","Rate 20"],[465,"12 sec sprint","Open, then paddle"],[477,"Steady state","Rate 20"],[567,"Target split","Open rate"],
- [612,"Light","Rate 20"],[702,"Off the erg · prep",""],[882,"Set screens",""]];
+var WARM1K=[[0,"Steady state","Rate 18"],[180,"80% power strokes","Rate 20"],[240,"Light","Rate 20"],[300,"Target split","Open rate"],[345,"Steady state","Rate 20"],[465,"12 sec sprint","Open, then paddle"],[495,"Steady state","Rate 20"],[585,"Target split","Open rate"],[630,"Light","Rate 20"],[720,"Off the erg · prep",""],[900,"Set screens",""]];
 var $=function(id){return document.getElementById(id)};
 var S={mode:"down",total:1110,steps:WARM,dist:2000,acc:0,t0:0,run:false,sound:true};
 var lastShown=null,lastStep=-1,ac=null,wake=null,idleT=null,fitKey=null;
@@ -131,7 +129,7 @@ function pause(){if(!S.run)return;S.acc=elapsed();S.run=false;document.body.clas
 function reset(){pause();S.acc=0;lastShown=null;lastStep=-1}
 function preset(p){reset();var bs=document.querySelectorAll(".p");for(var i=0;i<bs.length;i++)bs[i].classList.toggle("on",bs[i].getAttribute("data-p")===String(p));
   if(p==="2k"){S.mode="down";S.total=1110;S.steps=WARM;S.dist=2000;$("title").textContent="2KM TIME TRIAL"}
-  else if(p==="1k"){S.mode="down";S.total=1002;S.steps=WARM1K;S.dist=1000;$("title").textContent="1KM TIME TRIAL"}
+  else if(p==="1k"){S.mode="down";S.total=1020;S.steps=WARM1K;S.dist=1000;$("title").textContent="1KM TIME TRIAL"}
   else if(p==="up"){S.mode="up";S.steps=null;$("title").textContent="STOPWATCH"}
   else{S.mode="down";S.total=+p;S.steps=null;S.dist=2000;$("title").textContent="COUNTDOWN "+fmt(+p)}}
 function parse(v){v=String(v).trim();if(!v)return 0;var a=v.split(/[:.\s]+/).map(Number);if(a.some(isNaN))return 0;
